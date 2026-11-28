@@ -460,7 +460,8 @@ const JACKETS = [
     point: "1000FPのダウンをたっぷり入れた冬用。厚手なのに400g台で、雪山のテント場や冬の写真撮影に。",
     tags: ["1000FP", "冬山", "見た目◎"],
     official: "https://arcteryx.com/us/jp/shop/mens/cerium-sv-hoody-0555",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：101,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/travels/arctceriumsvblk/", a8: "" }
   },
   {
     id: "arcteryx-thorium-hoody",
@@ -528,7 +529,8 @@ const JACKETS = [
     point: "1万円を切る登山用ダウン。重さはあるが、はじめての冬キャンプやハイキングにまず1着、という人に。",
     tags: ["最安クラス"],
     official: "https://decathlon.co.jp/",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：11,610円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/decathlon-japan/6733122732112/", a8: "" }
   },
   {
     id: "decathlon-forclaz-trek500",

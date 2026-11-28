@@ -69,7 +69,8 @@ const BAGS = [
     point: "テント泊の大定番。のびる生地で寝返りがラク。春〜秋の3シーズン用に迷ったらまずこれ。",
     tags: ["はじめて向け", "3シーズン"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121487",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：33,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/import-ss-shop/1121487/", a8: "" }
   },
   {
     id: "montbell-dh800-2",
@@ -185,7 +186,8 @@ const BAGS = [
     point: "化繊わたなので、ぬれても暖かさが落ちにくく、洗濯機で洗えます。重くて大きいぶん、価格はダウンの半分ほど。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121426",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：18,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/import-ss-shop/1121426/", a8: "" }
   },
 
   {
@@ -268,7 +270,8 @@ const BAGS = [
     point: "表地に防水透湿素材のオーロラテックス。結露にも強い国産シュラフで、永久保証つき。",
     tags: ["ぬれに強い", "3シーズン"],
     official: "https://store.nanga.jp/products/aurora-tex-light-380dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：49,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a031e/", a8: "" }
   },
   {
     id: "nanga-auroratex-light-480dx",
@@ -288,7 +291,8 @@ const BAGS = [
     point: "ダウン480gで快適0℃。秋のアルプスから残雪期の入り口まで、1本で広くカバー。",
     tags: ["ぬれに強い", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-480dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：55,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a032e/", a8: "" }
   },
   {
     id: "nanga-auroratex-light-630dx",
@@ -308,7 +312,8 @@ const BAGS = [
     point: "快適-6℃。晩秋〜残雪期のテント泊や、冬のキャンプにも使える暖かさ。",
     tags: ["晩秋・残雪期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/aurora-tex-light-630dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：55,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/nng00000005111/", a8: "" }
   },
   {
     id: "nanga-auroratex-light-780dx",
@@ -328,7 +333,8 @@ const BAGS = [
     point: "快適−10℃。雪の上のテントは結露や霜で寝袋がぬれやすいので、防水透湿の表地が心強い冬用。",
     tags: ["厳冬期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/aurora-tex-light-780dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/nng00000005120/", a8: "" }
   },
   {
     id: "nanga-auroratex-light-900dx",
@@ -348,7 +354,8 @@ const BAGS = [
     point: "ダウン900gで快適−14℃。寒がりの人や、真冬の高い山・北海道の雪山にも。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-900dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：72,270円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/tanabesp/cd117830/", a8: "" }
   },
 
   {
@@ -369,7 +376,8 @@ const BAGS = [
     point: "快適−20℃のシリーズ最強モデル。北海道や3,000m級の真冬、寒さが本当に苦手な人に。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-1100dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：90,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a036e/", a8: "" }
   },
   {
     id: "nanga-drydrate-310dx",
@@ -389,7 +397,8 @@ const BAGS = [
     point: "ダウン・生地・縫い糸まで撥水加工。湿気の多い夏山で、しぼみにくい軽量モデル。",
     tags: ["夏山", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-310dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：48,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a041e/", a8: "" }
   },
   {
     id: "nanga-drydrate-430dx",
@@ -409,7 +418,8 @@ const BAGS = [
     point: "撥水ダウンの3シーズン用。表地に防水の膜がないぶん、蒸れにくいのが特徴。",
     tags: ["3シーズン", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-430dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：53,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a042e/", a8: "" }
   },
   {
     id: "nanga-drydrate-470dx",
@@ -429,7 +439,8 @@ const BAGS = [
     point: "快適0℃で800g。夏のアルプスから秋口まで、寒がりの人にも余裕のある暖かさ。",
     tags: ["3シーズン", "寒がり向け"],
     official: "https://store.nanga.jp/products/drydrate-bag-470dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a043e/", a8: "" }
   },
   {
     id: "nanga-drydrate-630dx",
@@ -449,7 +460,8 @@ const BAGS = [
     point: "晩秋・残雪期向け。オーロラテックス630DXより130gほど軽い撥水モデル。",
     tags: ["晩秋・残雪期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-630dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：71,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a044e/", a8: "" }
   },
   {
     id: "nanga-drydrate-900dx",
@@ -469,7 +481,8 @@ const BAGS = [
     point: "快適−13℃の冬用。防水の表地ではなく撥水で、蒸れにくさを重視する人に。",
     tags: ["厳冬期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-900dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：84,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/n2620-2a045e/", a8: "" }
   },
   {
     id: "nanga-minimarhythm-half",
@@ -491,7 +504,8 @@ const BAGS = [
     point: "肩までのハーフサイズ。ダウンジャケットと組み合わせて使う、ULハイク向けの超軽量モデル。",
     tags: ["ハーフ", "最軽量クラス"],
     official: "https://store.nanga.jp/products/minimarhythm-half",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：40,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/selectzakkamu/minimarhythmhalf/", a8: "" }
   },
   {
     id: "nanga-minimarhythm-zero",
@@ -512,7 +526,8 @@ const BAGS = [
     point: "ナンガでいちばん軽いシリーズ。極薄の生地で350g前後、夏山を身軽に歩きたい人に。",
     tags: ["最軽量クラス", "夏山"],
     official: "https://store.nanga.jp/products/minimarhythm-zero",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：49,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/a-price/4938101074438/", a8: "" }
   },
   {
     id: "nanga-minimarhythm-5below",
@@ -533,7 +548,8 @@ const BAGS = [
     point: "想定−5℃で415g前後。3シーズン用としてはトップクラスの軽さ。",
     tags: ["最軽量クラス", "3シーズン"],
     official: "https://store.nanga.jp/products/minimarhythm-5below",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：57,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/selectzakkamu/minimarhythm5/", a8: "" }
   },
 
   // ===== イスカ (ISUKA) =====
@@ -556,7 +572,8 @@ const BAGS = [
     point: "水をはじく撥水ダウンを使った軽量モデル。湿気の多い日本の山で、ダウンがしぼみにくい。",
     tags: ["ぬれに強い", "3シーズン"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=157395471",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：39,600円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/isuka-147413/", a8: "" }
   },
   {
     id: "isuka-airplus-280",
@@ -576,7 +593,8 @@ const BAGS = [
     point: "820FPの上質なダウンで550g。3シーズン用ではトップクラスの軽さ。",
     tags: ["軽量", "3シーズン"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=157395605",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：43,560円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/isk00000000538/", a8: "" }
   },
   {
     id: "isuka-airplus-450",
@@ -596,7 +614,8 @@ const BAGS = [
     point: "840gで最低使用温度-7℃。秋の稜線のテント泊や、寒がりの人の3シーズン用に。",
     tags: ["寒がり向け", "軽量"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=153008055",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/isk00000000521/", a8: "" }
   },
   {
     id: "isuka-airplus-630",
@@ -616,7 +635,8 @@ const BAGS = [
     point: "約1kgで最低使用温度−15℃。冬用ではこの表でいちばん軽く、重さをおさえて雪山に行きたい人に。",
     tags: ["厳冬期", "軽量"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=153008220",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：85,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/isuka-152314/", a8: "" }
   },
   {
     id: "isuka-downplus-denali-900",
@@ -636,7 +656,8 @@ const BAGS = [
     point: "ダウン900gで最低使用温度−25℃。重くて大きいぶん、この暖かさで5万円台とお手ごろ。",
     tags: ["厳冬期", "コスパ"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=93223051",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：53,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturum/2838538/", a8: "" }
   },
   {
     id: "isuka-alphalite-neo-500",
@@ -657,7 +678,8 @@ const BAGS = [
     point: "化繊わたの3シーズン用。ぬれや汚れを気にせず使え、2万円台で買えます。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=191225149",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：21,780円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/isuka-111531/", a8: "" }
   },
 
   // ===== シートゥサミット (SEA TO SUMMIT) =====
@@ -679,7 +701,8 @@ const BAGS = [
     price: 64790,
     point: "下限-1℃で493g。下限0℃前後の3シーズン用のなかでは、この表でいちばん軽い1本。",
     tags: ["最軽量クラス", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：64,790円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001sts2404/", a8: "" }
   },
   {
     id: "seatosummit-sparkpro-m1c",
@@ -699,7 +722,8 @@ const BAGS = [
     price: 79090,
     point: "950FP以上の最高級ダウンを使った上位モデル。とにかく質のよいダウンで選びたい人に。",
     tags: ["最高級ダウン", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：79,090円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/st81446/", a8: "" }
   },
   {
     id: "seatosummit-spark-7c",
@@ -719,7 +743,8 @@ const BAGS = [
     price: 47520,
     point: "363gの夏用。山小屋泊や夏の低い山で、とにかく荷物を軽くしたい人に。",
     tags: ["夏山", "最軽量クラス"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：47,520円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/s07670/", a8: "" }
   },
   {
     id: "seatosummit-spark-m9c",
@@ -739,7 +764,8 @@ const BAGS = [
     price: 79090,
     point: "下限−9℃で730g。晩秋・残雪期向けとしては、この表でもかなり軽い部類。",
     tags: ["晩秋・残雪期", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：79,090円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/sts-st81452/", a8: "" }
   },
   {
     id: "seatosummit-sparkpro-m9c",
@@ -759,7 +785,8 @@ const BAGS = [
     price: 93500,
     point: "950FP以上のダウンを使った上位モデル。晩秋・残雪期の山を、質のよい1本で。",
     tags: ["晩秋・残雪期", "最高級ダウン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：93,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/s07669/", a8: "" }
   },
   {
     id: "seatosummit-spark-m18c",
@@ -779,7 +806,8 @@ const BAGS = [
     price: 100760,
     point: "快適−10℃で1.1kg。冬用のなかではかなり軽く、雪山の荷物を少しでも減らしたい人に。",
     tags: ["厳冬期", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：100,760円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001sts2411/", a8: "" }
   },
   {
     id: "seatosummit-ember-7c",
@@ -800,7 +828,8 @@ const BAGS = [
     shape: "キルト",
     point: "背中側のないキルト型。マットに固定して布団のように使います。夏山の軽量化に。",
     tags: ["キルト", "夏山"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：47,520円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/e-lodge-2/lst2-st81462/", a8: "" }
   },
   {
     id: "seatosummit-ember-m1c",
@@ -821,7 +850,8 @@ const BAGS = [
     shape: "キルト",
     point: "3シーズン用のキルト。寝返りしやすく、暑いときは広げて掛け布団のように使えます。",
     tags: ["キルト", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：61,820円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/s07678/", a8: "" }
   },
 
   // ===== ニーモ (NEMO) =====
@@ -844,7 +874,8 @@ const BAGS = [
     point: "ひじとひざのまわりが広いスプーン型。横向きで寝る人でも窮屈になりにくく、価格も手ごろ。",
     tags: ["コスパ", "ゆったり"],
     official: "https://nemoequipment.jp/products/disco%E2%84%A2-mens-endless-promise%C2%AE-30",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：37,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/westwebstore/689196-689197/", a8: "" }
   },
   {
     id: "nemo-disco-15",
@@ -885,7 +916,8 @@ const BAGS = [
     point: "800FPの撥水ダウンで700g。3シーズンのテント泊にちょうどいい、ニーモの山岳向けモデル。",
     tags: ["3シーズン", "コスパ"],
     official: "https://nemoequipment.jp/products/coda%E2%84%A2-endless-promise%C2%AE-25-35",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：36,300円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001nmo2502/", a8: "" }
   },
   {
     id: "nemo-coda-10-20",
@@ -905,7 +937,8 @@ const BAGS = [
     point: "快適−5℃で1.1kg。晩秋・残雪期のテント泊を、5万円以下でまかなえる1本。",
     tags: ["晩秋・残雪期", "コスパ"],
     official: "https://nemoequipment.jp/products/coda%E2%84%A2-endless-promise%C2%AE-10-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：49,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/sakaiya/202608211903/", a8: "" }
   },
   {
     id: "nemo-pulse-20-30",
@@ -926,7 +959,8 @@ const BAGS = [
     point: "1,000FPのダウンを使った、足元が袋になったキルト型。500gで快適1℃と、軽さは群を抜きます。",
     tags: ["キルト", "最高級ダウン"],
     official: "https://nemoequipment.jp/products/pulse%E2%84%A2-endless-promise-30-40",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：79,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001nmo2505/", a8: "" }
   },
   {
     id: "nemo-sonic-0",
@@ -946,7 +980,8 @@ const BAGS = [
     point: "快適−10℃の冬用。800FPの撥水ダウンを790g使った、ニーモの雪山向けモデル。",
     tags: ["厳冬期", "雪山テント泊"],
     official: "https://nemoequipment.jp/products/sonic%E2%84%A2-0",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：62,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/stridelab/soniczeroregular/", a8: "" }
   },
   {
     id: "nemo-sonic-m20",
@@ -966,7 +1001,8 @@ const BAGS = [
     point: "下限−29℃の厳冬期用。北海道や真冬の高い山など、きびしい寒さに。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://nemoequipment.jp/products/sonic%E2%84%A2-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：75,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/stridelab/sonic-20regular/", a8: "" }
   },
   {
     id: "nemo-soul-30-40",
@@ -986,7 +1022,8 @@ const BAGS = [
     point: "化繊わたで875g。化繊としては軽くて小さく、ぬれや汚れを気にせず使えます。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://nemoequipment.jp/products/soul%E2%84%A2-endless-promise%C2%AE-30-40",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：27,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001nmo2504/", a8: "" }
   },
   {
     id: "nemo-soul-15-25",
@@ -1006,7 +1043,8 @@ const BAGS = [
     point: "下限−9℃の化繊モデル。晩秋のキャンプや車中泊にも使いやすい価格。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://nemoequipment.jp/products/soul%E2%84%A2-endless-promise%C2%AE-10-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：29,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/27001nmo2503/", a8: "" }
   },
 
   // ===== イージスマックス (AEGISMAX) =====

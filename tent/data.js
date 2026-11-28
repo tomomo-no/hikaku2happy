@@ -60,7 +60,8 @@ const TENTS = [
     price: 28700,
     point: "2人用で1.36kg・3万円以下。ソロで広く使いたい人にも。",
     tags: ["コスパ", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：21,111円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/windhike/cnk2350ws020/", a8: "" }
   },
   {
     id: "naturehike-mongar-ul2",
@@ -78,7 +79,8 @@ const TENTS = [
     price: 33800,
     point: "入口が左右に2つ。2人で使っても出入りしやすいモデル。",
     tags: ["入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：26,990円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturehike-direct/cnk2550ws016-ps/", a8: "" }
   },
 
   // ===== モンベル (mont-bell) =====
@@ -219,7 +221,8 @@ const TENTS = [
     price: 73700,
     point: "ポール1本のシンプルな作りで700g台。軽さ最優先の人に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：73,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/heimat-berg/bas259003/", a8: "" }
   },
   {
     id: "bigagnes-copperspur-ul1",
@@ -238,7 +241,8 @@ const TENTS = [
     price: 86900,
     point: "900g台で自立式。前室も広めで、軽さと使いやすさのバランスが良い人気モデル。",
     tags: ["人気", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：86,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/ba-tcsul-125l/", a8: "" }
   },
   {
     id: "bigagnes-tigerwall-ul2",
@@ -276,7 +280,8 @@ const TENTS = [
     price: 107800,
     point: "広い前室が左右に2つ。2人でも荷物を置きやすい自立式。",
     tags: ["入口2つ", "前室広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：107,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/bga00000000048/", a8: "" }
   },
 
   // ===== ニーモ (NEMO) =====
@@ -297,7 +302,8 @@ const TENTS = [
     price: 79200,
     point: "657gの超軽量。ダブルウォールでこの軽さは、ULハイカーに人気。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：79,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/stridelab/horneteliteosmo1p/", a8: "" }
   },
   {
     id: "nemo-hornet-osmo2",
@@ -316,7 +322,8 @@ const TENTS = [
     price: 75900,
     point: "2人用で1kg以下。入口が左右にあり、ソロで広く使うのにも向いています。",
     tags: ["軽量", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：75,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/basecamp-saga/01001nmo2505/", a8: "" }
   },
   {
     id: "nemo-tani-osmo1",
@@ -334,7 +341,8 @@ const TENTS = [
     price: 88000,
     point: "日本の狭いテント場に合わせて作られた日本向けモデル。",
     tags: ["日本向け"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：88,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/nem417-001025-bbd001/", a8: "" }
   },
   {
     id: "nemo-tani-osmo2",
@@ -352,7 +360,8 @@ const TENTS = [
     price: 99000,
     point: "タニの2人用。自立式で設営場所を選びにくい。",
     tags: ["日本向け", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：99,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/nem417-002025-bbd002/", a8: "" }
   },
 
   // ===== プロモンテ (PUROMONTE) =====
@@ -372,7 +381,8 @@ const TENTS = [
     price: 59400,
     point: "ツエルト並みの軽さで、ポールで自立するシェルター。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/oxtos/ul-10/", a8: "" }
   },
   {
     id: "puromonte-vel10",
@@ -390,7 +400,8 @@ const TENTS = [
     price: 61600,
     point: "900gを切る自立式ダブルウォール。国内メーカーの超軽量モデル。",
     tags: ["軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：55,440円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/oxtos/vel-10/", a8: "" }
   },
   {
     id: "puromonte-vel20",
@@ -408,7 +419,8 @@ const TENTS = [
     price: 67100,
     point: "2人用で1kgを切る自立式。軽さと広さを両立。",
     tags: ["軽量", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,088円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturum/9983316/", a8: "" }
   },
   {
     id: "puromonte-vl19",
@@ -426,7 +438,8 @@ const TENTS = [
     price: 68200,
     point: "前室が奥行60cmと広め。外張りを付ければ冬山にも使える本格派。",
     tags: ["前室広め", "冬も使える"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：61,380円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/oxtos/vl-19_4s/", a8: "" }
   },
   {
     id: "puromonte-vl29",
@@ -444,7 +457,8 @@ const TENTS = [
     price: 73700,
     point: "VLシリーズの2人用。しっかりした作りの山岳テント。",
     tags: ["広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：54,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/milimart/500-vl29-bl/", a8: "" }
   },
 
   // ===== ヘリテイジ (HERITAGE) =====
@@ -464,7 +478,8 @@ const TENTS = [
     price: 49280,
     point: "540gと今回いちばん軽い自立式。狭さより軽さを取りたい人向け。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：53,350円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/xoverdomef/", a8: "" }
   },
   {
     id: "heritage-crossover",
@@ -500,7 +515,8 @@ const TENTS = [
     price: 63800,
     point: "2人用でも690g。広いのに軽い。",
     tags: ["超軽量", "シングルウォール", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：61,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/trail/crossdome2g2/", a8: "" }
   },
   {
     id: "heritage-kaya",
@@ -518,7 +534,8 @@ const TENTS = [
     price: 71500,
     point: "ダブルウォールなのに760g。結露を抑えたい軽量派に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：68,300円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/trail/crossdomekaya/", a8: "" }
   },
   {
     id: "heritage-hirevo",
@@ -536,7 +553,8 @@ const TENTS = [
     price: 62700,
     point: "日本製の軽量ダブルウォール。1kgを切る自立式。",
     tags: ["軽量", "日本製"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：57,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/trail/hirevo/", a8: "" }
   },
   {
     id: "heritage-hirevo2",
@@ -554,7 +572,8 @@ const TENTS = [
     price: 69300,
     point: "高さ115cmと今回トップクラスの天井の高さ。中で座っても頭がつかえにくい。",
     tags: ["天井高め", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：71,280円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/hi_revo2/", a8: "" }
   },
 
   // ===== アライテント (ARAI TENT) =====
@@ -592,7 +611,8 @@ const TENTS = [
     price: 68200,
     point: "2人用で980g。軽さと広さのバランスが良い国産テント。",
     tags: ["軽量", "日本製", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：68,200円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/mitsuyoshi/ari00000000545/", a8: "" }
   },
   {
     id: "arai-trekraise0",
@@ -683,7 +703,8 @@ const TENTS = [
     price: 53900,
     point: "ツノのように張り出した形で、寝床の両側に荷物スペースが生まれるユニークなテント。",
     tags: ["日本製", "個性派"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：53,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/p2chiba/10037639/", a8: "" }
   },
 
   // ===== ファイントラック (finetrack) =====
@@ -759,7 +780,8 @@ const TENTS = [
     price: 74800,
     point: "740gの軽さで前室も広め。軽さ重視の縦走に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：67,076円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/alpine-rose/1755/", a8: "" }
   },
   {
     id: "msr-freelite2",
@@ -777,7 +799,8 @@ const TENTS = [
     price: 81400,
     point: "2人用で910g。左右の入口と前室で、2人でも出入りしやすい。",
     tags: ["軽量", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：83,600円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/m-outdoor/mchi37065/", a8: "" }
   },
   {
     id: "msr-hubbahubba-lt2",
@@ -795,7 +818,8 @@ const TENTS = [
     price: null,
     point: "世界中で定番のハバハバの軽量版。自立式で入口が左右に2つ。",
     tags: ["定番", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：104,500円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturum/9980952/", a8: "" }
   },
 
   // ===== テラノバ (Terra Nova) =====
@@ -815,7 +839,8 @@ const TENTS = [
     price: 77000,
     point: "ダブルウォールで約600g。とにかく軽さを追求した人向けのトンネル型。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：60,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/toppin/tn-tlp1001/", a8: "" }
   },
   {
     id: "terranova-laser-compact1",
@@ -834,7 +859,8 @@ const TENTS = [
     price: 74800,
     point: "軽量テントの先駆け「レーサー」シリーズの定番。風に強いトンネル型。",
     tags: ["軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：74,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/westwebstore/716408-716409/", a8: "" }
   },
   {
     id: "terranova-laser-lite1",
@@ -853,7 +879,8 @@ const TENTS = [
     price: 59400,
     point: "レーサーシリーズで前室が広めのモデル。価格も比較的おさえめ。",
     tags: ["前室広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：59,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/crosscamper/tlc1001/", a8: "" }
   },
   {
     id: "terranova-solar-event2",
@@ -872,7 +899,8 @@ const TENTS = [
     price: 75900,
     point: "両側に奥行60cmの前室。2人で荷物が多くても余裕あり。",
     tags: ["前室広め", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：75,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/auroralodge-r/25ss-tse2001/", a8: "" }
   },
 
   // ===== ジーパックス (Zpacks) =====

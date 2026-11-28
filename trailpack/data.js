@@ -49,7 +49,8 @@ const PACKS = [
     point: "15Lで300gを切る軽さ。雨具や防寒着を入れても余裕があり、ファストハイクや日帰り登山にも。",
     tags: ["軽量", "ポール対応"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1133461",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：16,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/import-ss-shop/1133461/", a8: "" }
   },
   {
     id: "montbell-crossrunner20",
@@ -92,7 +93,8 @@ const PACKS = [
     price: 14300,
     point: "ソフトフラスク2本付きで1万円台。はじめてのベスト型にちょうどいい定番。",
     tags: ["はじめて向け", "フラスク付き"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：14,300円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/alpen/3842390134/", a8: "" }
   },
   {
     id: "salomon-adv-skin5",
@@ -112,7 +114,8 @@ const PACKS = [
     price: 17600,
     point: "体にぴったり張りつくフィットで揺れにくい。ショート〜ミドルのレース向け。",
     tags: ["フィット感", "フラスク付き", "ポケット多い"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：17,600円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/alpen/3842390135/", a8: "" }
   },
   {
     id: "salomon-adv-skin12",
@@ -132,7 +135,8 @@ const PACKS = [
     price: 19800,
     point: "ロングレースの定番。必携品をすべて入れても、走りながら前から出し入れできます。",
     tags: ["定番", "フラスク付き", "ポケット多い"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：19,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/aratal/sal-lc2464-300/", a8: "" }
   },
 
   // ===== ザ・ノース・フェイス (The North Face) =====
@@ -154,7 +158,8 @@ const PACKS = [
     price: 23100,
     point: "ポケットが細かく分かれていて、スマホ・行動食・手袋の置き場所が決めやすい。",
     tags: ["サイズ3展開", "ポケット多い"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：20,700円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/step-sports/nm62513-k/", a8: "" }
   },
   {
     id: "tnf-tr10",
@@ -174,7 +179,8 @@ const PACKS = [
     price: 24970,
     point: "TR 6の容量アップ版。雨具を下部ポケットに分けて入れられ、山での出し入れがラク。",
     tags: ["サイズ3展開", "ポケット多い"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：21,900円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/step-sports/nm62512-k/", a8: "" }
   },
 
   // ===== パーゴワークス (PaaGo WORKS) =====
@@ -196,7 +202,8 @@ const PACKS = [
     price: 22000,
     point: "日本のランナーの声で作られたモデル。胸の右にホイッスル付きで、日本人の体に合わせやすい。",
     tags: ["日本メーカー", "ポール対応"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：22,000円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/p22076/", a8: "" }
   },
   {
     id: "paagoworks-rush11r",
@@ -216,7 +223,8 @@ const PACKS = [
     price: 26400,
     point: "ハーネスだけで12ポケット。ヘッドランプ用の上部ポケットなど、山で使う道具の置き場が多い。",
     tags: ["日本メーカー", "ポケット多い", "ポール対応"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：26,400円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/p22077/", a8: "" }
   },
 
   // ===== ブラックダイヤモンド (Black Diamond) =====
@@ -237,6 +245,7 @@ const PACKS = [
     price: 20900,
     point: "折りたたみポール（Zポール）を背負ったまま出し入れできる。ポールを使う山岳レースや縦走に。",
     tags: ["ポール対応", "山岳向け"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：25,850円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/b17264/", a8: "" }
   }
 ];
