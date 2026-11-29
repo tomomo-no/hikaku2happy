@@ -89,6 +89,8 @@
         (b) =>
           "<tr>" +
           '<td><div class="model">' + thumb(b, "thumb") + '<span class="model-name"><span class="brand">' + esc(b.brand) + "</span><strong>" + esc(b.name) + "</strong>" + (b.shape ? '<small class="sub">' + esc(b.shape) + "</small>" : "") + (b.caution ? '<small class="sub">⚠ においの口コミあり</small>' : "") + "</span></div></td>" +
+          '<td class="num price">' + yen(b.price) + "</td>" +
+          '<td class="buy">' + buyLinks(b) + "</td>" +
           '<td class="num">' + b.weight + " g" + bar(b.weight, maxW) + "</td>" +
           '<td class="num">' + comfortCell(b) + "</td>" +
           '<td class="num">' + limitCell(b) + "</td>" +
@@ -96,8 +98,6 @@
           '<td class="wrap-cell">' + fillCell(b) + "</td>" +
           '<td class="wrap-cell">' + packedCell(b) + "</td>" +
           "<td>" + shellCell(b) + "</td>" +
-          '<td class="num price">' + yen(b.price) + "</td>" +
-          '<td class="buy">' + buyLinks(b) + "</td>" +
           "</tr>"
       )
       .join("");

@@ -76,6 +76,8 @@
         (h) =>
           "<tr>" +
           '<td><div class="model">' + thumb(h, "thumb") + '<span class="model-name"><span class="brand">' + esc(h.brand) + "</span><strong>" + esc(h.name) + "</strong>" + reviewLink(h) + "</span></div></td>" +
+          '<td class="num price">' + yen(h.price) + "</td>" +
+          '<td class="buy">' + buyLinks(h) + "</td>" +
           '<td class="num">' + h.lumens.toLocaleString() + " lm" + bar(h.lumens, maxL) + "</td>" +
           '<td class="num">' + h.weight + " g</td>" +
           "<td>" + (h.midRuntime ? esc(h.midRuntime) : "—") + "</td>" +
@@ -83,8 +85,6 @@
           '<td><span class="tag tag-' + (h.battery === "充電式" ? "charge" : "hybrid") + '">' + esc(h.battery) + "</span></td>" +
           "<td>" + esc(h.water) + "</td>" +
           "<td>" + esc(h.red) + "</td>" +
-          '<td class="num price">' + yen(h.price) + "</td>" +
-          '<td class="buy">' + buyLinks(h) + "</td>" +
           "</tr>"
       )
       .join("");

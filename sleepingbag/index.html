@@ -12,6 +12,7 @@
   <meta property="og:url" content="https://hikaku2happy.com/sleepingbag/">
   <link rel="canonical" href="https://hikaku2happy.com/sleepingbag/">
   <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://hikaku2happy.com/"}, {"@type": "ListItem", "position": 2, "name": "登山道具", "item": "https://hikaku2happy.com/#categories"}, {"@type": "ListItem", "position": 3, "name": "寝袋比較", "item": "https://hikaku2happy.com/sleepingbag/"}]}</script>
 </head>
 <body>
   <header class="site-header">
@@ -28,6 +29,14 @@
       </nav>
     </div>
   </header>
+
+  <nav class="crumbs-bar" aria-label="パンくずリスト">
+    <ol class="wrap crumbs-list">
+      <li><a href="/">トップ</a></li>
+      <li><a href="/#categories">登山道具</a></li>
+      <li aria-current="page">寝袋比較</li>
+    </ol>
+  </nav>
 
   <section class="hero">
     <div class="wrap">
@@ -81,6 +90,8 @@
           <thead>
             <tr>
               <th>モデル</th>
+              <th>参考価格</th>
+              <th>購入</th>
               <th>重さ<br><small>（本体）</small></th>
               <th>快適温度</th>
               <th>下限温度</th>
@@ -88,8 +99,6 @@
               <th>中わた<br><small>（FP・量）</small></th>
               <th>収納サイズ</th>
               <th>表地</th>
-              <th>参考価格</th>
-              <th>購入</th>
             </tr>
           </thead>
           <tbody id="tableBody"></tbody>
@@ -169,6 +178,7 @@
 
   <script src="/sleepingbag/data.js"></script>
   <script src="/sleepingbag/app.js"></script>
+  <script src="/layout.js"></script>
   <script>document.getElementById("total").textContent = BAGS.length;</script>
 </body>
 </html>

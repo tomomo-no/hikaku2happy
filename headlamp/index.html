@@ -12,6 +12,7 @@
   <meta property="og:url" content="https://hikaku2happy.com/headlamp/">
   <link rel="canonical" href="https://hikaku2happy.com/headlamp/">
   <link rel="stylesheet" href="/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://hikaku2happy.com/"}, {"@type": "ListItem", "position": 2, "name": "登山道具", "item": "https://hikaku2happy.com/#categories"}, {"@type": "ListItem", "position": 3, "name": "ヘッドランプ比較", "item": "https://hikaku2happy.com/headlamp/"}]}</script>
 </head>
 <body>
   <header class="site-header">
@@ -28,6 +29,14 @@
       </nav>
     </div>
   </header>
+
+  <nav class="crumbs-bar" aria-label="パンくずリスト">
+    <ol class="wrap crumbs-list">
+      <li><a href="/">トップ</a></li>
+      <li><a href="/#categories">登山道具</a></li>
+      <li aria-current="page">ヘッドランプ比較</li>
+    </ol>
+  </nav>
 
   <section class="hero">
     <div class="wrap">
@@ -77,6 +86,8 @@
           <thead>
             <tr>
               <th>モデル</th>
+              <th>参考価格</th>
+              <th>購入</th>
               <th>最大の明るさ</th>
               <th>重さ</th>
               <th>点灯時間<br><small>（中間の明るさ）</small></th>
@@ -84,8 +95,6 @@
               <th>電池</th>
               <th>防水</th>
               <th>赤色ライト</th>
-              <th>参考価格</th>
-              <th>購入</th>
             </tr>
           </thead>
           <tbody id="tableBody"></tbody>
@@ -130,5 +139,6 @@
 
   <script src="/headlamp/data.js"></script>
   <script src="/headlamp/app.js"></script>
+  <script src="/layout.js"></script>
 </body>
 </html>

@@ -34,6 +34,7 @@
     .summary li { margin: 6px 0; }
     @media (max-width: 760px) { .pc-grid { grid-template-columns: 1fr; } }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "トップ", "item": "https://hikaku2happy.com/"}, {"@type": "ListItem", "position": 2, "name": "登山道具", "item": "https://hikaku2happy.com/#categories"}, {"@type": "ListItem", "position": 3, "name": "インナーダウン比較", "item": "https://hikaku2happy.com/innerdown/"}]}</script>
 </head>
 <body>
   <p class="pr-bar"><span class="wrap" style="display:block">本ページはプロモーション（広告）を含みます</span></p>
@@ -52,6 +53,14 @@
       </nav>
     </div>
   </header>
+
+  <nav class="crumbs-bar" aria-label="パンくずリスト">
+    <ol class="wrap crumbs-list">
+      <li><a href="/">トップ</a></li>
+      <li><a href="/#categories">登山道具</a></li>
+      <li aria-current="page">インナーダウン比較</li>
+    </ol>
+  </nav>
 
   <section class="hero">
     <div class="wrap">
@@ -104,13 +113,13 @@
           <thead>
             <tr>
               <th>モデル</th>
+              <th>参考価格</th>
+              <th>購入</th>
               <th>形</th>
               <th>えり</th>
               <th>重さ</th>
               <th>フィル<br>パワー</th>
               <th>収納</th>
-              <th>参考価格</th>
-              <th>購入</th>
             </tr>
           </thead>
           <tbody id="tableBody"></tbody>
@@ -204,6 +213,7 @@
 
   <script src="/innerdown/data.js"></script>
   <script src="/innerdown/app.js"></script>
+  <script src="/layout.js"></script>
   <script>
     document.getElementById("total").textContent = INNERS.length;
     document.getElementById("brands").textContent = new Set(INNERS.map((j) => j.brand)).size;

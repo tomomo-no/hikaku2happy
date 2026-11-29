@@ -80,6 +80,8 @@
         (m) =>
           "<tr>" +
           '<td><div class="model">' + thumb(m, "thumb") + '<span class="model-name"><span class="brand">' + esc(m.brand) + "</span><strong>" + esc(m.name) + "</strong></span></div></td>" +
+          '<td class="num price">' + yen(m.price) + "</td>" +
+          '<td class="buy">' + buyLinks(m) + "</td>" +
           "<td>" + typeTag(m) + "</td>" +
           '<td class="num">R ' + m.r.toFixed(1) + bar(m.r, maxR) + "</td>" +
           "<td>" + esc(seasonOf(m)) + "</td>" +
@@ -87,8 +89,6 @@
           '<td class="num">' + m.thick + " cm</td>" +
           '<td class="num">' + sizeText(m) + "</td>" +
           '<td class="wrap-cell">' + esc(m.packed) + "</td>" +
-          '<td class="num price">' + yen(m.price) + "</td>" +
-          '<td class="buy">' + buyLinks(m) + "</td>" +
           "</tr>"
       )
       .join("");
