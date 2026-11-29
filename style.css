@@ -178,9 +178,6 @@ table.simple th { background: #f0eee7; font-size: 13px; }
   .site-header nav a:last-child { display: none; }
   .hero { padding: 32px 0 28px; }
 }
-@media (min-width: 761px) and (max-width: 1000px) {
-  .cards { display: none; }
-}
 
 /* トレランザック：折り返すセル（ポケットの位置・開け方など） */
 .spec-table td.wrap-cell { white-space: normal; min-width: 130px; max-width: 230px; font-size: 13px; line-height: 1.5; }
@@ -192,4 +189,19 @@ table.simple th { background: #f0eee7; font-size: 13px; }
   .logo { white-space: nowrap; font-size: 18px; }
   .site-header nav { gap: 10px; font-size: 12px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
   .site-header nav::-webkit-scrollbar { display: none; }
+}
+
+/* PC：商品をカードで並べる（「表で比べる」ボタンで表に切り替え） */
+@media (min-width: 761px) {
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; align-items: stretch; }
+  .table-scroll { display: none; }
+  body.view-table .cards { display: none; }
+  body.view-table .table-scroll { display: block; }
+  .card { display: flex; flex-direction: column; transition: border-color .15s, box-shadow .15s; }
+  .card:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(31, 42, 36, .08); }
+  .card .card-img { aspect-ratio: 16 / 10; }
+  .card .card-price { margin-top: auto; padding-top: 6px; }
+}
+@media (max-width: 760px) {
+  .view-switch { display: none; }
 }
