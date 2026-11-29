@@ -69,7 +69,9 @@ const BAGS = [
     point: "テント泊の大定番。のびる生地で寝返りがラク。春〜秋の3シーズン用に迷ったらまずこれ。",
     tags: ["はじめて向け", "3シーズン"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121487",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：33,000円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59f03fcd.83721d13.59f03fce.d6d661c4/?me_id=1310559&item_id=10048259&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fimport-ss-shop%2Fcabinet%2Fgoq034%2F1121487-1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59f03fcd.83721d13.59f03fce.d6d661c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimport-ss-shop%2F1121487%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "montbell-dh800-2",
@@ -185,7 +187,9 @@ const BAGS = [
     point: "化繊わたなので、ぬれても暖かさが落ちにくく、洗濯機で洗えます。重くて大きいぶん、価格はダウンの半分ほど。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121426",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：18,900円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59f03fcd.83721d13.59f03fce.d6d661c4/?me_id=1310559&item_id=10047875&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fimport-ss-shop%2Fcabinet%2Fgoq031%2F51891_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59f03fcd.83721d13.59f03fce.d6d661c4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimport-ss-shop%2F1121426%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   {
@@ -268,7 +272,9 @@ const BAGS = [
     point: "表地に防水透湿素材のオーロラテックス。結露にも強い国産シュラフで、永久保証つき。",
     tags: ["ぬれに強い", "3シーズン"],
     official: "https://store.nanga.jp/products/aurora-tex-light-380dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：49,500円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001245&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656423%2Fimgrc0193501775.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a031e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-auroratex-light-480dx",
@@ -288,7 +294,9 @@ const BAGS = [
     point: "ダウン480gで快適0℃。秋のアルプスから残雪期の入り口まで、1本で広くカバー。",
     tags: ["ぬれに強い", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-480dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：55,000円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001250&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656422%2Fimgrc0193501842.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a032e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-auroratex-light-630dx",
@@ -308,7 +316,9 @@ const BAGS = [
     point: "快適-6℃。晩秋〜残雪期のテント泊や、冬のキャンプにも使える暖かさ。",
     tags: ["晩秋・残雪期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/aurora-tex-light-630dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：55,000円～（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10076156&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-4%2Fnng00000005111.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fnng00000005111%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-auroratex-light-780dx",
@@ -328,7 +338,9 @@ const BAGS = [
     point: "快適−10℃。雪の上のテントは結露や霜で寝袋がぬれやすいので、防水透湿の表地が心強い冬用。",
     tags: ["厳冬期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/aurora-tex-light-780dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,800円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10076151&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-4%2Fnng00000005120.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fnng00000005120%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-auroratex-light-900dx",
@@ -348,7 +360,9 @@ const BAGS = [
     point: "ダウン900gで快適−14℃。寒がりの人や、真冬の高い山・北海道の雪山にも。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-900dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：72,270円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8f4.0453c7c6.5a1af8f5.8ce29cce/?me_id=1226696&item_id=10172119&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftanabesp%2Fcabinet%2F2026-1028%2Fcd117830.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8f4.0453c7c6.5a1af8f5.8ce29cce/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftanabesp%2Fcd117830%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   {
@@ -369,7 +383,9 @@ const BAGS = [
     point: "快適−20℃のシリーズ最強モデル。北海道や3,000m級の真冬、寒さが本当に苦手な人に。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://store.nanga.jp/products/aurora-tex-light-1100dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：90,200円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001247&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656406%2Fimgrc0193501899.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a036e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-drydrate-310dx",
@@ -389,7 +405,9 @@ const BAGS = [
     point: "ダウン・生地・縫い糸まで撥水加工。湿気の多い夏山で、しぼみにくい軽量モデル。",
     tags: ["夏山", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-310dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：48,400円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001251&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656513%2Fimgrc0193509729.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a041e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-drydrate-430dx",
@@ -409,7 +427,9 @@ const BAGS = [
     point: "撥水ダウンの3シーズン用。表地に防水の膜がないぶん、蒸れにくいのが特徴。",
     tags: ["3シーズン", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-430dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：53,900円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001253&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656509%2Fimgrc0193509850.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a042e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-drydrate-470dx",
@@ -429,7 +449,9 @@ const BAGS = [
     point: "快適0℃で800g。夏のアルプスから秋口まで、寒がりの人にも余裕のある暖かさ。",
     tags: ["3シーズン", "寒がり向け"],
     official: "https://store.nanga.jp/products/drydrate-bag-470dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,400円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001252&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656507%2Fimgrc0193538222.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a043e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-drydrate-630dx",
@@ -449,7 +471,9 @@ const BAGS = [
     point: "晩秋・残雪期向け。オーロラテックス630DXより130gほど軽い撥水モデル。",
     tags: ["晩秋・残雪期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-630dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：71,500円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001254&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656459%2Fimgrc0193539270.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a044e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-drydrate-900dx",
@@ -469,7 +493,9 @@ const BAGS = [
     point: "快適−13℃の冬用。防水の表地ではなく撥水で、蒸れにくさを重視する人に。",
     tags: ["厳冬期", "ぬれに強い"],
     official: "https://store.nanga.jp/products/drydrate-bag-900dx",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：84,700円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10001258&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F13656404%2F13656449%2Fimgrc0193539354.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fn2620-2a045e%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-minimarhythm-half",
@@ -491,7 +517,9 @@ const BAGS = [
     point: "肩までのハーフサイズ。ダウンジャケットと組み合わせて使う、ULハイク向けの超軽量モデル。",
     tags: ["ハーフ", "最軽量クラス"],
     official: "https://store.nanga.jp/products/minimarhythm-half",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：40,700円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af927.35bb2e37.5a1af928.91c08941/?me_id=1314733&item_id=10039242&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fselectzakkamu%2Fcabinet%2Fitem20%2Fminimarhythmhalf_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af927.35bb2e37.5a1af928.91c08941/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectzakkamu%2Fminimarhythmhalf%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-minimarhythm-zero",
@@ -512,7 +540,9 @@ const BAGS = [
     point: "ナンガでいちばん軽いシリーズ。極薄の生地で350g前後、夏山を身軽に歩きたい人に。",
     tags: ["最軽量クラス", "夏山"],
     official: "https://store.nanga.jp/products/minimarhythm-zero",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：49,500円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af929.aa64693e.5a1af92a.74436797/?me_id=1243088&item_id=11070414&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fa-price%2Fcabinet%2Fpics%2F540%2F4938101074438.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af929.aa64693e.5a1af92a.74436797/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F4938101074438%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nanga-minimarhythm-5below",
@@ -533,7 +563,9 @@ const BAGS = [
     point: "想定−5℃で415g前後。3シーズン用としてはトップクラスの軽さ。",
     tags: ["最軽量クラス", "3シーズン"],
     official: "https://store.nanga.jp/products/minimarhythm-5below",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：57,200円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af927.35bb2e37.5a1af928.91c08941/?me_id=1314733&item_id=10039244&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fselectzakkamu%2Fcabinet%2Fitem20%2Fminimarhythm5_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af927.35bb2e37.5a1af928.91c08941/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fselectzakkamu%2Fminimarhythm5%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== イスカ (ISUKA) =====
@@ -556,7 +588,9 @@ const BAGS = [
     point: "水をはじく撥水ダウンを使った軽量モデル。湿気の多い日本の山で、ダウンがしぼみにくい。",
     tags: ["ぬれに強い", "3シーズン"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=157395471",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：39,600円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10204338&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1001%2F4%2Fisuka-147413.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Fisuka-147413%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "isuka-airplus-280",
@@ -576,7 +610,9 @@ const BAGS = [
     point: "820FPの上質なダウンで550g。3シーズン用ではトップクラスの軽さ。",
     tags: ["軽量", "3シーズン"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=157395605",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：43,560円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10058479&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-2%2Fisk00000000538.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fisk00000000538%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "isuka-airplus-450",
@@ -596,7 +632,9 @@ const BAGS = [
     point: "840gで最低使用温度-7℃。秋の稜線のテント泊や、寒がりの人の3シーズン用に。",
     tags: ["寒がり向け", "軽量"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=153008055",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,400円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10053899&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-2%2Fisk00000000521.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fisk00000000521%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "isuka-airplus-630",
@@ -616,7 +654,9 @@ const BAGS = [
     point: "約1kgで最低使用温度−15℃。冬用ではこの表でいちばん軽く、重さをおさえて雪山に行きたい人に。",
     tags: ["厳冬期", "軽量"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=153008220",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：85,800円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10204374&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1001%2F4%2Fisuka-152314.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Fisuka-152314%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "isuka-downplus-denali-900",
@@ -636,7 +676,9 @@ const BAGS = [
     point: "ダウン900gで最低使用温度−25℃。重くて大きいぶん、この暖かさで5万円台とお手ごろ。",
     tags: ["厳冬期", "コスパ"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=93223051",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：53,900円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af87c.2d091503.5a1af87d.84f3d425/?me_id=1196403&item_id=16766112&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturum%2Fcabinet%2Fgoods%2F028385%2F38_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af87c.2d091503.5a1af87d.84f3d425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturum%2F2838538%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "isuka-alphalite-neo-500",
@@ -657,7 +699,9 @@ const BAGS = [
     point: "化繊わたの3シーズン用。ぬれや汚れを気にせず使え、2万円台で買えます。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://isuka-kistore.shop-pro.jp/?pid=191225149",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：21,780円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10209149&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1001%2F5%2Fisuka-111531.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Fisuka-111531%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== シートゥサミット (SEA TO SUMMIT) =====
@@ -679,7 +723,9 @@ const BAGS = [
     price: 64790,
     point: "下限-1℃で493g。下限0℃前後の3シーズン用のなかでは、この表でいちばん軽い1本。",
     tags: ["最軽量クラス", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：64,790円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10004502&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods24%2Fdir1%2F27001sts2404.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001sts2404%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-sparkpro-m1c",
@@ -699,7 +745,9 @@ const BAGS = [
     price: 79090,
     point: "950FP以上の最高級ダウンを使った上位モデル。とにかく質のよいダウンで選びたい人に。",
     tags: ["最高級ダウン", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：79,090円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10048812&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20240710%2Fst81446_24ss_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fst81446%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-spark-7c",
@@ -719,7 +767,9 @@ const BAGS = [
     price: 47520,
     point: "363gの夏用。山小屋泊や夏の低い山で、とにかく荷物を軽くしたい人に。",
     tags: ["夏山", "最軽量クラス"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：47,520円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10091211&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem175%2Fitem_s07670_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fs07670%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-spark-m9c",
@@ -739,7 +789,9 @@ const BAGS = [
     price: 79090,
     point: "下限−9℃で730g。晩秋・残雪期向けとしては、この表でもかなり軽い部類。",
     tags: ["晩秋・残雪期", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：79,090円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10048325&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko7%2Fst814m_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fsts-st81452%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-sparkpro-m9c",
@@ -759,7 +811,9 @@ const BAGS = [
     price: 93500,
     point: "950FP以上のダウンを使った上位モデル。晩秋・残雪期の山を、質のよい1本で。",
     tags: ["晩秋・残雪期", "最高級ダウン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：93,500円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10091209&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem175%2Fitem_s07669_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fs07669%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-spark-m18c",
@@ -779,7 +833,9 @@ const BAGS = [
     price: 100760,
     point: "快適−10℃で1.1kg。冬用のなかではかなり軽く、雪山の荷物を少しでも減らしたい人に。",
     tags: ["厳冬期", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：100,760円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10005697&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods24%2Fdir5%2F27001sts2411.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001sts2411%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-ember-7c",
@@ -800,7 +856,9 @@ const BAGS = [
     shape: "キルト",
     point: "背中側のないキルト型。マットに固定して布団のように使います。夏山の軽量化に。",
     tags: ["キルト", "夏山"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：47,520円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a13123b.a8be27ba.5a13123c.ec1c153d/?me_id=1277977&item_id=10077382&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fe-lodge-2%2Fcabinet%2Fod-lst-st02%2Flst2-st81462.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a13123b.a8be27ba.5a13123c.ec1c153d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fe-lodge-2%2Flst2-st81462%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "seatosummit-ember-m1c",
@@ -821,7 +879,9 @@ const BAGS = [
     shape: "キルト",
     point: "3シーズン用のキルト。寝返りしやすく、暑いときは広げて掛け布団のように使えます。",
     tags: ["キルト", "3シーズン"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：61,820円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10091253&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem221%2Fitem_s07678_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fs07678%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== ニーモ (NEMO) =====
@@ -844,7 +904,9 @@ const BAGS = [
     point: "ひじとひざのまわりが広いスプーン型。横向きで寝る人でも窮屈になりにくく、価格も手ごろ。",
     tags: ["コスパ", "ゆったり"],
     official: "https://nemoequipment.jp/products/disco%E2%84%A2-mens-endless-promise%C2%AE-30",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：37,400円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8aa.6931722c.5a1af8ab.87547cf2/?me_id=1335342&item_id=10789923&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwestwebstore%2Fcabinet%2Fitem_images%2F689100%2F689196-689197.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8aa.6931722c.5a1af8ab.87547cf2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwestwebstore%2F689196-689197%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-disco-15",
@@ -885,7 +947,9 @@ const BAGS = [
     point: "800FPの撥水ダウンで700g。3シーズンのテント泊にちょうどいい、ニーモの山岳向けモデル。",
     tags: ["3シーズン", "コスパ"],
     official: "https://nemoequipment.jp/products/coda%E2%84%A2-endless-promise%C2%AE-25-35",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：36,300円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10006543&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods25%2Fdir3%2F27001nmo2502.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001nmo2502%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-coda-10-20",
@@ -905,7 +969,9 @@ const BAGS = [
     point: "快適−5℃で1.1kg。晩秋・残雪期のテント泊を、5万円以下でまかなえる1本。",
     tags: ["晩秋・残雪期", "コスパ"],
     official: "https://nemoequipment.jp/products/coda%E2%84%A2-endless-promise%C2%AE-10-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：49,500円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af95b.97944b5d.5a1af95c.ad80c596/?me_id=1191679&item_id=10147342&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsakaiya%2Fcabinet%2Fnemo%2Fcoda-ep-10-20_01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af95b.97944b5d.5a1af95c.ad80c596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakaiya%2F202608211903%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-pulse-20-30",
@@ -926,7 +992,9 @@ const BAGS = [
     point: "1,000FPのダウンを使った、足元が袋になったキルト型。500gで快適1℃と、軽さは群を抜きます。",
     tags: ["キルト", "最高級ダウン"],
     official: "https://nemoequipment.jp/products/pulse%E2%84%A2-endless-promise-30-40",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：79,200円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10006571&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods25%2Fdir3%2F27001nmo2505.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001nmo2505%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-sonic-0",
@@ -946,7 +1014,9 @@ const BAGS = [
     point: "快適−10℃の冬用。800FPの撥水ダウンを790g使った、ニーモの雪山向けモデル。",
     tags: ["厳冬期", "雪山テント泊"],
     official: "https://nemoequipment.jp/products/sonic%E2%84%A2-0",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：62,700円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af867.480dd156.5a1af868.6cebcfa1/?me_id=1382879&item_id=10002603&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fstridelab%2Fcabinet%2F11729967%2F12818735%2F12871383%2Fsonic_zero_main2.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af867.480dd156.5a1af868.6cebcfa1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstridelab%2Fsoniczeroregular%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-sonic-m20",
@@ -966,7 +1036,9 @@ const BAGS = [
     point: "下限−29℃の厳冬期用。北海道や真冬の高い山など、きびしい寒さに。",
     tags: ["厳冬期", "寒がり向け"],
     official: "https://nemoequipment.jp/products/sonic%E2%84%A2-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：75,900円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af867.480dd156.5a1af868.6cebcfa1/?me_id=1382879&item_id=10002604&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fstridelab%2Fcabinet%2F11729967%2F12818735%2F12871526%2Fsonic_20_main2.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af867.480dd156.5a1af868.6cebcfa1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstridelab%2Fsonic-20regular%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-soul-30-40",
@@ -986,7 +1058,9 @@ const BAGS = [
     point: "化繊わたで875g。化繊としては軽くて小さく、ぬれや汚れを気にせず使えます。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://nemoequipment.jp/products/soul%E2%84%A2-endless-promise%C2%AE-30-40",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：27,500円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10006544&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods25%2Fdir3%2F27001nmo2504.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001nmo2504%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-soul-15-25",
@@ -1006,7 +1080,9 @@ const BAGS = [
     point: "下限−9℃の化繊モデル。晩秋のキャンプや車中泊にも使いやすい価格。",
     tags: ["コスパ", "ぬれに強い"],
     official: "https://nemoequipment.jp/products/soul%E2%84%A2-endless-promise%C2%AE-10-20",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：29,700円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10006546&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods25%2Fdir3%2F27001nmo2503.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F27001nmo2503%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== イージスマックス (AEGISMAX) =====

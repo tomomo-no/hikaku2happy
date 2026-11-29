@@ -460,7 +460,9 @@ const JACKETS = [
     point: "1000FPのダウンをたっぷり入れた冬用。厚手なのに400g台で、雪山のテント場や冬の写真撮影に。",
     tags: ["1000FP", "冬山", "見た目◎"],
     official: "https://arcteryx.com/us/jp/shop/mens/cerium-sv-hoody-0555",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：101,200円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a13059c.9b5a2e0a.5a13059d.f244d435/?me_id=1212300&item_id=10012032&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftravels%2Fcabinet%2F12780826%2Fceriumsvblklogo.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a13059c.9b5a2e0a.5a13059d.f244d435/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftravels%2Farctceriumsvblk%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arcteryx-thorium-hoody",
@@ -528,7 +530,9 @@ const JACKETS = [
     point: "1万円を切る登山用ダウン。重さはあるが、はじめての冬キャンプやハイキングにまず1着、という人に。",
     tags: ["最安クラス"],
     official: "https://decathlon.co.jp/",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：11,610円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59f1b94a.d940962e.59f1b94b.70fd4162/?me_id=1402270&item_id=10002958&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fdecathlon-japan%2Fcabinet%2Fkoushiki-logo3%2F9027751_thumb.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59f1b94a.d940962e.59f1b94b.70fd4162/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdecathlon-japan%2F6733122732112%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "decathlon-forclaz-trek500",

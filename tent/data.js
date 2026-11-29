@@ -60,7 +60,9 @@ const TENTS = [
     price: 28700,
     point: "2人用で1.36kg・3万円以下。ソロで広く使いたい人にも。",
     tags: ["コスパ", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：21,111円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af850.bd9198e8.5a1af851.7a04d260/?me_id=1440997&item_id=10000012&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwindhike%2Fcabinet%2F13627202%2F0-4.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af850.bd9198e8.5a1af851.7a04d260/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwindhike%2Fcnk2350ws020%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "naturehike-mongar-ul2",
@@ -78,7 +80,9 @@ const TENTS = [
     price: 33800,
     point: "入口が左右に2つ。2人で使っても出入りしやすいモデル。",
     tags: ["入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：26,990円～（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130cc9.0366a257.5a130cca.586f7c06/?me_id=1409896&item_id=10001760&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturehike-direct%2Fcabinet%2F08942882%2F11547168%2F01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130cc9.0366a257.5a130cca.586f7c06/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturehike-direct%2Fcnk2550ws016-ps%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== モンベル (mont-bell) =====
@@ -219,7 +223,9 @@ const TENTS = [
     price: 73700,
     point: "ポール1本のシンプルな作りで700g台。軽さ最優先の人に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：73,700円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af85b.67102d70.5a1af85c.5571f1e4/?me_id=1305728&item_id=10024807&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fheimat-berg%2Fcabinet%2Fbigagnes%2Fbas259003_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af85b.67102d70.5a1af85c.5571f1e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fheimat-berg%2Fbas259003%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "bigagnes-copperspur-ul1",
@@ -238,7 +244,9 @@ const TENTS = [
     price: 86900,
     point: "900g台で自立式。前室も広めで、軽さと使いやすさのバランスが良い人気モデル。",
     tags: ["人気", "軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：86,900円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10050843&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20251128%2Fba-tcsul-125l_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fba-tcsul-125l%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "bigagnes-tigerwall-ul2",
@@ -276,7 +284,9 @@ const TENTS = [
     price: 107800,
     point: "広い前室が左右に2つ。2人でも荷物を置きやすい自立式。",
     tags: ["入口2つ", "前室広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：107,800円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10072677&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-1%2Fbga00000000048.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fbga00000000048%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== ニーモ (NEMO) =====
@@ -297,7 +307,9 @@ const TENTS = [
     price: 79200,
     point: "657gの超軽量。ダブルウォールでこの軽さは、ULハイカーに人気。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：79,200円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af867.480dd156.5a1af868.6cebcfa1/?me_id=1382879&item_id=10002024&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fstridelab%2Fcabinet%2F11729967%2F12818735%2F12819557%2Fimgrc0129737390.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af867.480dd156.5a1af868.6cebcfa1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fstridelab%2Fhorneteliteosmo1p%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-hornet-osmo2",
@@ -316,7 +328,9 @@ const TENTS = [
     price: 75900,
     point: "2人用で1kg以下。入口が左右にあり、ソロで広く使うのにも向いています。",
     tags: ["軽量", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：75,900円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10006547&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods25%2Fdir3%2F01001nmo2505.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F01001nmo2505%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-tani-osmo1",
@@ -334,7 +348,9 @@ const TENTS = [
     price: 88000,
     point: "日本の狭いテント場に合わせて作られた日本向けモデル。",
     tags: ["日本向け"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：88,000円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10199089&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1058%2Fnem417-001025-bbd001.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Fnem417-001025-bbd001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "nemo-tani-osmo2",
@@ -352,7 +368,9 @@ const TENTS = [
     price: 99000,
     point: "タニの2人用。自立式で設営場所を選びにくい。",
     tags: ["日本向け", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：99,000円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10199091&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1058%2Fnem417-002025-bbd002.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Fnem417-002025-bbd002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== プロモンテ (PUROMONTE) =====
@@ -372,7 +390,9 @@ const TENTS = [
     price: 59400,
     point: "ツエルト並みの軽さで、ポールで自立するシェルター。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,400円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af876.462a57fe.5a1af877.2ac1cb71/?me_id=1215030&item_id=10004230&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Foxtos%2Fcabinet%2Fwebmaster%2Fproduct%2Fpuromonte%2Fimgrc0105596990.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af876.462a57fe.5a1af877.2ac1cb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foxtos%2Ful-10%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "puromonte-vel10",
@@ -390,7 +410,9 @@ const TENTS = [
     price: 61600,
     point: "900gを切る自立式ダブルウォール。国内メーカーの超軽量モデル。",
     tags: ["軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：55,440円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af876.462a57fe.5a1af877.2ac1cb71/?me_id=1215030&item_id=10004226&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Foxtos%2Fcabinet%2Fwebmaster%2Fproduct%2Fpuromonte%2Fimgrc0105552746.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af876.462a57fe.5a1af877.2ac1cb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foxtos%2Fvel-10%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "puromonte-vel20",
@@ -408,7 +430,9 @@ const TENTS = [
     price: 67100,
     point: "2人用で1kgを切る自立式。軽さと広さを両立。",
     tags: ["軽量", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,088円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af87c.2d091503.5a1af87d.84f3d425/?me_id=1196403&item_id=18750033&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturum%2Fcabinet%2Fgoods%2F099833%2F16_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af87c.2d091503.5a1af87d.84f3d425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturum%2F9983316%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "puromonte-vl19",
@@ -426,7 +450,9 @@ const TENTS = [
     price: 68200,
     point: "前室が奥行60cmと広め。外張りを付ければ冬山にも使える本格派。",
     tags: ["前室広め", "冬も使える"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：61,380円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af876.462a57fe.5a1af877.2ac1cb71/?me_id=1215030&item_id=10004273&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Foxtos%2Fcabinet%2Fwebmaster%2Fproduct%2Fpuromonte%2Fm_vl19_zoom001.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af876.462a57fe.5a1af877.2ac1cb71/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Foxtos%2Fvl-19_4s%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "puromonte-vl29",
@@ -444,7 +470,9 @@ const TENTS = [
     price: 73700,
     point: "VLシリーズの2人用。しっかりした作りの山岳テント。",
     tags: ["広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：54,800円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af880.08583561.5a1af881.afd925de/?me_id=1404180&item_id=10000298&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmilimart%2Fcabinet%2F08542692%2F10448723%2F11886576%2Fimgrc0122729637.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af880.08583561.5a1af881.afd925de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmilimart%2F500-vl29-bl%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== ヘリテイジ (HERITAGE) =====
@@ -464,7 +492,9 @@ const TENTS = [
     price: 49280,
     point: "540gと今回いちばん軽い自立式。狭さより軽さを取りたい人向け。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：53,350円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10051911&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20260508%2Fxoverdomef_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fxoverdomef%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "heritage-crossover",
@@ -500,7 +530,9 @@ const TENTS = [
     price: 63800,
     point: "2人用でも690g。広いのに軽い。",
     tags: ["超軽量", "シングルウォール", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：61,800円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af88c.a501e30f.5a1af88d.3caec780/?me_id=1235177&item_id=10003675&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftrail%2Fcabinet%2Frainwear%2Fcrossdome220262.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af88c.a501e30f.5a1af88d.3caec780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrail%2Fcrossdome2g2%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "heritage-kaya",
@@ -518,7 +550,9 @@ const TENTS = [
     price: 71500,
     point: "ダブルウォールなのに760g。結露を抑えたい軽量派に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：68,300円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af88c.a501e30f.5a1af88d.3caec780/?me_id=1235177&item_id=10005015&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftrail%2Fcabinet%2Frainwear%2Fcrossdomekaya1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af88c.a501e30f.5a1af88d.3caec780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrail%2Fcrossdomekaya%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "heritage-hirevo",
@@ -536,7 +570,9 @@ const TENTS = [
     price: 62700,
     point: "日本製の軽量ダブルウォール。1kgを切る自立式。",
     tags: ["軽量", "日本製"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：57,000円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af88c.a501e30f.5a1af88d.3caec780/?me_id=1235177&item_id=10003323&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftrail%2Fcabinet%2F00610255%2Fhirebonew.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af88c.a501e30f.5a1af88d.3caec780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrail%2Fhirevo%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "heritage-hirevo2",
@@ -554,7 +590,9 @@ const TENTS = [
     price: 69300,
     point: "高さ115cmと今回トップクラスの天井の高さ。中で座っても頭がつかえにくい。",
     tags: ["天井高め", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：71,280円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10047606&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko5%2Fht_hirevo_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fhi_revo2%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== アライテント (ARAI TENT) =====
@@ -592,7 +630,9 @@ const TENTS = [
     price: 68200,
     point: "2人用で980g。軽さと広さのバランスが良い国産テント。",
     tags: ["軽量", "日本製", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：68,200円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10067134&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-1%2Fari00000000545.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari00000000545%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-trekraise0",
@@ -683,7 +723,9 @@ const TENTS = [
     price: 53900,
     point: "ツノのように張り出した形で、寝床の両側に荷物スペースが生まれるユニークなテント。",
     tags: ["日本製", "個性派"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：53,900円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a133c5b.377caaf9.5a133c5c.fb02a978/?me_id=1439125&item_id=10002636&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fp2chiba%2Fcabinet%2Fshohin201511%2Fonidome1.gif%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a133c5b.377caaf9.5a133c5c.fb02a978/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp2chiba%2F10037639%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== ファイントラック (finetrack) =====
@@ -759,7 +801,9 @@ const TENTS = [
     price: 74800,
     point: "740gの軽さで前室も広め。軽さ重視の縦走に。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：67,076円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8a4.0110c7c8.5a1af8a5.58deff45/?me_id=1356756&item_id=10051255&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Falpine-rose%2Fcabinet%2F360%2F251%2F1755.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8a4.0110c7c8.5a1af8a5.58deff45/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpine-rose%2F1755%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "msr-freelite2",
@@ -777,7 +821,9 @@ const TENTS = [
     price: 81400,
     point: "2人用で910g。左右の入口と前室で、2人でも出入りしやすい。",
     tags: ["軽量", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：83,600円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8a6.ab945649.5a1af8a7.f50cb944/?me_id=1277982&item_id=10044059&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fm-outdoor%2Fcabinet%2Fitem%2Fmsr%2Fmchi37065.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8a6.ab945649.5a1af8a7.f50cb944/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fm-outdoor%2Fmchi37065%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "msr-hubbahubba-lt2",
@@ -795,7 +841,9 @@ const TENTS = [
     price: null,
     point: "世界中で定番のハバハバの軽量版。自立式で入口が左右に2つ。",
     tags: ["定番", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：104,500円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af87c.2d091503.5a1af87d.84f3d425/?me_id=1196403&item_id=18751572&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturum%2Fcabinet%2Fgoods%2F099809%2F52_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af87c.2d091503.5a1af87d.84f3d425/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturum%2F9980952%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== テラノバ (Terra Nova) =====
@@ -815,7 +863,9 @@ const TENTS = [
     price: 77000,
     point: "ダブルウォールで約600g。とにかく軽さを追求した人向けのトンネル型。",
     tags: ["超軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：60,000円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8a8.8f9c0a9a.5a1af8a9.cfce7a45/?me_id=1296749&item_id=10230653&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftoppin%2Fcabinet%2Ft%2Fte%2Ftn-tlp1001.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8a8.8f9c0a9a.5a1af8a9.cfce7a45/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoppin%2Ftn-tlp1001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "terranova-laser-compact1",
@@ -834,7 +884,9 @@ const TENTS = [
     price: 74800,
     point: "軽量テントの先駆け「レーサー」シリーズの定番。風に強いトンネル型。",
     tags: ["軽量"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：74,800円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8aa.6931722c.5a1af8ab.87547cf2/?me_id=1335342&item_id=10775956&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwestwebstore%2Fcabinet%2Fitem_images%2F716400%2F716408-716409.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8aa.6931722c.5a1af8ab.87547cf2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwestwebstore%2F716408-716409%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "terranova-laser-lite1",
@@ -853,7 +905,9 @@ const TENTS = [
     price: 59400,
     point: "レーサーシリーズで前室が広めのモデル。価格も比較的おさえめ。",
     tags: ["前室広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：59,400円（税込、送料別）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1317ca.1ec587cb.5a1317cb.408a76f4/?me_id=1300791&item_id=10202296&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcrosscamper%2Fcabinet%2Fcoupon%2F1008%2Ftlc1001.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1317ca.1ec587cb.5a1317cb.408a76f4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcrosscamper%2Ftlc1001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "terranova-solar-event2",
@@ -872,7 +926,9 @@ const TENTS = [
     price: 75900,
     point: "両側に奥行60cmの前室。2人で荷物が多くても余裕あり。",
     tags: ["前室広め", "入口2つ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：75,900円（税込、送料無料）（2026/11/29時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8b0.15ff3d08.5a1af8b1.29d8441e/?me_id=1427319&item_id=10000663&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fauroralodge-r%2Fcabinet%2F10839627%2F11923589%2Fimgrc0172570547.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8b0.15ff3d08.5a1af8b1.29d8441e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fauroralodge-r%2F25ss-tse2001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== ジーパックス (Zpacks) =====
