@@ -82,7 +82,8 @@ const HEADLAMPS = [
     price: 8800,
     point: "登山者に長く愛される定番がリニューアル。乾電池が手に入る安心感と防水性が魅力。",
     tags: ["定番", "乾電池OK", "2026新型"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：8,800円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/b17001/", a8: "" }
   },
   {
     id: "bd-storm",
@@ -100,7 +101,8 @@ const HEADLAMPS = [
     price: 10450,
     point: "防水・防塵のIP67。雨の多い日本の山でも安心して使える充電式モデル。",
     tags: ["防水", "2026新型"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天のリンク先ショップの価格：10,450円（2026/11/28時点）
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/b17125/", a8: "" }
   },
   {
     id: "bd-storm-plus",
