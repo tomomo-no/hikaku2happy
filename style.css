@@ -178,9 +178,6 @@ table.simple th { background: #f0eee7; font-size: 13px; }
   .site-header nav a:last-child { display: none; }
   .hero { padding: 32px 0 28px; }
 }
-@media (min-width: 761px) and (max-width: 1000px) {
-  .cards { display: none; }
-}
 
 /* トレランザック：折り返すセル（ポケットの位置・開け方など） */
 .spec-table td.wrap-cell { white-space: normal; min-width: 130px; max-width: 230px; font-size: 13px; line-height: 1.5; }
@@ -193,3 +190,59 @@ table.simple th { background: #f0eee7; font-size: 13px; }
   .site-header nav { gap: 10px; font-size: 12px; min-width: 0; overflow-x: auto; scrollbar-width: none; }
   .site-header nav::-webkit-scrollbar { display: none; }
 }
+
+/* パンくずリスト */
+.crumbs-bar { background: var(--surface); border-bottom: 1px solid var(--line); }
+.crumbs-list { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; margin: 0 auto; padding-top: 8px; padding-bottom: 8px; font-size: 12px; color: var(--muted); }
+.crumbs-list li + li::before { content: "›"; margin-right: 4px; color: #a5aea8; }
+.crumbs-list a { color: var(--muted); }
+.crumbs-list [aria-current] { color: var(--ink); font-weight: 700; }
+
+/* 比較表：モデル名を固定・行の色分け・購入ボタンはたて並び */
+.spec-table tbody tr:nth-child(even) td { background: #fbfaf7; }
+.spec-table tbody tr:hover td { background: var(--accent-soft); }
+.spec-table td.buy .btn { display: block; text-align: center; }
+.spec-table td.buy .btn + .btn { margin-left: 0; margin-top: 6px; }
+@media (min-width: 761px) {
+  .spec-table th:first-child, .spec-table td:first-child { position: sticky; left: 0; z-index: 2; background: var(--surface); box-shadow: 2px 0 0 var(--line); }
+  .spec-table th:first-child { background: #f0eee7; }
+  .spec-table tbody tr:nth-child(even) td:first-child { background: #fbfaf7; }
+  .spec-table tbody tr:hover td:first-child { background: var(--accent-soft); }
+}
+
+/* 表の下のカード並び */
+.cards-title { font-size: 18px; margin: 32px 0 12px; padding-left: 10px; border-left: 4px solid var(--accent); }
+@media (min-width: 761px) {
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; align-items: stretch; }
+  .card { display: flex; flex-direction: column; transition: border-color .15s, box-shadow .15s; }
+  .card:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(31, 42, 36, .08); }
+  .card .card-img { aspect-ratio: 16 / 10; }
+  .card .card-price { margin-top: auto; padding-top: 6px; }
+}
+@media (max-width: 760px) {
+  .cards-title { display: none; }
+}
+
+/* サイドバー（PCのみ） */
+.side { display: none; }
+@media (min-width: 1100px) {
+  .wrap { max-width: 1320px; }
+  main.has-side { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 28px; align-items: start; }
+  main.has-side > section { grid-column: 2; min-width: 0; }
+  .side { display: flex; flex-direction: column; gap: 12px; grid-column: 1; grid-row: 1 / span 20; position: sticky; top: 72px; margin-top: 40px; max-height: calc(100vh - 88px); overflow-y: auto; }
+  .side-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+  .side-title { margin: 0 0 8px; font-size: 13px; font-weight: 800; }
+  .side-toc { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+  .side-toc li.sub { padding-left: 12px; font-size: 13px; }
+  .side-toc a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+  .side-toc a:hover { background: var(--bg); }
+  .side-toc a.on { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+  .side .controls { flex-direction: column; gap: 14px; border: 0; padding: 0; background: none; }
+  .side .chip { padding: 4px 10px; font-size: 12px; }
+  .side select { width: 100%; }
+  .side-links { list-style: none; margin: 0; padding: 0; font-size: 14px; display: grid; gap: 2px; }
+  .side-links a { display: block; padding: 4px 8px; border-radius: 6px; text-decoration: none; }
+  .side-links a:hover { background: var(--bg); }
+}
+main section, .cards-title { scroll-margin-top: 72px; }
+.spec-table td.price { white-space: normal; min-width: 96px; max-width: 170px; }

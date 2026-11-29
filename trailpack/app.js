@@ -78,6 +78,8 @@
         (p) =>
           "<tr>" +
           '<td><div class="model">' + thumb(p, "thumb") + '<span class="model-name"><span class="brand">' + esc(p.brand) + "</span><strong>" + esc(p.name) + "</strong></span></div></td>" +
+          '<td class="num price">' + yen(p.price) + "</td>" +
+          '<td class="buy">' + buyLinks(p) + "</td>" +
           '<td class="num">' + literCell(p) + bar(p.liters, maxL) + "</td>" +
           '<td class="num">' + weightCell(p) + "</td>" +
           "<td>" + styleTag(p) + "</td>" +
@@ -85,8 +87,6 @@
           '<td class="wrap-cell">' + esc(p.open) + "</td>" +
           "<td>" + esc(p.flask) + "</td>" +
           '<td class="wrap-cell">' + dash(p.pole) + "</td>" +
-          '<td class="num price">' + yen(p.price) + "</td>" +
-          '<td class="buy">' + buyLinks(p) + "</td>" +
           "</tr>"
       )
       .join("");

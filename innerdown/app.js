@@ -75,13 +75,13 @@
         (j) =>
           "<tr>" +
           '<td><div class="model">' + thumb(j, "thumb") + '<span class="model-name"><span class="brand">' + esc(j.brand) + '</span><strong><a href="#' + esc(j.id) + '">' + nameWithGender(j) + "</a></strong></span></div></td>" +
+          '<td class="num price">' + priceCell(j) + "</td>" +
+          '<td class="buy">' + buyLinks(j) + "</td>" +
           "<td>" + formTag(j) + "</td>" +
           "<td>" + esc(j.neck) + "</td>" +
           '<td class="num">' + weightCell(j) + "</td>" +
           '<td class="num">' + fpCell(j) + "</td>" +
           '<td class="wrap-cell">' + (j.packed ? esc(j.packed) : "未確認") + "</td>" +
-          '<td class="num price">' + priceCell(j) + "</td>" +
-          '<td class="buy">' + buyLinks(j) + "</td>" +
           "</tr>"
       )
       .join("");

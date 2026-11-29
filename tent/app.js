@@ -86,6 +86,8 @@
         (t) =>
           "<tr>" +
           '<td><div class="model">' + thumb(t, "thumb") + '<span class="model-name"><span class="brand">' + esc(t.brand) + "</span><strong>" + esc(t.name) + "</strong></span></div></td>" +
+          '<td class="num price">' + priceCell(t) + "</td>" +
+          '<td class="buy">' + buyLinks(t) + "</td>" +
           "<td>" + t.cap + "人用</td>" +
           "<td>" + wallTag(t) + "</td>" +
           '<td class="num">' + weightCell(t) + bar(t.weight, maxW) + "</td>" +
@@ -93,8 +95,6 @@
           '<td class="num">' + floorText(t) + '<small class="sub">約' + area(t).toFixed(2) + "㎡</small></td>" +
           "<td>" + dash(t.vestibule) + "</td>" +
           "<td>" + dash(t.standing) + "</td>" +
-          '<td class="num price">' + priceCell(t) + "</td>" +
-          '<td class="buy">' + buyLinks(t) + "</td>" +
           "</tr>"
       )
       .join("");
