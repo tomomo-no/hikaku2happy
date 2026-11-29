@@ -1,6 +1,7 @@
 // 比較ページ共通のレイアウト
 // ・PC（横幅1100px以上）：左にサイドバー（目次・しぼりこみ・ほかの比較）
-// ・比較表の下に「1つずつくわしく見る」のカード並び
+// ・スマホ：比較表の代わりにカード並び
+// ・PC：ページのいちばん下に「各商品の紹介」（1商品ずつ大きく）
 (function () {
   var main = document.querySelector("main.wrap");
   if (!main) return;
@@ -13,7 +14,7 @@
     items.push({ id: sec.id, text: h.textContent.trim() });
   });
 
-  // カード並びの見出し（表の下）
+  // カード並びの見出し（表の下・スマホとタブレット用）
   var cards = document.getElementById("cards");
   if (cards) {
     var t = document.createElement("h3");
@@ -21,8 +22,46 @@
     t.id = "items";
     t.textContent = "1つずつくわしく見る";
     cards.parentNode.insertBefore(t, cards);
-    var li = items.findIndex(function (x) { return x.id === "list"; });
-    if (li >= 0) items.splice(li + 1, 0, { id: "items", text: "1つずつくわしく見る", sub: true });
+  }
+
+  // 各商品の紹介（PC：ページの下に1商品ずつ大きく）
+  // すでに「各商品のくわしい説明」があるページ（#items-section）はそれを使う
+  if (cards && !document.getElementById("items-section")) {
+    var sec = document.createElement("section");
+    sec.id = "intro";
+    sec.className = "intro-section";
+    sec.innerHTML = "<h2>各商品の紹介</h2>" +
+      '<p class="small">比較表と同じ順番（' + ((document.getElementById("sort") || {}).selectedOptions ? document.getElementById("sort").selectedOptions[0].textContent : "") + "）で並べています。</p>" +
+      '<div class="intro-list"></div>';
+    var list = sec.querySelector(".intro-list");
+    var nameToId = {};
+    cards.querySelectorAll("article.card").forEach(function (c, i) {
+      var a = c.cloneNode(true);
+      a.className = "card intro-item";
+      a.id = "item-" + (i + 1);
+      var nm = a.querySelector("h3");
+      if (nm) nameToId[nm.textContent.trim()] = a.id;
+      list.appendChild(a);
+    });
+    main.appendChild(sec);
+    items.push({ id: "intro", text: "各商品の紹介" });
+    document.body.classList.add("has-intro");
+
+    // 比較表のモデル名を押すと、その商品の紹介へ
+    var tb = document.getElementById("tableBody");
+    if (tb) {
+      tb.addEventListener("click", function (e) {
+        var s = e.target.closest(".model-name strong");
+        if (!s || e.target.closest("a")) return;
+        var id = nameToId[s.textContent.trim()];
+        if (id) document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+      });
+    }
+    var note = document.createElement("p");
+    note.className = "intro-jump";
+    note.innerHTML = '<a href="#intro">各商品のくわしい紹介はページの下にあります ↓</a>（表のモデル名を押してもとべます）';
+    var ts = document.querySelector(".table-scroll");
+    if (ts) ts.parentNode.insertBefore(note, ts.nextSibling);
   }
 
   // サイドバー
