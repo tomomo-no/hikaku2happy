@@ -1,0 +1,9 @@
+このフォルダに <商品id>.webp を置くと画像が出ます。
+ecoflow-river3plus.webp
+jackery-1000new.webp
+anker-c1000gen2.webp
+ecoflow-delta3plus.webp
+iris-ehb-1813-t.webp
+iris-ehb-fr1813b-dt.webp
+panasonic-db-u12t.webp
+powerarq-blanket.webp

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ひかくハッピー｜登山道具をスペックで比べる比較サイト</title>
-  <meta name="description" content="登山用ヘッドランプや軽量テント、寝袋、スリーピングマット、トレランザックを、重さ・明るさ・広さ・暖かさ・容量・価格などのスペックで一覧比較できるサイトです。">
+  <title>ひかくハッピー｜登山・キャンプ道具をスペックで比べる比較サイト</title>
+  <meta name="description" content="登山用ヘッドランプや軽量テント、寝袋、スリーピングマット、トレランザック、冬キャンプのポータブル電源・電気毛布を、重さ・明るさ・広さ・暖かさ・容量・価格などのスペックで一覧比較できるサイトです。">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="ひかくハッピー｜登山道具の比較サイト">
   <meta property="og:description" content="登山用ヘッドランプ・軽量テント・寝袋・トレランザックをスペックで一覧比較。">
@@ -32,7 +32,7 @@
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow">2026年11月更新</p>
-      <h1>登山道具を、スペックで比べよう</h1>
+      <h1>登山・キャンプ道具を、スペックで比べよう</h1>
       <p class="lead">気になる道具を、重さ・性能・価格で一覧比較。<br class="pc">メーカーをまたいで、自分に合う1つが見つかります。</p>
       <p class="ad-note">※本サイトはアフィリエイト広告を利用しています。</p>
     </div>
@@ -41,44 +41,56 @@
   <main class="wrap">
     <section id="categories">
       <h2>比較カテゴリ</h2>
+      <div class="cat-tabs chips" role="tablist" aria-label="カテゴリをえらぶ">
+        <button type="button" class="chip on" role="tab" aria-selected="true" data-tab="all">すべて</button>
+        <button type="button" class="chip" role="tab" aria-selected="false" data-tab="mountain">⛰️ 登山</button>
+        <button type="button" class="chip" role="tab" aria-selected="false" data-tab="camp">🏕️ キャンプ・冬の寒さ対策</button>
+      </div>
+      <p class="cat-note" id="catNote"></p>
       <div class="cat-grid">
-        <a class="cat" href="/tent/">
+        <a class="cat" data-cat="mountain" href="/tent/">
           <span class="cat-icon" aria-hidden="true">⛺</span>
           <strong>軽量登山テント比較</strong>
           <span>1.5kg前後までのソロ・2人用テントを12メーカーで比較。重さ・室内の高さ・床の広さ・前室・価格を一覧で。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/sleepingbag/">
+        <a class="cat" data-cat="mountain" href="/sleepingbag/">
           <span class="cat-icon" aria-hidden="true">🛌</span>
           <strong>登山用寝袋（シュラフ）比較</strong>
           <span>モンベル・ナンガ・イスカ・ニーモなど6メーカー54モデルを、重さ・快適温度・下限温度・収納サイズで比較。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/sleepingmat/">
+        <a class="cat" data-cat="mountain" href="/sleepingmat/">
           <span class="cat-icon" aria-hidden="true">🏕️</span>
           <strong>登山用スリーピングマット比較</strong>
           <span>サーマレスト・ニーモ・山と道・ネイチャーハイクなど7メーカー16モデルを、R値・重さ・厚さ・価格で比較。夏山用から冬の雪の上で使うものまで。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/downjacket/">
+        <a class="cat" data-cat="mountain" href="/downjacket/">
           <span class="cat-icon" aria-hidden="true">🧥</span>
           <strong>登山用ダウンジャケット比較</strong>
           <span>モンベル・ナンガ・パタゴニア・アークテリクスなど25モデルを、重さ・フィルパワー・中わたの量・価格で比較。ナノパフなど化繊ジャケットも。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/innerdown/">
+        <a class="cat" data-cat="mountain camp" href="/innerdown/">
           <span class="cat-icon" aria-hidden="true">🧥</span>
           <strong>インナーダウン比較</strong>
           <span>モンベル・ナンガ・タイオンの10モデルを、形（ジャケット・ベスト・カーディガン）・えりの形・重さ・フィルパワー・価格で比較。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/headlamp/">
+        <a class="cat" data-cat="camp" href="/winterpower/">
+          <span class="cat-icon" aria-hidden="true">🔋</span>
+          <strong>冬キャンプのポータブル電源・電気毛布比較</strong>
+          <span>ポータブル電源4機種と電気毛布4枚を、容量・消費電力・何時間つかえるかの目安で比較。</span>
+          <em>比較表を見る →</em>
+        </a>
+        <a class="cat" data-cat="mountain" href="/headlamp/">
           <span class="cat-icon" aria-hidden="true">🔦</span>
           <strong>登山用ヘッドランプ比較</strong>
           <span>ペツル・ブラックダイヤモンド・レッドレンザー・ナイトコアの13機種を、明るさ・重さ・防水・電池で比較。</span>
           <em>比較表を見る →</em>
         </a>
-        <a class="cat" href="/trailpack/">
+        <a class="cat" data-cat="mountain" href="/trailpack/">
           <span class="cat-icon" aria-hidden="true">🎒</span>
           <strong>トレランザック比較</strong>
           <span>モンベル・サロモン・ノースフェイスなど5メーカー11モデルを、容量・重さ・ポケットの数と位置・開け方で比較。</span>
@@ -86,34 +98,34 @@
         </a>
       </div>
     </section>
-    <section>
+    <section id="guides">
       <h2>選び方ガイド</h2>
       <div class="cat-grid">
-        <a class="cat" href="/tent/guide.html">
+        <a class="cat" data-cat="mountain" href="/tent/guide.html">
           <span class="cat-icon" aria-hidden="true">📘</span>
           <strong>軽量登山テントの選び方</strong>
           <span>シングルとダブルの違い、重さの見かた、広さ・前室・自立式かどうかをやさしく解説。</span>
           <em>読む →</em>
         </a>
-        <a class="cat" href="/sleepingbag/guide.html">
+        <a class="cat" data-cat="mountain" href="/sleepingbag/guide.html">
           <span class="cat-icon" aria-hidden="true">📕</span>
           <strong>登山用寝袋の選び方</strong>
           <span>快適温度と下限温度の読みかた、季節と標高の目安、ダウンと化繊のちがい、結露対策をやさしく解説。</span>
           <em>読む →</em>
         </a>
-        <a class="cat" href="/sleepingmat/guide.html">
+        <a class="cat" data-cat="mountain" href="/sleepingmat/guide.html">
           <span class="cat-icon" aria-hidden="true">📓</span>
           <strong>登山用スリーピングマットの選び方</strong>
           <span>R値の読みかたと季節ごとの目安、エアとフォームのちがい、冬の2枚重ねをやさしく解説。</span>
           <em>読む →</em>
         </a>
-        <a class="cat" href="/headlamp/guide.html">
+        <a class="cat" data-cat="mountain" href="/headlamp/guide.html">
           <span class="cat-icon" aria-hidden="true">📗</span>
           <strong>登山用ヘッドランプの選び方</strong>
           <span>明るさ・点灯時間の見かた、電池の種類と寒さ対策、防水等級をやさしく解説。</span>
           <em>読む →</em>
         </a>
-        <a class="cat" href="/trailpack/guide.html">
+        <a class="cat" data-cat="mountain" href="/trailpack/guide.html">
           <span class="cat-icon" aria-hidden="true">📙</span>
           <strong>トレランザックの選び方</strong>
           <span>容量の目安、ポケットの位置、開け方のちがい、ベスト型とザック型、サイズの合わせ方をやさしく解説。</span>
@@ -129,5 +141,33 @@
       <p>© 2026 ひかくハッピー（hikaku2happy.com）</p>
     </div>
   </footer>
+  <style>
+    .cat-tabs { margin: 0 0 8px; }
+    .cat-tabs .chip { font-size: 14px; padding: 8px 14px; }
+    .cat-note { font-size: 13px; color: var(--muted); margin: 0 0 12px; min-height: 1em; }
+    .cat[hidden], #guides[hidden] { display: none; }
+  </style>
+  <script>
+  (function () {
+    var notes = { all: "", mountain: "山で使う道具の比較です。軽さ・収納サイズを重視しています。", camp: "キャンプや冬の寒さ対策に使う道具の比較です。インナーダウンは登山・キャンプの両方に入っています。" };
+    var tabs = document.querySelectorAll(".cat-tabs .chip");
+    function show(t) {
+      if (!notes.hasOwnProperty(t)) t = "all";
+      tabs.forEach(function (b) { var on = b.dataset.tab === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); });
+      document.querySelectorAll(".cat[data-cat]").forEach(function (c) { c.hidden = t !== "all" && c.dataset.cat.split(" ").indexOf(t) < 0; });
+      var g = document.getElementById("guides");
+      g.hidden = !Array.prototype.some.call(g.querySelectorAll(".cat"), function (c) { return !c.hidden; });
+      document.getElementById("catNote").textContent = notes[t];
+    }
+    tabs.forEach(function (b) {
+      b.addEventListener("click", function () {
+        show(b.dataset.tab);
+        try { history.replaceState(null, "", b.dataset.tab === "all" ? location.pathname : "#" + b.dataset.tab); } catch (e) {}
+      });
+    });
+    var h = location.hash.replace("#", "");
+    show(h === "camp" || h === "mountain" ? h : "all");
+  })();
+  </script>
 </body>
 </html>
