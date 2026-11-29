@@ -1,0 +1,186 @@
+// 冬キャンプ用ポータブル電源・電気毛布のデータ
+// ・数字はメーカー公式ページ、またはメーカー発表を伝えたニュース記事の値です。出典は src に、確認日は 2026年11月24日。
+// ・わからないものは null（表では「未確認」）。
+// ・price は「楽天の公式ショップに表示されていた価格（2026年11月24日時点）」。
+//   11/25 1:59 までブラックフライデー中のため、セール・クーポン価格は載せていません。null は「要確認」。
+// ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
+const CHECKED = "2026年11月24日";
+
+const POWERS = [
+  {
+    id: "ecoflow-river3plus",
+    brand: "EcoFlow",
+    name: "RIVER 3 Plus",
+    search: "EcoFlow RIVER 3 Plus",
+    wh: 286,
+    output: 600,
+    surge: "最大900W",
+    weight: 4.7,
+    size: "23.4×23.2×14.6 cm",
+    battery: "リン酸鉄リチウム",
+    cycles: "3,000回（初期容量の80%を維持）",
+    charge: "約60分（AC）",
+    warranty: null,
+    ports: "AC×3／USB-C×1 ほか",
+    price: null,
+    priceNote: "公式ショップの出品を確認できず",
+    point: "4.7kgと軽く、片手で運べるサイズ。電気毛布1枚を「寝る前〜夜中」に使うくらいの容量です。",
+    tags: ["軽い", "ソロ向け"],
+    src: [
+      { label: "BE-PAL（メーカー発表の仕様）", url: "https://www.bepal.net/archives/669477" },
+      { label: "デジカメWatch（2024/11/21）", url: "https://dc.watch.impress.co.jp/docs/news/1640824.html" }
+    ],
+    links: { amazon: "", rakuten: "" }
+  },
+  {
+    id: "jackery-1000new",
+    brand: "Jackery",
+    name: "ポータブル電源 1000 New",
+    search: "Jackery ポータブル電源 1000 New",
+    wh: 1070,
+    output: 1500,
+    surge: "3000W",
+    weight: 10.8,
+    size: "32.7×22.4×24.7 cm",
+    battery: "リン酸鉄リチウム",
+    cycles: "約4,000回",
+    charge: "最短約60分（AC）",
+    warranty: null,
+    ports: "AC×3／USB-C×2（100W・30W）／USB-A×1／シガー×1",
+    price: 119800,
+    priceNote: "Jackery Japan 楽天市場店の表示価格",
+    point: "1000Whクラスでは軽めの10.8kg。2026年7月に後継の「1000 New V3」が出ているので、買う前に型番を確認してください。",
+    tags: ["1000Whクラス", "軽め"],
+    src: [
+      { label: "トラベルWatch（2024/6/25 発表記事）", url: "https://travel.watch.impress.co.jp/docs/news/1602921.html" },
+      { label: "BE-PAL", url: "https://www.bepal.net/archives/669767" }
+    ],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/jackery-japan/n-p-10001000-bkor-jk2/" }
+  },
+  {
+    id: "anker-c1000gen2",
+    brand: "Anker",
+    name: "Solix C1000 Gen 2",
+    search: "Anker Solix C1000 Gen 2",
+    wh: 1024,
+    output: 1550,
+    surge: "2300W",
+    weight: 11.3,
+    size: "38.4×20.8×24.4 cm",
+    battery: "リン酸鉄リチウム",
+    cycles: "4,000回以上（初期容量の80%まで）",
+    charge: "約54分（超急速充電モード）",
+    warranty: "最大5年（公式ストア会員）",
+    ports: "AC×5／USB-C×3 ほか",
+    price: 129900,
+    priceNote: "アンカー・ダイレクト楽天市場店の表示価格",
+    point: "充電がとても速く、出発前の1時間で満タンにしやすいモデル。旧モデルの「C1000（1056Wh）」と名前が似ているので注意。",
+    tags: ["1000Whクラス", "充電が速い"],
+    src: [
+      { label: "Anker公式", url: "https://www.ankerjapan.com/products/a1763" }
+    ],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/anker/a1763/" }
+  },
+  {
+    id: "ecoflow-delta3plus",
+    brand: "EcoFlow",
+    name: "DELTA 3 Plus",
+    search: "EcoFlow DELTA 3 Plus",
+    wh: 1024,
+    output: 1500,
+    surge: "3000W（サージ）",
+    weight: 12.5,
+    size: "39.8×20.0×28.4 cm",
+    battery: "リン酸鉄リチウム",
+    cycles: "4,000回以上（初期容量の80%を維持）",
+    charge: "約56分（AC）",
+    warranty: "5年",
+    ports: "全13口（シガーソケット含む）",
+    price: 149600,
+    priceNote: "EcoFlow公式楽天市場店の表示価格",
+    point: "出力口が13個と多く、電気毛布2枚＋スマホ＋ランタンなどを同時につなぎやすいモデル。4台の中ではいちばん重いです。",
+    tags: ["1000Whクラス", "口が多い"],
+    src: [
+      { label: "EcoFlow公式", url: "https://www.ecoflow.com/jp/delta-3-series-portable-power-station" }
+    ],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/ecoflow/efdelta1300-jp/" }
+  }
+];
+
+const BLANKETS = [
+  {
+    id: "iris-ehb-1813-t",
+    brand: "アイリスオーヤマ",
+    name: "電気かけしき毛布 EHB-1813-T",
+    search: "アイリスオーヤマ 電気毛布 EHB-1813-T",
+    type: "掛け敷き",
+    size: "188×130 cm",
+    watt: 55,
+    timer: null,
+    wash: "洗える（商品名に記載）",
+    power: "AC100V",
+    price: 5980,
+    priceNote: "アイリスオーヤマ公式 楽天市場店の表示価格",
+    point: "55Wとワット数が小さめで、ポータブル電源の減りをおさえやすい1枚。温度は無段階で調節できます。",
+    tags: ["低ワット", "安い"],
+    src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517280/" }
+  },
+  {
+    id: "iris-ehb-fr1813b-dt",
+    brand: "アイリスオーヤマ",
+    name: "電気かけしき毛布 EHB-FR1813B-DT",
+    search: "アイリスオーヤマ 電気毛布 EHB-FR1813B-DT",
+    type: "掛け敷き",
+    size: "188×130 cm",
+    watt: 60,
+    timer: null,
+    wash: null,
+    power: "AC100V",
+    price: 9380,
+    priceNote: "アイリスオーヤマ公式 楽天市場店の表示価格",
+    point: "メーカーの目安では「弱」で1時間あたり約0.7円（20℃の部屋）。弱で使えば消費電力はかなり小さくなります。",
+    tags: ["掛け敷き"],
+    src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517281/" }
+  },
+  {
+    id: "panasonic-db-u12t",
+    brand: "パナソニック",
+    name: "電気しき毛布 DB-U12T",
+    search: "パナソニック 電気しき毛布 DB-U12T",
+    type: "敷き",
+    size: "140×80 cm",
+    watt: null,
+    timer: null,
+    wash: "洗える",
+    power: "AC100V",
+    price: null,
+    priceNote: "ショップごとに差が大きいため要確認",
+    point: "体の下に敷くシングルサイズ。寝袋の下に敷くと、地面からの冷えを防ぎやすいです。",
+    tags: ["敷き", "コンパクト"],
+    src: [{ label: "パナソニック公式（電気毛布の一覧）", url: "https://panasonic.jp/danbo/electric-blanket.html" }],
+    links: { amazon: "", rakuten: "" }
+  },
+  {
+    id: "powerarq-blanket",
+    brand: "PowerArQ（加島商事）",
+    name: "Electric Blanket",
+    search: "PowerArQ 電気毛布",
+    type: "掛け敷き",
+    size: "180×100 cm",
+    watt: 55,
+    timer: "8時間で自動オフ",
+    wash: "洗える",
+    power: "AC100V",
+    price: null,
+    priceNote: "楽天での取扱いは要確認",
+    point: "ポータブル電源で使うことを考えたアウトドア向けの毛布。柄がキャンプ向きで、8時間で自動的に切れます。",
+    tags: ["アウトドア向け", "自動オフ"],
+    src: [
+      { label: "BE-PAL（2024/1/24）", url: "https://www.bepal.net/archives/385304" },
+      { label: "BE-PAL", url: "https://www.bepal.net/archives/272119" }
+    ],
+    links: { amazon: "", rakuten: "" }
+  }
+];
