@@ -20,6 +20,8 @@
   - `data.js` … ザックのデータ　`app.js` … 絞り込み・並び替え　`guide.html` … 選び方
 - `winterpower/` … 冬キャンプのポータブル電源・電気毛布比較（https://hikaku2happy.com/winterpower/）
   - `data.js` … 電源・電気毛布のデータ（出典URLつき）　`app.js` … 比較表・早見表・各商品の購入ボタン
+- `stove/` … キャンプ用の小型石油ストーブ比較（https://hikaku2happy.com/stove/）
+  - `data.js` … ストーブのデータ（出典URL・メーカーが認める使用場所つき）　`app.js` … 比較表・並び替え・使用場所の表・各商品の購入ボタン
 - `present/` … 登山・キャンプ好きへのプレゼント比較（5千円〜1万円）（https://hikaku2happy.com/present/）
   - `data.js` … 商品データ（出典URL・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・各商品の購入ボタン
 - `style.css` … 全ページ共通のデザイン

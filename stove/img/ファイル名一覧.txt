@@ -1,0 +1,9 @@
+このフォルダに <商品id>.webp を置くと画像が出ます。
+toyotomi-rs-ge23.webp
+toyotomi-rr-ger25.webp
+toyotomi-ks-ge67.webp
+cs-corona-sz-32cs.webp
+cs-corona-sl-51csa.webp
+snowpeak-takudo.webp
+logos-panorama.webp
+alpaca-ts-77nc.webp
