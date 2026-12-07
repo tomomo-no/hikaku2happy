@@ -75,23 +75,18 @@
   document.getElementById("genre").addEventListener("change", (e) => { state.genre = e.target.value; render(); });
   render();
   renderSources();
-  // 各商品の特徴の下の購入欄。moshimo.js にかんたんリンクのコードがあればそれを出し、なければ今までのボタン
-  const MSM = typeof MOSHIMO === "object" ? MOSHIMO : {};
+  // 各商品の特徴の下の購入欄。
+  // すぐ下に もしもの「かんたんリンク」（.msm-wrap の中のコード）があれば、ここには価格だけを出す。なければ今までのボタン。
   document.querySelectorAll("[data-buy]").forEach((el) => {
     const t = GIFTS.find((x) => x.id === el.dataset.buy);
     if (!t) return;
-    const code = (MSM[t.id] || "").trim();
-    if (!code) {
-      el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + "</span>" + buyLinks(t);
+    const msm = el.nextElementSibling;
+    if (msm && msm.classList.contains("msm-wrap") && msm.querySelector("[id^='msmaflink-']")) {
+      el.classList.add("buy-msm");
+      el.innerHTML = '<p class="msm-price">楽天のリンク先ショップの価格：' + priceCell(t) + "（" + esc(CHECKED) + "時点）</p>";
       return;
     }
-    // かんたんリンクのコードは書きかえずにそのまま入れる（中の script も動くように createContextualFragment を使う）
-    el.classList.add("buy-msm");
-    el.innerHTML = '<p class="msm-price">楽天のリンク先ショップの価格：' + priceCell(t) + "（" + esc(CHECKED) + "時点）</p>";
-    const box = document.createElement("div");
-    box.className = "msm-wrap";
-    el.appendChild(box);
-    box.appendChild(document.createRange().createContextualFragment(code));
+    el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + "</span>" + buyLinks(t);
   });
   document.querySelectorAll(".checked-date").forEach((el) => (el.textContent = CHECKED));
 })();
