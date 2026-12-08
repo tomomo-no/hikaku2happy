@@ -87,19 +87,20 @@ const SPIKES = [
     search: "Kahtoola MICROspikes",
     use: "低山ハイク・雪の登山道",
     spikes: 12,
-    spikeLen: null,
+    spikeLen: 9.5,
     weight: 338,
-    weightNote: "Mサイズ・両足か片足かの記載なし",
+    weightNote: "Mサイズ",
     sizes: "S（23〜26cm）／M（26〜29cm）／L（29cm〜）",
     price: 14300,
     priceNote: "正規代理店ハイマウント公式",
     point: "チェーンスパイクの元祖ともいえる定番。12本の爪が足の裏全体にあり、凍った雪道でも安定します。",
     tags: ["定番", "しっかり"],
     pros: ["チェーンスパイクの定番で、使っている人が多い", "伸びるバンドで、引っかけるだけでつけられる", "収納ケースつき"],
-    cons: ["14,300円と高め", "楽天では海外からの取り寄せが多く、価格が高い（12月8日時点）", "爪の長さは公式ページに記載なし"],
+    cons: ["14,300円と高め", "楽天では海外からの取り寄せが多く、価格が高い（12月8日時点）"],
     forWho: "雪の登山道を毎年歩く人。長く使える定番がほしい人。",
     src: [
-      { label: "ハイマウント公式（日本正規代理店・製品ページ）", url: "https://highmount-store.jp/view/item/000000002329" }
+      { label: "ハイマウント公式（日本正規代理店・製品ページ）", url: "https://highmount-store.jp/view/item/000000002329" },
+      { label: "MONTANE（取扱店）製品ページ：両足の重さ・爪の長さ（3/8インチ）", url: "https://www.montane.co.jp/product-page/kahtoola-マイクロスパイク" }
     ],
     links: { amazon: "", rakuten: "" }
   },
