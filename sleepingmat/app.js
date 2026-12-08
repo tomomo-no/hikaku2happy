@@ -137,4 +137,33 @@
     render();
   });
   render();
+
+  // ===== 冬・雪の上で使うマット =====
+  // 1枚で冬に使えるもの（R値5以上）と、エアマット＋フォームマットの2枚重ねの早見表
+  const winterOne = document.getElementById("winterOneBody");
+  if (winterOne) {
+    const one = MATS.filter((m) => m.r >= 5).sort((a, b) => b.r - a.r);
+    winterOne.innerHTML = one.map((m) =>
+      "<tr><td>" + esc(m.brand + " " + m.name) + "</td>" +
+      '<td class="num"><strong>' + m.r.toFixed(1) + "</strong></td>" +
+      '<td class="num">' + m.weight + "g</td>" +
+      '<td class="num">' + yen(m.price) + "</td>" +
+      '<td class="buy">' + buyLinks(m) + "</td></tr>"
+    ).join("");
+  }
+  const stackBody = document.getElementById("stackBody");
+  if (stackBody) {
+    const foams = MATS.filter((m) => m.type === "フォーム");
+    const airs = MATS.filter((m) => m.type !== "フォーム" && m.r >= 3 && m.r < 6);
+    const combos = [];
+    airs.forEach((a) => foams.forEach((f) => combos.push({ a, f, r: a.r + f.r, w: a.weight + f.weight, p: a.price != null && f.price != null ? a.price + f.price : null })));
+    combos.sort((x, y) => x.w - y.w);
+    stackBody.innerHTML = combos.map((c) =>
+      "<tr><td>" + esc(c.a.brand + " " + c.a.name) + '<small class="sub">R値' + c.a.r.toFixed(1) + "・" + c.a.weight + "g</small></td>" +
+      "<td>" + esc(c.f.brand + " " + c.f.name) + '<small class="sub">R値' + c.f.r.toFixed(1) + "・" + c.f.weight + "g</small></td>" +
+      '<td class="num"><strong>約' + c.r.toFixed(1) + "</strong></td>" +
+      '<td class="num">' + c.w + "g</td>" +
+      '<td class="num">' + yen(c.p) + "</td></tr>"
+    ).join("");
+  }
 })();

@@ -18,6 +18,8 @@
   - `data.js` … インナーダウンのデータ（出典URLつき）　`app.js` … 絞り込み・並び替え・各商品の説明
 - `trailpack/` … トレランザック比較（https://hikaku2happy.com/trailpack/）
   - `data.js` … ザックのデータ　`app.js` … 絞り込み・並び替え　`guide.html` … 選び方
+- `chainspike/` … チェーンスパイク（軽アイゼン）比較（https://hikaku2happy.com/chainspike/）
+  - `data.js` … 商品データ（出典URLつき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `winterpower/` … 冬キャンプのポータブル電源・電気毛布比較（https://hikaku2happy.com/winterpower/）
   - `data.js` … 電源・電気毛布のデータ（出典URLつき）　`app.js` … 比較表・早見表・各商品の購入ボタン
 - `stove/` … キャンプ用の小型石油ストーブ比較（https://hikaku2happy.com/stove/）

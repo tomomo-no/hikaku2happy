@@ -1,0 +1,107 @@
+(function () {
+  const yen = (n) => (n == null ? "要確認" : "約" + n.toLocaleString("ja-JP") + "円");
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  function thumb(item, cls, icon) {
+    const src = item.image || "img/" + item.id + ".webp";
+    return '<span class="' + cls + '"><img src="' + esc(src) + '" alt="' + esc(item.brand + " " + item.name) + '" loading="lazy" width="400" height="400" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="ph" aria-hidden="true">' + icon + "</span></span>";
+  }
+
+  const RAKUTEN_AFF_ID = "59502494.8a113493.59502495.49954f2c";
+  function rakutenAff(url) {
+    if (!RAKUTEN_AFF_ID || url.indexOf("hb.afl.rakuten.co.jp") !== -1) return url;
+    return "https://hb.afl.rakuten.co.jp/ichiba/" + RAKUTEN_AFF_ID + "/?pc=" + encodeURIComponent(url) + "&link_type=hybrid_url";
+  }
+  function buyLinks(item) {
+    const q = encodeURIComponent(item.search);
+    const amazon = item.links.amazon || "https://www.amazon.co.jp/s?k=" + q;
+    const rakuten = rakutenAff(item.links.rakuten || "https://search.rakuten.co.jp/search/mall/" + q + "/");
+    return '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' +
+      '<a class="btn btn-rakuten" href="' + esc(rakuten) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
+  }
+  const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const srcLinks = (t) => t.src.map((s) => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + "</a>").join("／");
+  const tagList = (t) => t.tags.map((x) => '<span class="tag">' + esc(x) + "</span>").join("");
+  const bar = (v, max) => '<span class="bar"><span style="width:' + Math.round((v / max) * 100) + '%"></span></span>';
+  const model = (t, icon) => '<div class="model">' + thumb(t, "thumb", icon) + '<span class="model-name"><span class="brand">' + esc(t.brand) + "</span><strong>" + esc(t.name) + "</strong></span></div>";
+  const spikesText = (t) => (t.spikes == null ? "未確認" : t.spikes + "本");
+  const lenText = (t) => (t.spikeLen == null ? "未確認" : "約" + t.spikeLen + "mm");
+  const weightText = (t) => t.weight + "g";
+  const ICON = "❄️";
+
+  const state = { sort: "weight-asc", use: "すべて" };
+  const USES = ["すべて", "低山・街", "トレラン"];
+  const matchUse = (t) =>
+    state.use === "すべて" ||
+    (state.use === "トレラン" && t.use.indexOf("トレラン") !== -1) ||
+    (state.use === "低山・街" && t.use.indexOf("トレラン") === -1);
+
+  function render() {
+    const sorters = {
+      "weight-asc": (a, b) => a.weight - b.weight,
+      "spikes-desc": (a, b) => (b.spikes ?? -1) - (a.spikes ?? -1),
+      "len-desc": (a, b) => (b.spikeLen ?? -1) - (a.spikeLen ?? -1),
+      "price-asc": (a, b) => (a.price ?? 1e12) - (b.price ?? 1e12)
+    };
+    const list = SPIKES.filter(matchUse).sort(sorters[state.sort]);
+    const maxW = Math.max(...SPIKES.map((p) => p.weight));
+    document.getElementById("count").textContent = list.length + "モデル";
+    document.getElementById("spikeBody").innerHTML = list.map((p) =>
+      "<tr><td>" + model(p, ICON) + "</td>" +
+      "<td>" + esc(p.use) + "</td>" +
+      '<td class="num"><strong>' + spikesText(p) + "</strong></td>" +
+      '<td class="num">' + lenText(p) + "</td>" +
+      '<td class="num"><strong>' + weightText(p) + "</strong>" + bar(p.weight, maxW) + '<small class="sub">' + esc(p.weightNote) + "</small></td>" +
+      '<td class="num price">' + priceCell(p) + "</td>" +
+      '<td class="buy">' + buyLinks(p) + "</td></tr>"
+    ).join("");
+    document.getElementById("spikeCards").innerHTML = list.map((p) =>
+      '<article class="card">' + thumb(p, "card-img", ICON) +
+      '<div class="card-head"><span class="brand">' + esc(p.brand) + "</span><h3>" + esc(p.name) + '</h3><div class="tags">' + tagList(p) + "</div></div>" +
+      '<p class="point">' + esc(p.point) + "</p>" +
+      '<dl class="specs">' +
+      "<div><dt>向いている所</dt><dd>" + esc(p.use) + "</dd></div>" +
+      "<div><dt>爪の数（片足）</dt><dd>" + spikesText(p) + "</dd></div>" +
+      "<div><dt>爪の長さ</dt><dd>" + lenText(p) + "</dd></div>" +
+      "<div><dt>重さ（両足）</dt><dd>" + weightText(p) + "<small class=\"sub\">" + esc(p.weightNote) + "</small></dd></div>" +
+      "</dl>" +
+      '<p class="card-price">' + priceCell(p) + "</p>" +
+      '<div class="buy">' + buyLinks(p) + "</div></article>"
+    ).join("");
+  }
+
+  function chips() {
+    const box = document.getElementById("useChips");
+    box.innerHTML = USES.map((u) => '<button type="button" class="chip' + (u === state.use ? " on" : "") + '" data-v="' + esc(u) + '">' + esc(u) + "</button>").join("");
+    box.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => { state.use = b.dataset.v; chips(); render(); }));
+  }
+
+  function renderItems() {
+    document.getElementById("itemList").innerHTML = SPIKES.map((p) =>
+      '<article class="item" id="item-' + esc(p.id) + '">' +
+      '<span class="brand">' + esc(p.brand) + "</span><h3>" + esc(p.name) + "</h3>" +
+      "<p>" + esc(p.point) + "</p>" +
+      '<div class="pros-cons">' +
+      '<div class="pros"><strong>良い点</strong><ul>' + p.pros.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></div>" +
+      '<div class="cons"><strong>気になる点</strong><ul>' + p.cons.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></div>" +
+      "</div>" +
+      '<p class="size-line"><strong>サイズ：</strong>' + esc(p.sizes) + "</p>" +
+      '<p class="for-who"><strong>こんな人におすすめ：</strong>' + esc(p.forWho) + "</p>" +
+      '<div class="buy"><span class="card-price" style="margin:0 8px 0 0">' + priceCell(p) + "</span>" + buyLinks(p) + "</div>" +
+      "</article>"
+    ).join("");
+  }
+
+  function renderSources() {
+    document.getElementById("sources").innerHTML = SPIKES.map((t) =>
+      "<li><strong>" + esc(t.brand + " " + t.name) + "</strong>：" + srcLinks(t) + "</li>"
+    ).join("");
+  }
+
+  document.getElementById("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  chips();
+  render();
+  renderItems();
+  renderSources();
+  document.querySelectorAll(".checked-date").forEach((el) => (el.textContent = CHECKED));
+})();
