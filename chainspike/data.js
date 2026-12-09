@@ -34,7 +34,9 @@ const SPIKES = [
       { label: "エバニュー公式（製品ページ）", url: "https://outdoor.evernew.co.jp/products/detail/6048" },
       YAMAKEI
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/eby036/" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：5,500円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10050306&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20251022%2Feby036_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Feby036%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "evernew-qel-cleat",
@@ -57,7 +59,9 @@ const SPIKES = [
     src: [
       { label: "エバニュー公式（製品ページ）", url: "https://outdoor.evernew.co.jp/products/detail/6480" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：8,800円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af95b.97944b5d.5a1af95c.ad80c596/?me_id=1191679&item_id=10144927&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsakaiya%2Fcabinet%2F05449151%2Fevernew%2Febyl20201.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af95b.97944b5d.5a1af95c.ad80c596/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsakaiya%2F202601081828%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "montbell-chain-spike",
@@ -125,7 +129,9 @@ const SPIKES = [
     src: [
       { label: "ハイマウント公式（日本正規代理店・製品ページ）", url: "https://highmount-store.jp/view/item/000000002331" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：11,000円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5aa2e0cc.514e23e8.5aa2e0cd.8a0617e3/?me_id=1261721&item_id=10411679&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsports-bazaar%2Fcabinet%2Fshiratori-193%2Fs-41kaht-68840_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5aa2e0cc.514e23e8.5aa2e0cd.8a0617e3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsports-bazaar%2Fs-41kaht-68840%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "bd-access-spike",
@@ -148,7 +154,9 @@ const SPIKES = [
     src: [
       { label: "ブルーシープ公式（日本代理店・製品ページ）", url: "https://www.bluesheep.co.jp/store/g/gBD37030004/" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/b17370/" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：13,200円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10074633&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fatsuma_review%2F13762960%2Fb17370_rv26fw.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fb17370%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "bd-distance-spike",
@@ -171,7 +179,9 @@ const SPIKES = [
     src: [
       { label: "ブルーシープ公式（日本代理店・製品ページ）", url: "https://www.bluesheep.co.jp/store/g/gBD37000004/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：16,000円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af88c.a501e30f.5a1af88d.3caec780/?me_id=1235177&item_id=10003879&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftrail%2Fcabinet%2F03072257%2Ftrailspike1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af88c.a501e30f.5a1af88d.3caec780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrail%2Fdistancespike%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "hillsound-trail-crampon",
@@ -192,7 +202,9 @@ const SPIKES = [
     cons: ["両足462g（M）と、10モデルの中でいちばん重い（重さがわかっている中で）", "価格・重さは記事の値（公式で未確認）"],
     forWho: "雪が多めの登山道や、残雪期の山を歩く人。",
     src: [YAMAKEI],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：8,800円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10000518&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods2402%2Fdir8%2F18002hsd01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F18002hsd01%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "snowline-chainsen-pro",
@@ -213,7 +225,9 @@ const SPIKES = [
     cons: ["Sサイズは爪が8本に減る", "価格・重さは記事の値（公式で未確認）。爪の長さも未確認"],
     forWho: "予算をおさえて、しっかりめの1足がほしい人。",
     src: [YAMAKEI],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/yoshikip2/10028166/" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：6,534円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10028166&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko9%2F10028166_01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2F10028166%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "nortec-trail-24",
@@ -234,6 +248,8 @@ const SPIKES = [
     cons: ["12,650円と高め", "価格・重さは記事の値（公式で未確認）"],
     forWho: "軽さと爪の多さを両方ほしい人。冬のトレランにも。",
     src: [YAMAKEI],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/moose/202408/" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：12,650円（税込）（2026/12/09時点・楽天スーパーSALE期間中）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131b21.36a16804.5a131b22.ec672381/?me_id=1214860&item_id=10039542&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmoose%2Fcabinet%2Fnortec-trail24_1800x.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131b21.36a16804.5a131b22.ec672381/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoose%2F202408%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
