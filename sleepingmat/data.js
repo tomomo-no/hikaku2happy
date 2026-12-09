@@ -284,5 +284,22 @@ const MATS = [
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：21,680円（税込、送料別)（2026/11/28時点）
     image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10075197&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1130-1%2Fexd00000000196.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
     links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fexd00000000196%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
+  },
+  {
+    id: "exped-ultra-7r-m",
+    brand: "エクスペド",
+    name: "ウルトラ 7R M",
+    search: "エクスペド ウルトラ 7R M",
+    type: "エア",
+    r: 7.1,
+    weight: 650,
+    length: 183, width: 52, thick: 9,
+    packed: "23×14cm",
+    // 価格：メーカー希望小売価格 44,000円（楽天 OutdoorStyle サンデーマウンテンの商品ページ表示、2026/12/08確認）
+    // 数字の出典：EXPED公式ショップ（ドイツ）https://werkstattshop-de.exped.com/products/ultra-7r （2026/12/08確認）
+    price: 44000,
+    point: "中に羽毛（ダウン）が入った冬用のエアマット。R値7.1・厚さ9cmで、雪の上でもしっかり暖かい。そのぶん650gと重めです。",
+    tags: ["冬山", "ダウン入り"],
+    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/canpanera/e05288/", a8: "" }
   }
 ];
