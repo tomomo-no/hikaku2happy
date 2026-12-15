@@ -528,7 +528,7 @@ const JACKETS = [
     packedL: null,
     price: 9900,
     point: "1万円を切る登山用ダウン。重さはあるが、はじめての冬キャンプやハイキングにまず1着、という人に。",
-    tags: ["最安クラス"],
+    tags: ["安い"],
     official: "https://decathlon.co.jp/",
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：11,610円（税込、送料別）（2026/11/29時点）
     image: "https://hbb.afl.rakuten.co.jp/hgb/59f1b94a.d940962e.59f1b94b.70fd4162/?me_id=1402270&item_id=10002958&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fdecathlon-japan%2Fcabinet%2Fkoushiki-logo3%2F9027751_thumb.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
