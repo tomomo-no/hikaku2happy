@@ -33,8 +33,8 @@
       html += '<a class="btn btn-rakuten" href="' + esc(rakutenUrl(item)) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
     }
     if (!item.noAmazon) {
-      const amazon = item.links.amazon || "https://www.amazon.co.jp/s?k=" + encodeURIComponent(item.search);
-      html += '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>';
+      const amazon = item.links.amazon; // Amazonのリンク（もしも等）がない商品はボタンを出さない
+      html += (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "");
     }
     if (item.noRakuten && item.official) {
       html += '<a class="btn btn-shop" href="' + esc(item.official) + '" target="_blank" rel="nofollow noopener">公式サイト</a>';

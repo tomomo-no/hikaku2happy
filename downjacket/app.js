@@ -46,11 +46,11 @@
     return item.review ? '<a class="review-link" href="' + esc(item.review) + '">使ってみたレビューを読む →</a>' : "";
   }
 
-  // アフィリエイトURLが空なら、Amazon・楽天の検索ページを使う
+  // 楽天のURLが空なら楽天の検索ページを使う。Amazonは、リンク（もしも等）が入っている商品だけボタンを出す
   function buyLinks(item) {
     const q = encodeURIComponent(item.search);
-    const amazon = item.links.amazon || "https://www.amazon.co.jp/s?k=" + q;
-    let html = '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>';
+    const amazon = item.links.amazon; // Amazonのリンク（もしも等）がない商品はボタンを出さない
+    let html = (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "");
     if (!item.noRakuten) {
       html += '<a class="btn btn-rakuten" href="' + esc(rakutenUrl(item)) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
     }
