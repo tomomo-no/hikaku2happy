@@ -7,7 +7,7 @@
 // ・packed は収納サイズ（直径×長さ）。packedL は収納時の容量（L）。
 // ・価格は2026年11月時点の国内の参考価格（税込・目安）。わからないものは null（表では「要確認」）。
 // ・アフィリエイトリンクを取得したら、links の "" の中にURLを貼ってください。
-//   空のままなら、Amazon・楽天の検索ページへのリンクが自動で表示されます（楽天はアフィリエイトIDつき）。
+//   空のままなら、楽天は検索ページへのリンクが自動で表示されます。Amazonは空ならボタンを出しません（楽天はアフィリエイトIDつき）。
 // ・商品画像：img/<id>.webp を置けば自動で表示されます。
 //   楽天の「商品リンク」で出てくる画像URL（https://thumbnail.image.rakuten.co.jp/... など）を image: "..." に貼ってもOK。
 //   楽天の画像は自動で楽天のアフィリエイトリンクつきで表示されます（links.rakuten にその商品のURLを貼るとその商品に飛びます）。
@@ -528,7 +528,7 @@ const JACKETS = [
     packedL: null,
     price: 9900,
     point: "1万円を切る登山用ダウン。重さはあるが、はじめての冬キャンプやハイキングにまず1着、という人に。",
-    tags: ["最安クラス"],
+    tags: ["安い"],
     official: "https://decathlon.co.jp/",
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：11,610円（税込、送料別）（2026/11/29時点）
     image: "https://hbb.afl.rakuten.co.jp/hgb/59f1b94a.d940962e.59f1b94b.70fd4162/?me_id=1402270&item_id=10002958&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fdecathlon-japan%2Fcabinet%2Fkoushiki-logo3%2F9027751_thumb.jpg%3F_ex%3D300x300&s=300x300&t=picttext",

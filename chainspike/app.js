@@ -21,9 +21,9 @@
   }
   function buyLinks(item) {
     const q = encodeURIComponent(item.search);
-    const amazon = item.links.amazon || "https://www.amazon.co.jp/s?k=" + q;
+    const amazon = item.links.amazon; // Amazonのリンク（もしも等）がない商品はボタンを出さない
     const rakuten = rakutenAff(item.links.rakuten || "https://search.rakuten.co.jp/search/mall/" + q + "/");
-    return '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' +
+    return (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "") +
       '<a class="btn btn-rakuten" href="' + esc(rakuten) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
   }
   const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");

@@ -34,13 +34,13 @@
     return "https://hb.afl.rakuten.co.jp/ichiba/" + RAKUTEN_AFF_ID + "/?pc=" + encodeURIComponent(url) + "&link_type=hybrid_url";
   }
 
-  // アフィリエイトURLが空なら、Amazon・楽天の検索ページを使う
+  // 楽天のURLが空なら楽天の検索ページを使う。Amazonは、リンク（もしも等）が入っている商品だけボタンを出す
   function buyLinks(item) {
     const q = encodeURIComponent(item.brand + " " + item.name + " ヘッドランプ");
-    const amazon = item.links.amazon || "https://www.amazon.co.jp/s?k=" + q;
+    const amazon = item.links.amazon; // Amazonのリンク（もしも等）がない商品はボタンを出さない
     const rakuten = rakutenAff(item.links.rakuten || "https://search.rakuten.co.jp/search/mall/" + q + "/");
     let html =
-      '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' +
+      (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "") +
       '<a class="btn btn-rakuten" href="' + esc(rakuten) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
     if (item.links.a8) {
       html += '<a class="btn btn-shop" href="' + esc(item.links.a8) + '" target="_blank" rel="nofollow sponsored noopener">公式ショップ</a>';

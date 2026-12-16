@@ -36,7 +36,7 @@
 links: { amazon: "https://amzn.to/xxxx", rakuten: "https://hb.afl.rakuten.co.jp/xxxx", a8: "" }
 ```
 
-空のままの場合は、Amazon・楽天の検索ページへのリンクが表示されます。
+楽天が空のままの場合は、楽天の検索ページへのリンクが表示されます。Amazonが空のままの場合は、Amazonボタンを出しません（もしも経由のAmazon提携が通ったら、リンクを入れると表示されます）。
 
 ## Cloudflare Pages の設定
 - フレームワーク：なし（None）
