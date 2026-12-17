@@ -7,7 +7,7 @@
 // ・level は当サイトでまとめた目安：snow＝雪遊び・雪かき・低山　day＝雪山の日帰り・スキー　deep＝厳冬期の雪山
 // ・モンベルは公式サイトが不正アクセスの件で12月8日から使えず、数字を確認できないため、今回は入れていません。
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
-//   12月17日時点、7モデルとも楽天で取り扱いがあることを楽天の検索で確認しています。
+//   12月17日時点、7モデルとも楽天の「商品リンク」で作ったリンクと画像を入れています（ショップ価格はコメント。price はショップ価格で上書きしない）。
 const CHECKED = "2026年12月17日";
 
 const GLOVES = [
@@ -35,7 +35,9 @@ const GLOVES = [
       { label: "ショーワグローブ公式オンラインショップ（ブルー）", url: "https://onlineshop.showaglove.co.jp/items/58095026" },
       { label: "同（オリーブグリーン）", url: "https://onlineshop.showaglove.co.jp/items/58095191" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：1,807円〜（税込、送料無料）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b09c95c.d3833edb.5b09c95d.dbea15b9/?me_id=1345278&item_id=10000606&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyamashita-yamasen%2Fcabinet%2Fbiiino%2Fitem%2Fmain-image%2F20220216184931_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b09c95c.d3833edb.5b09c95d.dbea15b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamashita-yamasen%2F282-2%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "bd-glissade",
@@ -60,7 +62,9 @@ const GLOVES = [
     src: [
       { label: "ブルーシープ公式ストア（製品ページ）", url: "https://www.bluesheep.co.jp/store/g/gBD73082001003/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：13,200円（税込、送料無料）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10005690&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods24%2Fdir5%2F14012bkd2403.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F14012bkd2403%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "mammut-stoney",
@@ -85,7 +89,9 @@ const GLOVES = [
     src: [
       { label: "マムート公式オンラインストア（製品ページ）", url: "https://www.mammut.jp/items/1190-00511" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：13,090円（税込）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b09c99a.fd97ba63.5b09c99b.0e6928b3/?me_id=1248312&item_id=10917042&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flafitte%2Fcabinet%2Fitem810%2F1190-00511-0001_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b09c99a.fd97ba63.5b09c99b.0e6928b3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flafitte%2F1190-00511-0001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "tnf-mountain-glove",
@@ -110,7 +116,9 @@ const GLOVES = [
     src: [
       { label: "ザ・ノース・フェイス公式ストア（製品ページ）", url: "https://www.goldwin.co.jp/ap/item/i/m/NN62510" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：22,000円（税込）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b09c9a4.bffbc8be.5b09c9a5.ec22ec6d/?me_id=1409587&item_id=10019453&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ffusosports%2Fcabinet%2F26-27%2F9j%2F427tnf9004.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b09c9a4.bffbc8be.5b09c9a5.ec22ec6d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffusosports%2F427tnf9004%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "bd-soloist",
@@ -135,7 +143,9 @@ const GLOVES = [
     src: [
       { label: "ブルーシープ公式ストア（製品ページ）", url: "https://www.bluesheep.co.jp/store/g/gBD73080001003/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：20,900円（税込、送料無料）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131135.3a3d3052.5a131136.ad042f49/?me_id=1421497&item_id=10005686&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fbasecamp-saga%2Fcabinet%2Fgoods24%2Fdir5%2F14012bkd2401.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131135.3a3d3052.5a131136.ad042f49/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbasecamp-saga%2F14012bkd2401%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "mammut-arctic-mitten",
@@ -160,7 +170,9 @@ const GLOVES = [
     src: [
       { label: "マムート公式オンラインストア（製品ページ）", url: "https://www.mammut.jp/items/1190-00061" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：18,652円（税込）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b09c99a.fd97ba63.5b09c99b.0e6928b3/?me_id=1248312&item_id=10705951&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flafitte%2Fcabinet%2F22ss_mammut%2F1190-00061-0001_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b09c99a.fd97ba63.5b09c99b.0e6928b3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flafitte%2F1190-00061-0001%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "bd-guide",
@@ -185,6 +197,8 @@ const GLOVES = [
     src: [
       { label: "ブルーシープ公式ストア（製品ページ）", url: "https://www.bluesheep.co.jp/store/g/gBD7L001A01003/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：28,600円（税込、送料無料）（2026/12/17時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10028752&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem272%2Fitem_b17069_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fb17069%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
