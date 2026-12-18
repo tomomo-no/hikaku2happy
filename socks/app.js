@@ -45,7 +45,7 @@
 
   function render() {
     const sorters = {
-      "level-asc": (a, b) => ORDER[a.level] - ORDER[b.level] || a.price - b.price,
+      "level-asc": (a, b) => ORDER[a.level] - ORDER[b.level] || (a.price ?? 1e12) - (b.price ?? 1e12),
       "price-asc": (a, b) => (a.price ?? 1e12) - (b.price ?? 1e12),
       "height-desc": (a, b) => (b.height ?? -1) - (a.height ?? -1)
     };
