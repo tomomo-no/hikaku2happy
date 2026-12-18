@@ -22,6 +22,8 @@
   - `data.js` … 商品データ（出典URLつき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `glove/` … 冬山・雪遊び用グローブ比較（https://hikaku2happy.com/glove/）
   - `data.js` … グローブのデータ（出典URLつき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
+- `gaiter/` … 雪道・雪山用ゲイター（スパッツ）比較（https://hikaku2happy.com/gaiter/）
+  - `data.js` … 商品データ（出典URL・丈・重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `winterpower/` … 冬キャンプのポータブル電源・電気毛布比較（https://hikaku2happy.com/winterpower/）
   - `data.js` … 電源・電気毛布のデータ（出典URLつき）　`app.js` … 比較表・早見表・各商品の購入ボタン
 - `stove/` … キャンプ用の小型石油ストーブ比較（https://hikaku2happy.com/stove/）
