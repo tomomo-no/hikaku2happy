@@ -9,7 +9,7 @@
 // ・モンベルは公式サイトが不正アクセスの件で12月8日から使えず、数字を確認できないため、今回は入れていません。
 //   ザ・ノース・フェイス（ゴールドウイン）とイスカは、公式ページを開けず数字を確認できなかったため、今回は入れていません。
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
-//   12月17日時点、6モデルとも楽天で取り扱いがあることを楽天の検索で確認しています。
+//   12月18日時点、6モデルとも楽天の「商品リンク」で作ったリンクと画像を入れています（ショップ価格はコメント。price はショップ価格で上書きしない）。
 const CHECKED = "2026年12月17日";
 
 const BLUESHEEP = "ブルーシープ オンラインストア（シートゥサミット日本代理店）";
@@ -40,7 +40,9 @@ const GAITERS = [
     src: [
       { label: "エイアンドエフ公式ストア（ロッキーマウンテン ローゲイター2）", url: "https://aandfstore.com/products/19846363" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：8,800円（税込、送料無料）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b1431a1.453ae383.5b1431a2.09668b72/?me_id=1262611&item_id=10009962&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fgreenzone%2Fcabinet%2Fit10102725%2F101027252160.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b1431a1.453ae383.5b1431a2.09668b72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenzone%2F101027252160%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "sts-overland-gaiter",
@@ -67,7 +69,9 @@ const GAITERS = [
     src: [
       { label: BLUESHEEP + "（オーバーランドゲイター）", url: "https://www.bluesheep.co.jp/store/g/gST82622001/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：7,150円（税込、送料無料）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10047465&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko5%2Fss_ogator_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fssogator%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "or-rocky-mountain-high-2",
@@ -94,7 +98,9 @@ const GAITERS = [
     src: [
       { label: "エイアンドエフ公式ストア（ロッキーマウンテンハイゲイター2）", url: "https://aandfstore.com/products/19846360" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：9,900円（税込、送料無料）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10079647&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem228%2Fitem_o01138_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fo01138%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "sts-alpine-evac-gaiter",
@@ -121,7 +127,9 @@ const GAITERS = [
     src: [
       { label: BLUESHEEP + "（アルパインEvacゲイター）", url: "https://www.bluesheep.co.jp/store/g/gST82627001/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：10,780円（税込、送料別）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10051558&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20260305%2Fst82627_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fst82627%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "or-classic-croc-gaiter",
@@ -150,7 +158,9 @@ const GAITERS = [
       { label: "同（ウィメンズ）", url: "https://aandfstore.com/products/19846179" },
       { label: "アウトドアリサーチ日本公式（クロックゲイター特集・重さ）", url: "https://outdoorresearch.jp/featured/crocgaiters/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：14,300円（税込、送料無料）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10094184&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem194%2Fitem_o01269_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fo01269%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "finetrack-everbreath-alpine-gaiter",
@@ -178,6 +188,8 @@ const GAITERS = [
       { label: "ファイントラック公式ストア（FAU0601）", url: "https://www.finetrack.com/c/accessory/acce-gaiter/FAU0601" },
       { label: "ファイントラック公式（開発コンセプト・装着方法）", url: "https://www.finetrack.com/products/goods/everbreath-alpine-gaiter/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から作ったリンクと画像。リンク先ショップの価格：17,600円（税込、送料無料）（2026/12/18時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b1431ed.d0197980.5b1431ee.ca597216/?me_id=1297372&item_id=10002440&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fchamonix%2Fcabinet%2Ff%2F000000001015-02.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b1431ed.d0197980.5b1431ee.ca597216/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchamonix%2Ffau0601%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
