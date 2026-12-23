@@ -26,6 +26,8 @@
   - `data.js` … 商品データ（出典URL・丈・重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明　`review-sts-alpine.html` … シートゥサミット アルパインゲイター（旧モデル eVent）の使用レビュー
 - `socks/` … 冬用ソックス（登山・雪遊び・冬キャンプ）比較（https://hikaku2happy.com/socks/）
   - `data.js` … 商品データ（出典URL・高さ・ウールの混率・価格の確認日つき）とインナーソックス　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
+- `snowboots/` … スノーブーツ（雪遊び・帰省・冬キャンプ）比較（https://hikaku2happy.com/snowboots/）
+  - `data.js` … 商品データ（出典URL・防水・ソール・重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明（楽天にないモデルは `noRakuten: true` で公式サイトのボタン）
 - `snowshoe/` … スノーシュー比較（https://hikaku2happy.com/snowshoe/）
   - `data.js` … 商品データ（出典URL・大きさ・適合荷重・ヒールリフト・ペアの重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `winterpower/` … 冬キャンプのポータブル電源・電気毛布比較（https://hikaku2happy.com/winterpower/）
