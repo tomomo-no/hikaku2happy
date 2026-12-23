@@ -105,7 +105,7 @@
         (j) =>
           "<tr>" +
           '<td><div class="model">' + thumb(j, "thumb") + '<span class="model-name"><span class="brand">' + esc(j.brand) + "</span><strong>" + esc(j.name) + "</strong>" + reviewLink(j) + "</span></div></td>" +
-          '<td class="num price">' + yen(j.price) + "</td>" +
+          '<td class="num price">' + priceHTML(j) + "</td>" +
           '<td class="buy">' + buyLinks(j) + "</td>" +
           '<td class="num">' + weightCell(j) + (j.weight ? bar(j.weight, maxW) : "") + "</td>" +
           '<td class="num">' + fpCell(j) + "</td>" +
@@ -133,7 +133,7 @@
           "<div><dt>フード</dt><dd>" + hoodCell(j) + "</dd></div>" +
           "<div><dt>収納サイズ</dt><dd>" + packedCell(j) + "</dd></div>" +
           "</dl>" +
-          '<p class="card-price">' + yen(j.price) + "</p>" +
+          '<p class="card-price">' + priceHTML(j) + "</p>" +
           '<div class="buy">' + buyLinks(j) + "</div>" +
           "</article>"
       )
