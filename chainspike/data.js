@@ -1,5 +1,5 @@
 // チェーンスパイク（軽アイゼン）のデータ
-// ・数字はメーカー・日本の正規代理店の公式ページの値です。出典は src に。確認日は 2026年12月8日。
+// ・数字はメーカー・日本の正規代理店の公式ページの値です。出典は src に。確認日は 2026年12月8日（モンベルのみ 2026年12月21日）。
 //   公式ページで確認できなかった数字は、山と溪谷オンラインの記事（メーカー公表値をまとめたもの）の値で、src にそう書いています。
 // ・weight は「両足（1ペア）」の重さ（g）。サイズは Mサイズ（ないものは注記）。weightNote に注意書き。
 // ・spikes は片足の爪の数、spikeLen は爪の長さ（mm）。わからないものは null（表では「未確認」）。
@@ -66,23 +66,28 @@ const SPIKES = [
   {
     id: "montbell-chain-spike",
     brand: "モンベル",
-    name: "チェーンスパイク",
-    search: "モンベル チェーンスパイク",
+    name: "チェーンスパイク #1129740",
+    search: "モンベル チェーンスパイク 1129740",
     use: "低山ハイク",
     spikes: 12,
     spikeLen: null,
     weight: 263,
     weightNote: "Mサイズ",
-    sizes: "S／M／L／XL（くわしくはメーカーで確認）",
+    sizes: "S（20.5〜23.5cm・242g）／M（23.0〜26.0cm・263g）／L（25.5〜28.5cm・287g）／XL（28.0〜31.0cm・316g）",
     price: 5800,
-    priceNote: "山と溪谷オンラインの記事より・公式は未確認",
+    priceNote: "モンベル公式（2026年12月21日確認）",
     point: "片足12本爪で、10モデルの中でも手ごろな価格。まず1足ほしい人の定番です。",
     tags: ["定番", "安い"],
     pros: ["12本爪で、価格が手ごろ", "モンベルの店舗が多く、試しやすい・買いやすい"],
-    cons: ["爪の長さは未確認", "モンベル公式サイトが12月8日はメンテナンス中で、価格・重さは記事の値"],
+    cons: ["爪の長さは未確認（公式ページに記載なし）", "爪の数は公式ページに記載がなく、山と溪谷オンラインの記事の値"],
     forWho: "近くのモンベルの店で実物を見て、手ごろな1足を選びたい人。",
-    src: [YAMAKEI],
-    links: { amazon: "", rakuten: "" }
+    src: [
+      { label: "モンベル公式オンラインストア（#1129740）", url: "https://webshop.montbell.jp/goods/disp.php?product_id=1129740" },
+      YAMAKEI
+    ],
+    // 楽天の「商品リンク」から作ったリンクと画像（品番1129740・全サイズ選べる出品）。リンク先ショップの価格：5,918円（税込・送料別）（2026/12/22時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b46bc1d.f330bd1a.5b46bc1e.c372b3ba/?me_id=1281518&item_id=10078186&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkougushop%2Fcabinet%2F09039747%2Fimgrc0192559422.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b46bc1d.f330bd1a.5b46bc1e.c372b3ba/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkougushop%2Fmontbell-1129740-og%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "kahtoola-microspikes",
