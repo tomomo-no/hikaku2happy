@@ -1,5 +1,4 @@
 (function () {
-  const yen = (n) => (n == null ? "要確認" : n.toLocaleString("ja-JP") + "円");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ICON = { "ボトル": "🫖", "ランタン": "🏮", "ヘッドランプ": "🔦", "ウェア小物": "🧣", "食器": "☕" };
 
@@ -26,7 +25,7 @@
     return (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "") +
       '<a class="btn btn-rakuten" href="' + esc(rakutenUrl(t)) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
   }
-  const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const priceCell = (t) => priceHTML(t); // /price.js
   const weightCell = (t) => (t.weight == null ? "未確認" : "約" + t.weight + " g") + (t.weightNote ? '<small class="sub">' + esc(t.weightNote) + "</small>" : "");
   const specCell = (t) => "<strong>" + esc(t.spec) + "</strong>" + '<small class="sub">' + esc(t.spec2) + (t.specNote ? "<br>※" + esc(t.specNote) : "") + "</small>";
   const tagList = (t) => t.tags.map((x) => '<span class="tag">' + esc(x) + "</span>").join("");
@@ -83,7 +82,7 @@
     const msm = el.nextElementSibling;
     if (msm && msm.classList.contains("msm-wrap") && msm.querySelector("[id^='msmaflink-']")) {
       el.classList.add("buy-msm");
-      el.innerHTML = '<p class="msm-price">楽天のリンク先ショップの価格：' + priceCell(t) + "（" + esc(CHECKED) + "時点）</p>";
+      el.innerHTML = '<div class="msm-price">' + priceCell(t) + "</div>";
       return;
     }
     el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + "</span>" + buyLinks(t);

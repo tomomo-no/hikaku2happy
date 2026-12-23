@@ -4,7 +4,7 @@
   const TYPES = ["すべて", "エア", "フォーム", "インフレーター"];
   const state = { brand: "すべて", season: "すべて", type: "すべて", sort: "r-desc" };
 
-  const yen = (n) => (n == null ? "要確認" : "約" + n.toLocaleString("ja-JP") + "円");
+  const yen = (n) => (n == null ? "未確認" : "約" + n.toLocaleString("ja-JP") + "円");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   // 季節の目安はR値で分ける（当サイトの目安）
@@ -80,7 +80,7 @@
         (m) =>
           "<tr>" +
           '<td><div class="model">' + thumb(m, "thumb") + '<span class="model-name"><span class="brand">' + esc(m.brand) + "</span><strong>" + esc(m.name) + "</strong></span></div></td>" +
-          '<td class="num price">' + yen(m.price) + "</td>" +
+          '<td class="num price">' + priceHTML(m) + "</td>" +
           '<td class="buy">' + buyLinks(m) + "</td>" +
           "<td>" + typeTag(m) + "</td>" +
           '<td class="num">R ' + m.r.toFixed(1) + bar(m.r, maxR) + "</td>" +
@@ -108,7 +108,7 @@
           "<div><dt>長さ×幅</dt><dd>" + sizeText(m) + "</dd></div>" +
           "<div><dt>収納サイズ</dt><dd>" + esc(m.packed) + "</dd></div>" +
           "</dl>" +
-          '<p class="card-price">' + yen(m.price) + "</p>" +
+          '<p class="card-price">' + priceHTML(m) + "</p>" +
           '<div class="buy">' + buyLinks(m) + "</div>" +
           "</article>"
       )
@@ -147,7 +147,7 @@
       "<tr><td>" + esc(m.brand + " " + m.name) + "</td>" +
       '<td class="num"><strong>' + m.r.toFixed(1) + "</strong></td>" +
       '<td class="num">' + m.weight + "g</td>" +
-      '<td class="num">' + yen(m.price) + "</td>" +
+      '<td class="num">' + priceHTML(m) + "</td>" +
       '<td class="buy">' + buyLinks(m) + "</td></tr>"
     ).join("");
   }

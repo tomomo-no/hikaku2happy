@@ -82,7 +82,7 @@
 
   const wallTag = (t) => '<span class="tag tag-' + (t.wall === "シングル" ? "single" : "double") + '">' + esc(t.wall) + "</span>";
   const weightCell = (t) => kg(t.weight) + (t.weightNote ? '<small class="sub">' + esc(t.weightNote) + "</small>" : "");
-  const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const priceCell = (t) => priceHTML(t);
 
   function render() {
     const list = filtered();

@@ -76,7 +76,7 @@
         (h) =>
           "<tr>" +
           '<td><div class="model">' + thumb(h, "thumb") + '<span class="model-name"><span class="brand">' + esc(h.brand) + "</span><strong>" + esc(h.name) + "</strong>" + reviewLink(h) + "</span></div></td>" +
-          '<td class="num price">' + yen(h.price) + "</td>" +
+          '<td class="num price">' + priceHTML(h) + "</td>" +
           '<td class="buy">' + buyLinks(h) + "</td>" +
           '<td class="num">' + h.lumens.toLocaleString() + " lm" + bar(h.lumens, maxL) + "</td>" +
           '<td class="num">' + h.weight + " g</td>" +
@@ -105,7 +105,7 @@
           "<div><dt>点灯時間（最長）</dt><dd>" + esc(h.runtime) + "</dd></div>" +
           "</dl>" +
           '<p class="battery-note">電池：' + esc(h.batteryNote) + "</p>" +
-          '<p class="card-price">' + yen(h.price) + "</p>" +
+          '<p class="card-price">' + priceHTML(h) + "</p>" +
           '<div class="buy">' + buyLinks(h) + "</div>" +
           "</article>"
       )

@@ -22,13 +22,13 @@
     return '<span class="' + cls + '">' + inner + "</span>";
   }
   function buyLinks(t) {
+    if (t.ended) return '<span class="muted">販売終了</span>';
     if (t.noRakuten) {
       return t.official ? '<a class="btn btn-shop" href="' + esc(t.official) + '" target="_blank" rel="noopener">公式ページ</a>' : "";
     }
     return '<a class="btn btn-rakuten" href="' + esc(rakutenUrl(t)) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
   }
-  const priceCell = (t) => yen(t.price) + (t.priceFrom ? "〜" : "") +
-    (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const priceCell = (t) => priceHTML(t); // /price.js
   const listCell = (t) => (t.listPrice == null ? '<span class="muted">記載なし</span>' :
     yen(t.listPrice) + '<small class="sub">' + esc(t.listLabel) + "</small>");
   const contentsCell = (t) => '<span class="open-tag ' + (t.open ? "is-open" : "is-secret") + '">' + (t.open ? "中身公開" : "一部おまかせ") + "</span>" +
@@ -50,7 +50,7 @@
     const list = BAGS
       .filter((t) => state.genre === "all" || t.genre === state.genre)
       .filter((t) => state.where === "all" || (state.where === "rakuten" ? !t.noRakuten : t.noRakuten))
-      .sort(sorters[state.sort]);
+      .sort((a, b) => (a.ended ? 1 : 0) - (b.ended ? 1 : 0) || sorters[state.sort](a, b)); // 販売終了は下へ
     document.getElementById("count").textContent = list.length + "件";
     document.getElementById("bagBody").innerHTML = list.map((t) =>
       "<tr><td>" + model(t) + "</td>" +
@@ -93,7 +93,7 @@
   document.querySelectorAll("[data-buy]").forEach((el) => {
     const t = BAGS.find((x) => x.id === el.dataset.buy);
     if (!t) return;
-    el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + '<small class="sub">（' + esc(CHECKED) + "時点）</small></span>" + buyLinks(t);
+    el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + "</span>" + buyLinks(t);
   });
   document.querySelectorAll(".checked-date").forEach((el) => (el.textContent = CHECKED));
 })();

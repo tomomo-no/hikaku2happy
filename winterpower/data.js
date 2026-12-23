@@ -1,8 +1,7 @@
 // 冬キャンプ用ポータブル電源・電気毛布のデータ
 // ・数字はメーカー公式ページ、またはメーカー発表を伝えたニュース記事の値です。出典は src に、確認日は 2026年11月24日。
 // ・わからないものは null（表では「未確認」）。
-// ・price は「楽天の公式ショップに表示されていた価格（2026年11月24日時点）」。
-//   11/25 1:59 までブラックフライデー中のため、セール・クーポン価格は載せていません。null は「要確認」。
+// ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
 const CHECKED = "2026年11月24日";
 
@@ -22,8 +21,10 @@ const POWERS = [
     charge: "約60分（AC）",
     warranty: null,
     ports: "AC×3／USB-C×1 ほか",
-    price: null,
-    priceNote: "公式ショップの出品を確認できず",
+    price: 39800,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://jp.ecoflow.com/collections/portable-power-stations",
     point: "4.7kgと軽く、片手で運べるサイズ。電気毛布1枚を「寝る前〜夜中」に使うくらいの容量です。",
     tags: ["軽い", "ソロ向け"],
     src: [
@@ -48,7 +49,9 @@ const POWERS = [
     warranty: null,
     ports: "AC×3／USB-C×2（100W・30W）／USB-A×1／シガー×1",
     price: 119800,
-    priceNote: "Jackery Japan 楽天市場店の表示価格",
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://www.jackery.jp/products/explorer-1000-new",
     point: "1000Whクラスでは軽めの10.8kg。2026年7月に後継の「1000 New V3」が出ているので、買う前に型番を確認してください。",
     tags: ["1000Whクラス", "軽め"],
     src: [
@@ -73,7 +76,9 @@ const POWERS = [
     warranty: "最大5年（公式ストア会員）",
     ports: "AC×5／USB-C×3 ほか",
     price: 129900,
-    priceNote: "アンカー・ダイレクト楽天市場店の表示価格",
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://www.ankerjapan.com/products/a1763",
     point: "充電がとても速く、出発前の1時間で満タンにしやすいモデル。旧モデルの「C1000（1056Wh）」と名前が似ているので注意。",
     tags: ["1000Whクラス", "充電が速い"],
     src: [
@@ -97,7 +102,9 @@ const POWERS = [
     warranty: "5年",
     ports: "全13口（シガーソケット含む）",
     price: 149600,
-    priceNote: "EcoFlow公式楽天市場店の表示価格",
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://jp.ecoflow.com/collections/portable-power-stations",
     point: "出力口が13個と多く、電気毛布2枚＋スマホ＋ランタンなどを同時につなぎやすいモデル。4台の中ではいちばん重いです。",
     tags: ["1000Whクラス", "口が多い"],
     src: [
@@ -120,7 +127,9 @@ const BLANKETS = [
     wash: "洗える（商品名に記載）",
     power: "AC100V",
     price: 5980,
-    priceNote: "アイリスオーヤマ公式 楽天市場店の表示価格",
+    priceType: "ref",
+    priceDate: "2026-11-24",
+    priceNote: "アイリスオーヤマ公式の楽天店",
     point: "55Wとワット数が小さめで、ポータブル電源の減りをおさえやすい1枚。温度は無段階で調節できます。",
     tags: ["低ワット", "安い"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
@@ -138,7 +147,9 @@ const BLANKETS = [
     wash: null,
     power: "AC100V",
     price: 9380,
-    priceNote: "アイリスオーヤマ公式 楽天市場店の表示価格",
+    priceType: "ref",
+    priceDate: "2026-11-24",
+    priceNote: "アイリスオーヤマ公式の楽天店",
     point: "メーカーの目安では「弱」で1時間あたり約0.7円（20℃の部屋）。弱で使えば消費電力はかなり小さくなります。",
     tags: ["掛け敷き"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
@@ -156,7 +167,7 @@ const BLANKETS = [
     wash: "洗える",
     power: "AC100V",
     price: null,
-    priceNote: "ショップごとに差が大きいため要確認",
+    priceNote: "公式ストアで価格を確認できず",
     point: "体の下に敷くシングルサイズ。寝袋の下に敷くと、地面からの冷えを防ぎやすいです。",
     tags: ["敷き", "コンパクト"],
     src: [{ label: "パナソニック公式（電気毛布の一覧）", url: "https://panasonic.jp/danbo/electric-blanket.html" }],
@@ -173,8 +184,10 @@ const BLANKETS = [
     timer: "8時間で自動オフ",
     wash: "洗える",
     power: "AC100V",
-    price: null,
-    priceNote: "楽天での取扱いは要確認",
+    price: 15400,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://powerarq.com/products/pa-eb101855w8",
     point: "ポータブル電源で使うことを考えたアウトドア向けの毛布。柄がキャンプ向きで、8時間で自動的に切れます。",
     tags: ["アウトドア向け", "自動オフ"],
     src: [

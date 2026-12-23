@@ -39,8 +39,7 @@
     @media (max-width: 760px) { .pros-cons { grid-template-columns: 1fr; } }
     /* もしも「かんたんリンク」をサイトの見た目にそろえる（クラス名はもしもが出すもの） */
     .item .buy.buy-msm { display: block; }
-    .msm-price { font-size: 13px; color: var(--muted); margin: 8px 0 6px; }
-    .msm-price .sub { display: inline; margin-left: 4px; }
+    .msm-price { font-size: 18px; font-weight: 800; margin: 8px 0 6px; }
     .msm-wrap { margin: 0; }
     .msm-wrap .easyLink-box { border: 1px solid var(--line) !important; border-radius: 10px !important; box-shadow: none !important; background: #fbfaf7 !important; margin: 0 !important; padding: 12px !important; max-width: none !important; display: flex !important; gap: 14px; align-items: center; }
     .msm-wrap .easyLink-img { flex: 0 0 120px; width: 120px !important; margin: 0 !important; }
@@ -99,7 +98,7 @@
       <p class="eyebrow">2026年12月2日更新</p>
       <h1>登山・キャンプ好きへのプレゼント比較（5千円〜1万円）</h1>
       <p class="lead">登山やキャンプが好きな人に、何を贈ればいいか迷っていませんか。<br class="pc">5千円〜1万円で買える<strong>山やキャンプで実際に使える道具</strong>6つを、重さ・おもな性能・価格で比べました。</p>
-      <p class="ad-note">※本ページはプロモーション（広告）を含みます。価格は<span class="checked-date"></span>時点です。</p>
+      <p class="ad-note">※本ページはプロモーション（広告）を含みます。価格の確認日は商品ごとに書いています。</p>
     </div>
   </section>
 
@@ -146,7 +145,7 @@
               <th>ジャンル</th>
               <th>おもな性能</th>
               <th>重さ</th>
-              <th>価格<br><small>（<span class="checked-date"></span>時点）</small></th>
+              <th>価格<br><small>（税込）</small></th>
               <th>購入</th>
             </tr>
           </thead>
@@ -156,7 +155,7 @@
       <div class="cards" id="giftCards"></div>
       <p class="small">
         ※重さや性能は、メーカー公式ページの数字です（出典はページの下にまとめています）。メーカーの数字を確認できなかったものは「未確認」としています。<br>
-        ※価格は<span class="checked-date"></span>時点で、楽天のリンク先ショップに出ていた価格です（税込）。セール・クーポン・ポイントは入れていません。送料はショップによって違います。価格は変わることがあります。最新の価格はリンク先で確認してください。
+        ※価格は税込です。「公式価格」はメーカー・日本の代理店の公式ストアの通常価格（サーモスはメーカー希望小売価格）、「参考価格」は公式ストアに価格がない商品について楽天の店に出ていた価格です。確認した日は商品ごとに書いています。セール・クーポン・ポイントは入れていません。送料はショップによって違います。価格は変わることがあります。最新の価格はリンク先で確認してください。
       </p>
     </section>
 
@@ -372,6 +371,7 @@ msmaflink({"n":"【スーパーSALE限定★P5倍】【スノーピーク 公式
     </div>
   </footer>
 
+  <script src="/price.js"></script>
   <script src="/present/data.js"></script>
   <script src="/present/app.js"></script>
   <script src="/layout.js"></script>
