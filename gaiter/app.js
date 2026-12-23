@@ -29,7 +29,8 @@
   const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
   const srcLinks = (t) => t.src.map((s) => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + "</a>").join("／");
   const tagList = (t) => t.tags.map((x) => '<span class="tag">' + esc(x) + "</span>").join("");
-  const model = (t, icon) => '<div class="model">' + thumb(t, "thumb", icon) + '<span class="model-name"><span class="brand">' + esc(t.brand) + "</span><strong>" + esc(t.name) + "</strong></span></div>";
+  const reviewLink = (t) => (t.review ? '<a class="review-link" href="' + esc(t.review) + '">旧モデルの使用レビューを読む →</a>' : "");
+  const model = (t, icon) => '<div class="model">' + thumb(t, "thumb", icon) + '<span class="model-name"><span class="brand">' + esc(t.brand) + "</span><strong>" + esc(t.name) + "</strong>" + reviewLink(t) + "</span></div>";
   const weightText = (t) => (t.weight == null ? "未確認" : t.weight + "g");
   const heightText = (t) => (t.height == null ? "未確認" : "約" + t.height + "cm");
   const heightCell = (t) => esc(t.length) + "・" + heightText(t) + (t.heightNote ? '<small class="sub">' + esc(t.heightNote) + "</small>" : "");
@@ -83,7 +84,7 @@
   function renderItems() {
     document.getElementById("itemList").innerHTML = GAITERS.map((p) =>
       '<article class="item" id="item-' + esc(p.id) + '">' +
-      '<span class="brand">' + esc(p.brand) + "</span><h3>" + esc(p.name) + "</h3>" +
+      '<span class="brand">' + esc(p.brand) + "</span><h3>" + esc(p.name) + "</h3>" + reviewLink(p) +
       "<p>" + esc(p.point) + "</p>" +
       '<div class="pros-cons">' +
       '<div class="pros"><strong>良い点</strong><ul>' + p.pros.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul></div>" +
