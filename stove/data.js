@@ -29,14 +29,16 @@ const STOVES = [
     priceType: "official",
     priceDate: "2026-12-03",
     priceSrc: "https://www.toyotomi.jp/gear-mission/gearmission-product/rs-ge23",
-    priceNote: "楽天の店では20,900円〜（12月4日時点）",
+    priceNote: "楽天の店では20,900円〜（12月23日時点）",
     point: "8機種の中でいちばん手ごろな価格（公式価格）。前に熱を送る「反射式」で、座っている人の正面が暖まりやすい形です。",
     tags: ["安い", "反射式"],
     src: [
       { label: "トヨトミ公式（製品ページ）", url: "https://www.toyotomi.jp/gear-mission/gearmission-product/rs-ge23" },
       { label: "トヨトミ公式（取扱説明書PDF）", url: "https://www.toyotomi.jp/manual/operation/RS-GE23.pdf" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/toyotomi-homeplus/rs-ge23/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：20,900円～（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4297.2392b22e.5b5f4298.307e9eda/?me_id=1388595&item_id=10000180&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftoyotomi-homeplus%2Fcabinet%2F12332993%2Fimgrc0109602656.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4297.2392b22e.5b5f4298.307e9eda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoyotomi-homeplus%2Frs-ge23%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "toyotomi-rr-ger25",
@@ -60,14 +62,16 @@ const STOVES = [
     priceType: "official",
     priceDate: "2026-12-03",
     priceSrc: "https://www.toyotomi.jp/gear-mission/gearmission-product/rr-ger25",
-    priceNote: "楽天の店では36,300円〜（12月4日時点）",
+    priceNote: "楽天の店では36,300円〜（12月23日時点）",
     point: "8機種の中でいちばん軽い5.9kgで、燃焼時間もいちばん長い約20時間。まわり全体を暖める「対流式」です。",
     tags: ["軽い", "長く燃える"],
     src: [
       { label: "トヨトミ公式（製品ページ）", url: "https://www.toyotomi.jp/gear-mission/gearmission-product/rr-ger25" },
       { label: "トヨトミ公式（取扱説明書PDF）", url: "https://www.toyotomi.jp/manual/operation/RR-GER25.pdf" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/toyotomi-homeplus/100797/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：36,300円～（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4297.2392b22e.5b5f4298.307e9eda/?me_id=1388595&item_id=10000093&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftoyotomi-homeplus%2Fcabinet%2F12325369%2F12325376%2F12442288%2Fimgrc0125485327.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4297.2392b22e.5b5f4298.307e9eda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoyotomi-homeplus%2F100797%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "toyotomi-ks-ge67",
@@ -91,14 +95,16 @@ const STOVES = [
     priceType: "official",
     priceDate: "2026-12-03",
     priceSrc: "https://www.toyotomi.jp/gear-mission/gearmission-product/ks-ge67",
-    priceNote: "楽天の店では42,900円〜（12月4日時点）",
+    priceNote: "楽天の店では42,900円〜（12月23日時点）",
     point: "8機種の中でいちばんパワーが大きい6.66kW。そのぶん11kgと重く、灯油の減りも早めです。",
     tags: ["パワー大", "大きい"],
     src: [
       { label: "トヨトミ公式（製品ページ）", url: "https://www.toyotomi.jp/gear-mission/gearmission-product/ks-ge67" },
       { label: "トヨトミ公式（取扱説明書PDF）", url: "https://www.toyotomi.jp/manual/operation/KS-GE67.pdf" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/toyotomi-homeplus/ks-ge67-g/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：42,900円～（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4297.2392b22e.5b5f4298.307e9eda/?me_id=1388595&item_id=10000016&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftoyotomi-homeplus%2Fcabinet%2F12325369%2F12325376%2F14245189%2Fks-ge67-b.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4297.2392b22e.5b5f4298.307e9eda/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoyotomi-homeplus%2Fks-ge67-g%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "cs-corona-sz-32cs",
@@ -122,14 +128,16 @@ const STOVES = [
     priceType: "official",
     priceDate: "2026-12-03",
     priceSrc: "https://www.captainstag.net/captain_stag_corona.html",
-    priceNote: "楽天の店では34,900円（12月4日時点）",
+    priceNote: "楽天の店では33,120円（12月23日時点）",
     point: "幅35.5cmと小さめで、6.3kg。メーカーが「この条件ならテント内で使える」と、はっきり書いている機種です。",
     tags: ["小さめ", "テント条件あり"],
     src: [
       { label: "キャプテンスタッグ公式（コラボ特設ページ）", url: "https://www.captainstag.net/captain_stag_corona.html" },
       { label: "コロナ公式（テント内で使用するときの取扱説明書PDF）", url: "https://www.corona.co.jp/outfield/stovetent-safety/pdf/operating-instructions.pdf" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturum-outdoor/3445792/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：33,120円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4315.561b5789.5b5f4316.17b2a843/?me_id=1366411&item_id=10688691&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturum-outdoor%2Fcabinet%2Fgoods%2F034457%2F92_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4315.561b5789.5b5f4316.17b2a843/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturum-outdoor%2F3445792%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "cs-corona-sl-51csa",
@@ -159,7 +167,9 @@ const STOVES = [
       { label: "キャプテンスタッグ公式（製品ページ）", url: "https://www.captainstag.net/products/U-1240.html" },
       { label: "キャプテンスタッグ公式（コラボ特設ページ）", url: "https://www.captainstag.net/captain_stag_corona.html" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/captainstagstore/4560464291605/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：35,800円～（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4331.b96e0e6b.5b5f4332.6cb41032/?me_id=1381706&item_id=10007446&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcaptainstagstore%2Fcabinet%2F11271012%2F14432697%2F4560464291605_5p.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4331.b96e0e6b.5b5f4332.6cb41032/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcaptainstagstore%2F4560464291605%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "snowpeak-takudo",
@@ -188,7 +198,9 @@ const STOVES = [
     src: [
       { label: "スノーピーク公式オンラインストア", url: "https://ec.snowpeak.co.jp/item/SNP0117A0153" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/snowpeak-official/kh-002bk/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：52,580円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a383122.30e9b40a.5a383123.14eca0da/?me_id=1421232&item_id=10000891&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsnowpeak-official%2Fcabinet%2Fnewthumb202403_p%2Fkh-002bk_p5.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a383122.30e9b40a.5a383123.14eca0da/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsnowpeak-official%2Fkh-002bk%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "logos-panorama",
@@ -212,13 +224,15 @@ const STOVES = [
     priceType: "official",
     priceDate: "2026-12-03",
     priceSrc: "https://www.logos.ne.jp/products/info/11153",
-    priceNote: "楽天の店では43,450円（12月4日時点）",
+    priceNote: "楽天の店では43,450円（12月23日時点）",
     point: "まわりがガラスで、青い炎がぐるりと見えるデザイン。上で煮炊きもできます。",
     tags: ["炎が見える", "煮炊きできる"],
     src: [
       { label: "ロゴス公式（製品ページ）", url: "https://www.logos.ne.jp/products/info/11153" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/naturum-outdoor/9971223/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：43,450円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4315.561b5789.5b5f4316.17b2a843/?me_id=1366411&item_id=10726830&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnaturum-outdoor%2Fcabinet%2Fgoods%2F099712%2F23_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4315.561b5789.5b5f4316.17b2a843/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnaturum-outdoor%2F9971223%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "alpaca-ts-77nc",
@@ -247,6 +261,8 @@ const STOVES = [
     src: [
       { label: "アルパカプラス公式（商品の特徴）", url: "https://alpaca-japan.co.jp/pages/detail-stove" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/skms/ts77ncbs/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：29,920円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43cc.cdac26d9.5b5f43cd.149b0c3d/?me_id=1431698&item_id=10000005&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fskms%2Fcabinet%2F13209799%2F13209807%2Fset-4color-bed-title.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43cc.cdac26d9.5b5f43cd.149b0c3d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fskms%2Fts77ncbs%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];

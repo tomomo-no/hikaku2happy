@@ -137,7 +137,9 @@ const INNERS = [
     forWho: "キャンプで焚き火をする人、見た目も大事にしたい人",
     sources: [{ label: "ナンガ公式（FP・ダウンの種類・価格）", url: "https://store.nanga.jp/products/hinoc-ripstop-inner-down-cardigan" }],
     official: "https://store.nanga.jp/products/hinoc-ripstop-inner-down-cardigan",
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/moonloid/n1ri/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：39,600円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a12f428.d5ef3db2.5a12f429.8924844a/?me_id=1299133&item_id=10003541&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmoonloid%2Fcabinet%2F2609%2Fnd2441-1m300-a-ar.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a12f428.d5ef3db2.5a12f429.8924844a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoonloid%2Fn1ri%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "nanga-hinoc-inner-down-vest",
@@ -160,7 +162,9 @@ const INNERS = [
     forWho: "キャンプで動き回る人、焚き火のそばで着るベストがほしい人",
     sources: [{ label: "ナンガ公式（FP・ダウンの種類・価格）", url: "https://store.nanga.jp/products/hinoc-ripstop-inner-down-vest" }],
     official: "https://store.nanga.jp/products/hinoc-ripstop-inner-down-vest",
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/nanga-onlineshop/p_7731654688942/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：34,100円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8e3.66203690.5a1af8e4.23f6da38/?me_id=1402919&item_id=10000326&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnanga-onlineshop%2Fcabinet%2F12368645%2Fimgrc0196359879.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8e3.66203690.5a1af8e4.23f6da38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnanga-onlineshop%2Fp_7731654688942%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "nanga-7days-inner-down-cardigan",
@@ -209,7 +213,9 @@ const INNERS = [
     forWho: "はじめてのインナーダウンを、手ごろな値段で選びたい人",
     sources: [{ label: "タイオン公式（FP・素材・付属品・定価）", url: "https://taion-wear.jp/products/taion-104" }],
     official: "https://taion-wear.jp/products/taion-104",
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/taion/taion-104m/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,910円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59f04df3.682146dc.59f04df4.b53c6a3a/?me_id=1323085&item_id=10000252&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftaion%2Fcabinet%2Fbasic%2F104_top.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59f04df3.682146dc.59f04df4.b53c6a3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaion%2Ftaion-104m%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "taion-101",
@@ -232,7 +238,9 @@ const INNERS = [
     forWho: "シャツの上やスーツの下に着たい人",
     sources: [{ label: "タイオン公式（FP・素材・付属品・定価）", url: "https://taion-wear.jp/products/taion-101" }],
     official: "https://taion-wear.jp/products/taion-101",
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/taion/taion-101m/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,910円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59f04df3.682146dc.59f04df4.b53c6a3a/?me_id=1323085&item_id=10000282&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftaion%2Fcabinet%2Fbasic%2F101_top.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59f04df3.682146dc.59f04df4.b53c6a3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftaion%2Ftaion-101m%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "taion-001",

@@ -35,30 +35,33 @@ const POWERS = [
   },
   {
     id: "jackery-1000new",
+    // 2026-12-23：楽天の公式ショップの商品が V2 に変わっていたため、1000 New（1070Wh）から 1000 New V2 に書きかえ。
     brand: "Jackery",
-    name: "ポータブル電源 1000 New",
-    search: "Jackery ポータブル電源 1000 New",
-    wh: 1070,
+    name: "ポータブル電源 1000 New V2",
+    search: "Jackery ポータブル電源 1000 New V2",
+    wh: 1024,
     output: 1500,
     surge: "3000W",
-    weight: 10.8,
-    size: "32.7×22.4×24.7 cm",
+    weight: 10.6,
+    size: "31.4×20.1×23.35 cm",
     battery: "リン酸鉄リチウム",
-    cycles: "約4,000回",
-    charge: "最短約60分（AC）",
-    warranty: null,
+    cycles: "4,000回（工場出荷時の約70%を維持）",
+    charge: "約73分（AC）／最短約47分（緊急充電モード）",
+    warranty: "3年（製品登録で最長5年）",
     ports: "AC×3／USB-C×2（100W・30W）／USB-A×1／シガー×1",
-    price: 119800,
-    priceType: "official",
+    price: 129800, // 公式ストア（jackery.jp）にはV2の販売ページがない（2026-12-23確認）
+    priceType: "ref",
     priceDate: "2026-12-23",
-    priceSrc: "https://www.jackery.jp/products/explorer-1000-new",
-    point: "1000Whクラスでは軽めの10.8kg。2026年7月に後継の「1000 New V3」が出ているので、買う前に型番を確認してください。",
+    priceSrc: "https://item.rakuten.co.jp/jackery-japan/n-p-10001000-bkor-jk2/",
+    point: "1000Whクラスでは軽めの10.6kg。名前が似た「1000 New」「1000 New V3」もあるので、買う前に型番（JE-1000F）を確認してください。",
     tags: ["1000Whクラス", "軽め"],
     src: [
-      { label: "トラベルWatch（2024/6/25 発表記事）", url: "https://travel.watch.impress.co.jp/docs/news/1602921.html" },
-      { label: "BE-PAL", url: "https://www.bepal.net/archives/669767" }
+      { label: "Jackery公式ヘルプセンター（2026/12/23確認）", url: "https://helpcenter.jackery.com/hc/ja/articles/59748914917275-%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%E9%9B%BB%E6%BA%90-1000-New-V2%E5%95%86%E5%93%81%E6%83%85%E5%A0%B1" },
+      { label: "Jackery公式（V3の発表、2026/7/24）", url: "https://www.jackery.jp/blogs/news/jackery-news20260724" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/jackery-japan/n-p-10001000-bkor-jk2/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：129,800円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f808c.3171afaf.5b5f808d.a4c7f07d/?me_id=1374756&item_id=10000025&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fjackery-japan%2Fcabinet%2F09901844%2F09902090%2Fimgrc0101134139.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f808c.3171afaf.5b5f808d.a4c7f07d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjackery-japan%2Fn-p-10001000-bkor-jk2%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "anker-c1000gen2",
@@ -84,7 +87,9 @@ const POWERS = [
     src: [
       { label: "Anker公式", url: "https://www.ankerjapan.com/products/a1763" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/anker/a1763/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：129,900円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43a6.aa0332a0.5b5f43a7.cbae5205/?me_id=1294713&item_id=10002336&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fanker%2Fcabinet%2Ftmb%2Fa1%2Fa17635z1_normal.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43a6.aa0332a0.5b5f43a7.cbae5205/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1763%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "ecoflow-delta3plus",
@@ -110,7 +115,9 @@ const POWERS = [
     src: [
       { label: "EcoFlow公式", url: "https://www.ecoflow.com/jp/delta-3-series-portable-power-station" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/ecoflow/efdelta1300-jp/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：149,600円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f45bc.cd459a7a.5b5f45bd.7e16ff98/?me_id=1398835&item_id=10000000&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fecoflow%2Fcabinet%2F14386678%2F14386681%2Fd3p.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f45bc.cd459a7a.5b5f45bd.7e16ff98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecoflow%2Fefdelta1300-jp%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
 
@@ -133,7 +140,9 @@ const BLANKETS = [
     point: "55Wとワット数が小さめで、ポータブル電源の減りをおさえやすい1枚。温度は無段階で調節できます。",
     tags: ["低ワット", "安い"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517280/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,382円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?me_id=1358201&item_id=10130659&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Firisplaza-r%2Fcabinet%2Fjishahin32%2F517280.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517280%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "iris-ehb-fr1813b-dt",
@@ -153,7 +162,9 @@ const BLANKETS = [
     point: "メーカーの目安では「弱」で1時間あたり約0.7円（20℃の部屋）。弱で使えば消費電力はかなり小さくなります。",
     tags: ["掛け敷き"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517281/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,080円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?me_id=1358201&item_id=10130660&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Firisplaza-r%2Fcabinet%2Fweb11%2Fimgrc0103973017.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517281%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "panasonic-db-u12t",
@@ -194,6 +205,8 @@ const BLANKETS = [
       { label: "BE-PAL（2024/1/24）", url: "https://www.bepal.net/archives/385304" },
       { label: "BE-PAL", url: "https://www.bepal.net/archives/272119" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンク。リンク先ショップの価格：15,400円（税込、送料無料）（2026/12/23時点）
+    // 商品画像に「No.1」「30%OFF」の文字があるため、画像は入れていません。
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f462e.e2cb1188.5b5f462f.9013dd76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashima-tokeiten%2Fpa-eb101855w8%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];

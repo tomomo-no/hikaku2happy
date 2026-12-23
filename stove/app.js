@@ -4,7 +4,12 @@
 
   function thumb(item, cls, icon) {
     const src = item.image || "img/" + item.id + ".webp";
-    return '<span class="' + cls + '"><img src="' + esc(src) + '" alt="' + esc(item.brand + " " + item.name) + '" loading="lazy" width="400" height="400" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="ph" aria-hidden="true">' + icon + "</span></span>";
+    const inner = '<img src="' + esc(src) + '" alt="' + esc(item.brand + " " + item.name) + '" loading="lazy" width="400" height="400" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="ph" aria-hidden="true">' + icon + "</span>";
+    // 楽天の画像は楽天のアフィリエイトリンクで囲む（楽天の画像を使うときのルール）
+    if (/(^|\/\/)[^/]*\.rakuten\.co\.jp\//.test(src)) {
+      return '<a class="' + cls + '" href="' + esc(rakutenAff(item.links.rakuten)) + '" target="_blank" rel="nofollow sponsored noopener">' + inner + "</a>";
+    }
+    return '<span class="' + cls + '">' + inner + "</span>";
   }
 
   const RAKUTEN_AFF_ID = "59502494.8a113493.59502495.49954f2c";

@@ -8,7 +8,7 @@
 // ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・level は当サイトでまとめた目安：flat＝平らな雪原・林道　hike＝雪のハイク・ゆるい登り　mountain＝急な斜面のある雪山
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
-//   12月21日時点、6モデルとも楽天の検索で出品があることを確認しています（商品リンク・画像はまだ入れていません）。
+//   12月21日時点、6モデルとも楽天の検索で出品があることを確認しています。商品リンクと画像は12月23日に、モンベルをのぞく5モデルに入れました。
 const CHECKED = "2026年12月21日";
 
 const MB = "モンベル公式オンラインショップ";
@@ -73,7 +73,9 @@ const SNOWSHOES = [
       { label: MB + "（ヘリウム TRAIL 26 #1831953）", url: "https://webshop.montbell.jp/goods/disp.php?product_id=1831953" },
       { label: "モンベル スノーシューカタログ（幅の数字）", url: "https://webshop.montbell.jp/catalog/pdf/snowshoe2024.pdf" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：27,500円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f40c9.3f5edc82.5b5f40ca.68a5befd/?me_id=1203829&item_id=10020654&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Frakuzanso%2Fcabinet%2Fwinter%2Fat1831952.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f40c9.3f5edc82.5b5f40ca.68a5befd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuzanso%2Fat1831952%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "msr-evo",
@@ -102,7 +104,9 @@ const SNOWSHOES = [
       { label: MOT + "（EVO）", url: "https://e-mot.co.jp/product/40022/" },
       { label: MOT + "（スノーシュー一覧・税込価格）", url: "https://e-mot.co.jp/msr/snowshoes/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：31,900円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?me_id=1265611&item_id=10001152&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fcanpanera%2Fcabinet%2Fitem139%2Fitem_m11003_0.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/59648cf7.bd1a5aea.59648cf8.18c3ee2c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcanpanera%2Fm11003%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "atlas-helium-mtn",
@@ -132,7 +136,9 @@ const SNOWSHOES = [
       { label: MB + "（ヘリウム MTN 23 #1831937）", url: "https://webshop.montbell.jp/goods/disp.php?product_id=1831937" },
       { label: MB + "（ヘリウム MTN 26 #1831938）", url: "https://webshop.montbell.jp/goods/disp.php?product_id=1831938" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：39,600円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af85b.67102d70.5a1af85c.5571f1e4/?me_id=1305728&item_id=10020276&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fheimat-berg%2Fcabinet%2Fatlas%2Fatl229003_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af85b.67102d70.5a1af85c.5571f1e4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fheimat-berg%2Fatl229003%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "msr-evo-explore",
@@ -162,7 +168,9 @@ const SNOWSHOES = [
       { label: MOT + "（スノーシュー一覧・税込価格）", url: "https://e-mot.co.jp/msr/snowshoes/" },
       { label: "MSR本社（Cascade Designs）公式（ヒールリフトの有無）", url: "https://cascadedesigns.com/products/evo-explore-snowshoes" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：42,900円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f412a.f8e03ec2.5b5f412b.56b2fc40/?me_id=1219097&item_id=10005816&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flanc%2Fcabinet%2F07486339%2Fevoexm.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f412a.f8e03ec2.5b5f412b.56b2fc40/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flanc%2F40029%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "atlas-range-mtn",
@@ -193,6 +201,8 @@ const SNOWSHOES = [
       { label: MB + "（スノーシュー一覧・レンジ MTN 26の価格と重さ）", url: "https://webshop.montbell.jp/goods/list.php?category=1059000" },
       { label: "モンベル スノーシューカタログ（レンジ MTN 26の大きさと適合荷重）", url: "https://webshop.montbell.jp/catalog/pdf/snowshoe2024.pdf" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：55,000円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8aa.6931722c.5a1af8ab.87547cf2/?me_id=1335342&item_id=10772598&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwestwebstore%2Fcabinet%2Fitem_images%2F702800%2F702891-702892.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8aa.6931722c.5a1af8ab.87547cf2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwestwebstore%2F702891-702892%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];

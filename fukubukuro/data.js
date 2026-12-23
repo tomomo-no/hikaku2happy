@@ -4,7 +4,7 @@
 // ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・listPrice は「ショップが出している希望小売価格の合計」。listLabel にその呼び方を書きます（ショップの表示をそのまま使い、こちらで計算はしない）。
 // ・status は確認日時点の販売状況。福袋は売り切れが早いので、更新のときは必ず確認日も直してください。
-// ・ended: true は販売が終わった福袋（並び順をいちばん下にして、ボタンの代わりに「販売終了」と出します）。
+// ・ended: true は販売が終わった・売り切れた福袋（並び順をいちばん下にして、ボタンの代わりに status を出します）。
 // ・noRakuten: true は楽天で売っていない福袋（official のURLで「公式ショップ」ボタンを出します）。
 // ・priceFrom: true は「〜」をつけて表示（種類によって価格がちがう福袋）。
 // ・deadline は表の「締切が近い順」の並び替え用（"YYYY-MM-DD"。終了日の記載がないものは null）。
@@ -32,7 +32,9 @@ const BAGS = [
     listLabel: "メーカー希望小売価格",
     caution: ["寝袋とマットで合わせて約4.4kg。車で行くキャンプ向けで、登山には重い"],
     tags: ["中身公開", "寝袋"],
-    links: { rakuten: "https://item.rakuten.co.jp/logosshop/lgs90067/" },
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：15,000円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f3ace.5d199cff.5b5f3acf.435c5de5/?me_id=1440000&item_id=10001555&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flogosshop%2Fcabinet%2Fspr%2F1%2F198397902380.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f3ace.5d199cff.5b5f3acf.435c5de5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flogosshop%2Flgs90067%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" },
     search: "ロゴス 福袋 2027 寝具SOLOセット",
     src: [
       { label: "ロゴスショップ公式楽天市場店 商品ページ（価格・中身・重さ）", url: "https://item.rakuten.co.jp/logosshop/lgs90067/" },
@@ -60,7 +62,9 @@ const BAGS = [
     listLabel: "メーカー希望小売価格",
     caution: ["たき火台が大きめのXLサイズ。ソロだと持て余すことも"],
     tags: ["中身公開", "たき火"],
-    links: { rakuten: "https://item.rakuten.co.jp/logosshop/lgs12083/" },
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：20,000円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f3ace.5d199cff.5b5f3acf.435c5de5/?me_id=1440000&item_id=10001558&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flogosshop%2Fcabinet%2Fspr%2F8%2F863424625846_2.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f3ace.5d199cff.5b5f3acf.435c5de5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flogosshop%2Flgs12083%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" },
     search: "ロゴス 福袋 2027 ピラミッドTAKIBI XL たき火セット",
     src: [
       { label: "ロゴスショップ公式楽天市場店 商品ページ（価格・中身・重さ）", url: "https://item.rakuten.co.jp/logosshop/lgs12083/" }
@@ -77,7 +81,8 @@ const BAGS = [
     period: "数量限定（終了日の記載なし）",
     delivery: "12月24日以降のお届け",
     deadline: null,
-    status: "販売中（M・L・LL）",
+    ended: true, // 楽天の商品ページで「この商品は売り切れです」を確認（2026-12-23）
+    status: "売り切れ",
     price: 11000,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -87,7 +92,9 @@ const BAGS = [
     listLabel: null,
     caution: ["返品・交換・キャンセルはできない", "クーポン・ギフト包装は使えない"],
     tags: ["メンズ", "ウェア"],
-    links: { rakuten: "https://item.rakuten.co.jp/supersportsxebio/109360142011/" },
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：11,000円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131a8a.8047c23c.5a131a8b.5f1376dd/?me_id=1273157&item_id=21334527&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsupersportsxebio%2Fcabinet%2F1%2F7020301%2F9360142_l.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131a8a.8047c23c.5a131a8b.5f1376dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F109360142011%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" },
     search: "コールマン 2027年新春福袋 メンズ 4点",
     src: [
       { label: "SuperSportsXEBIO楽天市場支店 商品ページ", url: "https://item.rakuten.co.jp/supersportsxebio/109360142011/" }
@@ -104,7 +111,8 @@ const BAGS = [
     period: "数量限定（終了日の記載なし）",
     delivery: "2027年1月1日以降のお届け",
     deadline: null,
-    status: "販売中",
+    ended: true, // 楽天の商品ページで「この商品は売り切れです」を確認（2026-12-23）
+    status: "売り切れ",
     price: 22000,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -114,7 +122,9 @@ const BAGS = [
     listLabel: null,
     caution: ["バックパックの型・容量は未確認", "返品・交換・キャンセルはできない"],
     tags: ["バッグ", "おまかせ"],
-    links: { rakuten: "https://item.rakuten.co.jp/supersportsxebio/109368542011/" },
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：22,000円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131a8a.8047c23c.5a131a8b.5f1376dd/?me_id=1273157&item_id=21339841&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fsupersportsxebio%2Fcabinet%2F1%2F7020301%2F9368542_l.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131a8a.8047c23c.5a131a8b.5f1376dd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupersportsxebio%2F109368542011%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" },
     search: "グレゴリー 2027年新春福袋 3点",
     src: [
       { label: "SuperSportsXEBIO楽天市場支店 商品ページ", url: "https://item.rakuten.co.jp/supersportsxebio/109368542011/" }
@@ -131,7 +141,8 @@ const BAGS = [
     period: "2027年1月4日 23:59まで",
     delivery: "12月21日以降に順次発送",
     deadline: "2027-01-04",
-    status: "販売中（M・L）。XLは売り切れ",
+    ended: true, // 楽天の商品ページで「この商品は売り切れです」を確認（2026-12-23）
+    status: "売り切れ",
     price: 47000,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -141,7 +152,9 @@ const BAGS = [
     listLabel: "ショップ表示の「相当額」",
     caution: ["この中ではいちばん高い", "注文が多いと、注文後でも在庫切れの連絡が来ることがある（ショップの注意書き）"],
     tags: ["メンズ", "ダウン入り"],
-    links: { rakuten: "https://item.rakuten.co.jp/kobeya-sp/27-fukubukuro-1/" },
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：47,000円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4431.84e7ee90.5b5f4432.b305b0c0/?me_id=1238539&item_id=10019707&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkobeya-sp%2Fcabinet%2Fks%2F27-fukubukuro-1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4431.84e7ee90.5b5f4432.b305b0c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkobeya-sp%2F27-fukubukuro-1%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" },
     search: "コーベヤ 2027福袋 ザ・ノース・フェイス メンズ",
     src: [
       { label: "KOBEYA SPORTS WEB SHOP（楽天）商品ページ", url: "https://item.rakuten.co.jp/kobeya-sp/27-fukubukuro-1/" }

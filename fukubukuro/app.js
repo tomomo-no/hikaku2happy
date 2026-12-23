@@ -22,7 +22,7 @@
     return '<span class="' + cls + '">' + inner + "</span>";
   }
   function buyLinks(t) {
-    if (t.ended) return '<span class="muted">販売終了</span>';
+    if (t.ended) return '<span class="muted">' + esc(t.status) + "</span>";
     if (t.noRakuten) {
       return t.official ? '<a class="btn btn-shop" href="' + esc(t.official) + '" target="_blank" rel="noopener">公式ページ</a>' : "";
     }

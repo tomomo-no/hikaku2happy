@@ -27,7 +27,9 @@ const TENTS = [
     priceSrc: "https://www.naturehike.com/ja-jp/products/cloud-up-ul-1-person-ultralight-backpacking-tent",
     point: "1kgちょっとで2万円台。はじめての山岳テントを安く手に入れたい人に。",
     tags: ["コスパ"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：21,111円～（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af850.bd9198e8.5a1af851.7a04d260/?me_id=1440997&item_id=10000080&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwindhike%2Fcabinet%2F14303602%2F0-1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af850.bd9198e8.5a1af851.7a04d260/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwindhike%2Fcnk2450ws017%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "naturehike-cloudup-pro1",
@@ -587,7 +589,9 @@ const TENTS = [
     priceNote: "2026年モデル",
     point: "自立するツエルトのような軽量シェルター。ULテント泊の入門にも人気。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：58,850円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10051912&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20260508%2Fxoverdome_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Fxoverdome%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "heritage-crossover2",
@@ -703,7 +707,9 @@ const TENTS = [
     priceSrc: "https://arai-tent.co.jp/lineup/tent/sl.html",
     point: "老舗アライテントの超軽量モデル。専用グランドシートとセット販売。",
     tags: ["軽量", "日本製"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：63,800円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10069736&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1225-1%2Fari00000000576.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari00000000576%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-sldome",
@@ -747,7 +753,9 @@ const TENTS = [
     priceSrc: "https://arai-tent.co.jp/lineup/tent/trek.html",
     point: "入口が長い辺にあり出入りしやすい。前室も使いやすい形。",
     tags: ["日本製"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：50,600円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10034312&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1225-1%2Fari00000000014.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari00000000014%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-trekraise1",
@@ -768,7 +776,9 @@ const TENTS = [
     priceSrc: "https://arai-tent.co.jp/lineup/tent/trek.html",
     point: "幅110cmのゆったり1〜2人用。長辺入口で出入りがラク。",
     tags: ["日本製", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：58,300円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10034313&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1225-1%2Fari00000000016.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari00000000016%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-airraise1",
@@ -789,7 +799,9 @@ const TENTS = [
     priceSrc: "https://arai-tent.co.jp/lineup/tent/air2.html",
     point: "何十年も愛される山岳テントの定番中の定番。冬用の外張りなど拡張パーツも豊富。",
     tags: ["定番", "日本製", "冬も使える"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：53,900円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10030918&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1225-1%2Fari-0300100.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari-0300100%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-airraise2",
@@ -810,7 +822,9 @@ const TENTS = [
     priceSrc: "https://arai-tent.co.jp/lineup/tent/air2.html",
     point: "エアライズの2人用。少し重いが、丈夫さと信頼感はピカイチ。",
     tags: ["定番", "日本製", "広め", "冬も使える"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：60,500円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a130a29.9926dba2.5a130a2a.4ee25e8e/?me_id=1191175&item_id=10030920&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmitsuyoshi%2Fcabinet%2Ftop%2Frkyan%2F1225-1%2Fari-0300200.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a130a29.9926dba2.5a130a2a.4ee25e8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitsuyoshi%2Fari-0300200%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "arai-onidome1",
@@ -857,7 +871,9 @@ const TENTS = [
     priceSrc: "https://www.finetrack.com/c/gear/gear-tent/gear-tent-kamina-monopole/FAG0601",
     point: "ポール1本で立てる軽量シェルター。トレッキングポールでも設営できます。",
     tags: ["超軽量", "シングルウォール"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：49,500円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10045109&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fshohin202002%2Ffag0601.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Ffag0601%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "finetrack-kamina-dome1",
@@ -878,7 +894,9 @@ const TENTS = [
     priceSrc: "https://www.finetrack.com/c/gear/gear-tent/gear-tent-kamina-dome/FAG0311",
     point: "強風に強い構造で、雨や風の多い日本の山で安心して使える。",
     tags: ["日本製"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：81,191円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10037055&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fir20240710%2Ffag0311_24fw_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2F10037055%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "finetrack-kamina-dome2",
@@ -899,7 +917,9 @@ const TENTS = [
     priceSrc: "https://www.finetrack.com/c/gear/gear-tent/gear-tent-kamina-dome/FAG0312",
     point: "カミナドームの2人用。広さと強さを両立。",
     tags: ["日本製", "広め"],
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：89,056円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10037056&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2F1809172%2Ffag0312.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2F10037056%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
 
   // ===== MSR =====
