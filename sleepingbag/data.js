@@ -102,7 +102,9 @@ const BAGS = [
     point: "#3より一段暖かい。秋の稜線や標高の高いテント場で、寒がりの人にも安心。",
     tags: ["3シーズン", "寒がり向け"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121486",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：40,700円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?me_id=1208594&item_id=10011749&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnamchebazar%2Fcabinet%2F11006443%2Fk_1121400_suf.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnamchebazar%2Fmb1121400%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "montbell-dh800-1",
@@ -124,7 +126,9 @@ const BAGS = [
     point: "1kgを切って下限-10℃。晩秋・残雪期の高い山や、冬のキャンプにも。",
     tags: ["晩秋・残雪期", "軽量"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121485",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：49,280円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?me_id=1208594&item_id=10011748&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnamchebazar%2Fcabinet%2F11006443%2Fk_1121399_og.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnamchebazar%2Fmb1121399%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "montbell-dh800-0",
@@ -146,7 +150,9 @@ const BAGS = [
     point: "1.2kgを切る冬用。冬の低い山や、雪の少ない時期の2,000m級のテント泊に。",
     tags: ["厳冬期", "軽量"],
     official: "https://webshop.montbell.jp/goods/disp.php?product_id=1121484",
-    links: { amazon: "", rakuten: "", a8: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：55,000円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?me_id=1208594&item_id=10011747&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fnamchebazar%2Fcabinet%2F11006443%2Fc_1121398_surd.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f3fcd.fd43037d.5b5f3fce.54482ea4/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnamchebazar%2Fmb1121398%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D", a8: "" }
   },
   {
     id: "montbell-dh800-exp",

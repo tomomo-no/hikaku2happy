@@ -84,7 +84,9 @@ const POWERS = [
     src: [
       { label: "Anker公式", url: "https://www.ankerjapan.com/products/a1763" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/anker/a1763/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：129,900円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43a6.aa0332a0.5b5f43a7.cbae5205/?me_id=1294713&item_id=10002336&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fanker%2Fcabinet%2Ftmb%2Fa1%2Fa17635z1_normal.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43a6.aa0332a0.5b5f43a7.cbae5205/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1763%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "ecoflow-delta3plus",
@@ -110,7 +112,9 @@ const POWERS = [
     src: [
       { label: "EcoFlow公式", url: "https://www.ecoflow.com/jp/delta-3-series-portable-power-station" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/ecoflow/efdelta1300-jp/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：149,600円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f45bc.cd459a7a.5b5f45bd.7e16ff98/?me_id=1398835&item_id=10000000&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fecoflow%2Fcabinet%2F14386678%2F14386681%2Fd3p.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f45bc.cd459a7a.5b5f45bd.7e16ff98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fecoflow%2Fefdelta1300-jp%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
 
@@ -133,7 +137,9 @@ const BLANKETS = [
     point: "55Wとワット数が小さめで、ポータブル電源の減りをおさえやすい1枚。温度は無段階で調節できます。",
     tags: ["低ワット", "安い"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517280/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,382円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?me_id=1358201&item_id=10130659&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Firisplaza-r%2Fcabinet%2Fjishahin32%2F517280.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517280%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "iris-ehb-fr1813b-dt",
@@ -153,7 +159,9 @@ const BLANKETS = [
     point: "メーカーの目安では「弱」で1時間あたり約0.7円（20℃の部屋）。弱で使えば消費電力はかなり小さくなります。",
     tags: ["掛け敷き"],
     src: [{ label: "アイリスオーヤマ公式", url: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/electric-blanket/threshold-blankets/hang-lay-blankets/" }],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/irisplaza-r/517281/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,080円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?me_id=1358201&item_id=10130660&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Firisplaza-r%2Fcabinet%2Fweb11%2Fimgrc0103973017.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f43ca.f8f2dd9b.5b5f43cb.1d2688b5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Firisplaza-r%2F517281%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "panasonic-db-u12t",
@@ -194,6 +202,8 @@ const BLANKETS = [
       { label: "BE-PAL（2024/1/24）", url: "https://www.bepal.net/archives/385304" },
       { label: "BE-PAL", url: "https://www.bepal.net/archives/272119" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：15,400円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f462e.e2cb1188.5b5f462f.9013dd76/?me_id=1306574&item_id=10096124&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkashima-tokeiten%2Fcabinet%2Fthumnail%2Fsale%2Fimgrc0120058778.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f462e.e2cb1188.5b5f462f.9013dd76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashima-tokeiten%2Fpa-eb101855w8%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];

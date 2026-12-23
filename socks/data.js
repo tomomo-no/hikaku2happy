@@ -40,7 +40,9 @@ const SOCKS = [
     src: [
       { label: "ロジャーエーガー公式（RE2SKU570032）", url: "https://rogeregger.com/collection/re2sku570032/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：2,552円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4140.01bd2bc6.5b5f4141.774641cc/?me_id=1277268&item_id=31344903&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flbreath%2Fcabinet%2F1%2F5700201_00%2F8035972_main_l.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4140.01bd2bc6.5b5f4141.774641cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flbreath%2F108035972011%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "rogeregger-trekking-thick",
@@ -68,7 +70,9 @@ const SOCKS = [
     src: [
       { label: "ロジャーエーガー公式（RE2SKU570033）", url: "https://rogeregger.com/collection/re2sku570033/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：2,200円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f4140.01bd2bc6.5b5f4141.774641cc/?me_id=1277268&item_id=31368112&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Flbreath%2Fcabinet%2F1%2F5700201_00%2F8035976_main_l.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f4140.01bd2bc6.5b5f4141.774641cc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flbreath%2F108035976011%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "darntough-1405",
@@ -96,7 +100,9 @@ const SOCKS = [
     src: [
       { label: "ダーンタフ日本公式（#1405）", url: "https://darntough.jp/product/mens/detail/19441405/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：4,730円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b1431a1.453ae383.5b1431a2.09668b72/?me_id=1262611&item_id=10001689&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fgreenzone%2Fcabinet%2Fit10101215%2F101012151002.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b1431a1.453ae383.5b1431a2.09668b72/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenzone%2F101012151002%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "darntough-1953",
@@ -124,7 +130,9 @@ const SOCKS = [
     src: [
       { label: "ダーンタフ日本公式（#1953）", url: "https://darntough.jp/product/mens/detail/19441953/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,390円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f41d8.bdcd44a3.5b5f41d9.6e98fff3/?me_id=1217063&item_id=10025275&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmavazi%2Fcabinet%2Facce02%2Fdarntough%2Fdarntough004-1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f41d8.bdcd44a3.5b5f41d9.6e98fff3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmavazi%2Fdarntough004%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "finetrack-merinospin-exp",
@@ -153,7 +161,9 @@ const SOCKS = [
     src: [
       { label: "ファイントラック公式ストア（FSU0511）", url: "https://www.finetrack.com/c/accessory/acce-socks/acce-socks-merino/FSU0511" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：4,158円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10047499&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko5%2Ffsu0511.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Ffsu0511%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "fits-heavy-expedition-boot",
@@ -180,7 +190,9 @@ const SOCKS = [
     src: [
       { label: "FITS公式サイト（アメリカ・Rugged Max Cushion Boot Sock／旧名 Heavy Expedition Boot）", url: "https://fitssock.com/products/heavy-expedition-boot" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：3,564円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10048231&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko7%2Ff1008_01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Ff1008%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "darntough-1955",
@@ -208,7 +220,9 @@ const SOCKS = [
     src: [
       { label: "ダーンタフ日本公式（#1955）", url: "https://darntough.jp/product/mens/detail/19441955/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,720円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f41d8.bdcd44a3.5b5f41d9.6e98fff3/?me_id=1217063&item_id=10025276&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmavazi%2Fcabinet%2Facce02%2Fdarntough%2Fdarntough005-1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f41d8.bdcd44a3.5b5f41d9.6e98fff3/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmavazi%2Fdarntough005%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
 
@@ -227,5 +241,7 @@ const INNER = {
   src: [
     { label: "ファイントラック公式ストア（FSU0221）", url: "https://www.finetrack.com/c/snow/snow-ln-socks/FSU0221" }
   ],
-  links: { amazon: "", rakuten: "" }
+  // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：2,882円（税込、送料別）（2026/12/23時点）
+  image: "https://hbb.afl.rakuten.co.jp/hgb/5a131cb1.9d84deb8.5a131cb2.8f608943/?me_id=1205477&item_id=10047493&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyoshikip2%2Fcabinet%2Fsukeneko5%2Ffsu0221.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+  links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a131cb1.9d84deb8.5a131cb2.8f608943/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyoshikip2%2Ffsu0221%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
 };

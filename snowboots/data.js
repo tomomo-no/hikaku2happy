@@ -43,7 +43,9 @@ const BOOTS = [
     src: [
       { label: "コロンビア公式（YU2586）", url: "https://www.columbiasports.co.jp/shop/g/gYU2586256----5000/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：15,950円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a38310e.b540bd8a.5a38310f.5e58f415/?me_id=1264309&item_id=10655834&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhimaraya%2Fcabinet%2F0000001360b%2F0000001360331_r1_01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a38310e.b540bd8a.5a38310f.5e58f415/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhimaraya%2F0000001360331%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "columbia-yellowtail-icemagic-puffy-wp",
@@ -71,7 +73,9 @@ const BOOTS = [
     src: [
       { label: "コロンビア公式（YU6305）", url: "https://www.columbiasports.co.jp/shop/g/gYU6305202----5000/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：19,800円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af8b2.ede0c28d.5a1af8b3.64eab90b/?me_id=1207922&item_id=10534856&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Falpen%2Fcabinet%2Fimg%2F1079%2F4075915736_6.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af8b2.ede0c28d.5a1af8b3.64eab90b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falpen%2F4075915736%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "montbell-cortina-boots",
@@ -162,7 +166,9 @@ const BOOTS = [
     src: [
       { label: "コロンビア公式（YU9626）", url: "https://www.columbiasports.co.jp/shop/g/gYU9626286--4-5000/" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：26,400円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a38310e.b540bd8a.5a38310f.5e58f415/?me_id=1264309&item_id=10627340&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhimaraya%2Fcabinet%2F0000001293d%2F0000001293669_r1_01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a38310e.b540bd8a.5a38310f.5e58f415/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhimaraya%2F0000001293669%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "merrell-moab3-synthetic-ice-mid-wp",
@@ -190,7 +196,9 @@ const BOOTS = [
     src: [
       { label: "メレル日本公式（MOAB 3 SYNTHETIC ICE MID WATERPROOF）", url: "https://merrell.jp/products/mens_moab-3-synthetic-ice-mid-waterproof" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：28,600円（税込、送料別）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f408d.194b8d08.5b5f408e.0fb0131b/?me_id=1432366&item_id=10000336&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fmerrell%2Fcabinet%2Funisex%2Fmb3_sy_icemwpww_26fw%2F00005433_t.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f408d.194b8d08.5b5f408e.0fb0131b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmerrell%2Fmb3_sytc_ice_m_wp_ww_26fw%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "montbell-neige-walker-with-gaiter",
