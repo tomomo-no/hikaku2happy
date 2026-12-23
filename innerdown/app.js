@@ -4,7 +4,7 @@
   const NECKS = ["すべて", "丸首", "Vネック", "そのほか"];
   const state = { brand: "すべて", form: "すべて", neck: "すべて", sort: "price-asc" };
 
-  const yen = (n) => (n == null ? "未確認" : "約" + n.toLocaleString("ja-JP") + "円");
+  const yen = (n) => (n == null ? "未確認" : n.toLocaleString("ja-JP") + "円");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   const RAKUTEN_AFF_ID = "59502494.8a113493.59502495.49954f2c";
@@ -46,7 +46,7 @@
   const nameWithGender = (j) => esc(j.name) + '<small class="sub">' + esc(j.gender) + "</small>";
   const weightCell = (j) => (j.weight == null ? "未確認" : j.weight + " g");
   const fpCell = (j) => (j.fp ? (j.fpNote || j.fp) + " FP" : "未確認");
-  const priceCell = (j) => yen(j.price) + (j.priceNote ? '<small class="sub">' + esc(j.priceNote) + "</small>" : "");
+  const priceCell = (j) => priceHTML(j); // /price.js
   const formTag = (j) => '<span class="tag tag-' + (j.form === "ジャケット" ? "double" : j.form === "ベスト" ? "single" : "hybrid") + '">' + esc(j.form) + "</span>";
 
   function filtered() {

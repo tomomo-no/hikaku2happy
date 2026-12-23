@@ -1,8 +1,7 @@
 // 登山・キャンプ好きへのプレゼント（5千円〜1万円）のデータ
 // ・数字はメーカー公式ページの値です。出典は src に、確認日は CHECKED。
 // ・わからないものは null（表では「未確認」）。
-// ・price は「楽天のリンク先ショップに出ていた価格（税込）」です。セール・クーポン・ポイントは入れていません。
-//   priceNote に送料の有無などを書きます。価格は変わるので、更新のときは必ず確認日も直してください。
+// ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・image は楽天の「商品リンク」と同じ形の画像URL（楽天のアフィリエイトリンクで囲んで表示）。
 const CHECKED = "2026年12月2日";
 
@@ -16,8 +15,11 @@ const GIFTS = [
     weightNote: "ボディリング・ソコカバーを外すと約260g",
     spec: "保温効力 77℃以上（6時間）",
     spec2: "容量 0.5L／保冷効力 10℃以下（6時間）",
-    price: 5714,
-    priceNote: "送料別",
+    price: 6600,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://www.thermos.jp/product/detail/ffx-502.html",
+    priceNote: "楽天の店では5,714円（送料別・12月2日時点）",
     listPrice: 6600,
     point: "冬の山で温かい飲み物をのむための、登山者向けのステンレスボトル。",
     tags: ["冬山", "定番"],
@@ -38,6 +40,8 @@ const GIFTS = [
     spec: "最大150ルーメン",
     spec2: "IPX6／USB充電 約3.5時間／最大170時間（いちばん暗い設定）",
     price: 5280,
+    priceType: "ref",
+    priceDate: "2026-12-02",
     priceNote: "送料無料",
     listPrice: null,
     point: "手のひらサイズの充電式ランタン。テントの中に吊るしたり、懐中電灯としても使えます。",
@@ -59,7 +63,9 @@ const GIFTS = [
     spec: "最大400ルーメン",
     spec2: "IP66／内蔵充電池（USB-C）／最大45時間",
     price: 8580,
-    priceNote: "送料別",
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://highmount-store.jp/view/item/000000002729",
     listPrice: null,
     point: "47gと軽い充電式ヘッドランプ。光の色を切り替えられます。",
     tags: ["軽量", "充電式"],
@@ -80,7 +86,9 @@ const GIFTS = [
     spec: "最大450ルーメン",
     spec2: "IPX7／単4電池×3本 または 別売の充電池 BD1500／最大200時間",
     price: 8800,
-    priceNote: "送料無料",
+    priceType: "official",
+    priceDate: "2026-11-20",
+    priceSrc: "https://www.bluesheep.co.jp/store/r/r3010",
     listPrice: null,
     point: "乾電池でも使える定番ヘッドランプ。水に強いIPX7です。",
     tags: ["定番", "乾電池OK"],
@@ -102,6 +110,9 @@ const GIFTS = [
     spec2: "ワンサイズ／裏返して2通りの柄で使える",
     specNote: "素材はショップの商品ページの表記（メーカー公式ページは未確認）",
     price: 5170,
+    priceType: "ref",
+    priceDate: "2026-12-02",
+    priceSrc: "https://item.rakuten.co.jp/canpanera/s43139/",
     priceNote: "送料無料",
     listPrice: null,
     point: "首に巻く筒形のネックウォーマー。厚手のメリノウールを二重にしています。",
@@ -123,7 +134,9 @@ const GIFTS = [
     spec: "容量 450ml",
     spec2: "チタン製／φ86.2×91.5mm",
     price: 3520,
-    priceNote: "送料別",
+    priceType: "official",
+    priceDate: "2026-10-15",
+    priceSrc: "https://ec.snowpeak.co.jp/item/SNP0117A0185",
     listPrice: null,
     point: "軽いチタンのマグカップ。予算5千円より安いので、ほかの物と組み合わせやすいです。",
     tags: ["5千円未満", "軽量"],

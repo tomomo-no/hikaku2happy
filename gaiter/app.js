@@ -1,5 +1,4 @@
 (function () {
-  const yen = (n) => (n == null ? "要確認" : "約" + n.toLocaleString("ja-JP") + "円");
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
   // 楽天の画像は楽天のアフィリエイトリンクで囲む（楽天の画像を使うときのルール）
@@ -26,7 +25,7 @@
     return (amazon ? '<a class="btn btn-amazon" href="' + esc(amazon) + '" target="_blank" rel="nofollow sponsored noopener">Amazon</a>' : "") +
       '<a class="btn btn-rakuten" href="' + esc(rakuten) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
   }
-  const priceCell = (t) => yen(t.price) + (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const priceCell = (t) => priceHTML(t); // /price.js
   const srcLinks = (t) => t.src.map((s) => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.label) + "</a>").join("／");
   const tagList = (t) => t.tags.map((x) => '<span class="tag">' + esc(x) + "</span>").join("");
   const reviewLink = (t) => (t.review ? '<a class="review-link" href="' + esc(t.review) + '">旧モデルの使用レビューを読む →</a>' : "");

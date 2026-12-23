@@ -27,8 +27,7 @@
     }
     return '<a class="btn btn-rakuten" href="' + esc(rakutenUrl(t)) + '" target="_blank" rel="nofollow sponsored noopener">楽天</a>';
   }
-  const priceCell = (t) => yen(t.price) + (t.priceFrom ? "〜" : "") +
-    (t.priceNote ? '<small class="sub">' + esc(t.priceNote) + "</small>" : "");
+  const priceCell = (t) => priceHTML(t); // /price.js
   const listCell = (t) => (t.listPrice == null ? '<span class="muted">記載なし</span>' :
     yen(t.listPrice) + '<small class="sub">' + esc(t.listLabel) + "</small>");
   const contentsCell = (t) => '<span class="open-tag ' + (t.open ? "is-open" : "is-secret") + '">' + (t.open ? "中身公開" : "一部おまかせ") + "</span>" +
@@ -93,7 +92,7 @@
   document.querySelectorAll("[data-buy]").forEach((el) => {
     const t = BAGS.find((x) => x.id === el.dataset.buy);
     if (!t) return;
-    el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + '<small class="sub">（' + esc(CHECKED) + "時点）</small></span>" + buyLinks(t);
+    el.innerHTML = '<span class="card-price" style="margin:0 8px 0 0">' + priceCell(t) + "</span>" + buyLinks(t);
   });
   document.querySelectorAll(".checked-date").forEach((el) => (el.textContent = CHECKED));
 })();
