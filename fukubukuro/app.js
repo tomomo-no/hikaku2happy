@@ -22,6 +22,7 @@
     return '<span class="' + cls + '">' + inner + "</span>";
   }
   function buyLinks(t) {
+    if (t.ended) return '<span class="muted">販売終了</span>';
     if (t.noRakuten) {
       return t.official ? '<a class="btn btn-shop" href="' + esc(t.official) + '" target="_blank" rel="noopener">公式ページ</a>' : "";
     }
@@ -49,7 +50,7 @@
     const list = BAGS
       .filter((t) => state.genre === "all" || t.genre === state.genre)
       .filter((t) => state.where === "all" || (state.where === "rakuten" ? !t.noRakuten : t.noRakuten))
-      .sort(sorters[state.sort]);
+      .sort((a, b) => (a.ended ? 1 : 0) - (b.ended ? 1 : 0) || sorters[state.sort](a, b)); // 販売終了は下へ
     document.getElementById("count").textContent = list.length + "件";
     document.getElementById("bagBody").innerHTML = list.map((t) =>
       "<tr><td>" + model(t) + "</td>" +

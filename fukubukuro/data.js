@@ -4,6 +4,7 @@
 // ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・listPrice は「ショップが出している希望小売価格の合計」。listLabel にその呼び方を書きます（ショップの表示をそのまま使い、こちらで計算はしない）。
 // ・status は確認日時点の販売状況。福袋は売り切れが早いので、更新のときは必ず確認日も直してください。
+// ・ended: true は販売が終わった福袋（並び順をいちばん下にして、ボタンの代わりに「販売終了」と出します）。
 // ・noRakuten: true は楽天で売っていない福袋（official のURLで「公式ショップ」ボタンを出します）。
 // ・priceFrom: true は「〜」をつけて表示（種類によって価格がちがう福袋）。
 // ・deadline は表の「締切が近い順」の並び替え用（"YYYY-MM-DD"。終了日の記載がないものは null）。
@@ -154,10 +155,11 @@ const BAGS = [
     where: "コールマン公式オンラインショップのみ",
     open: true,
     contents: ["マルチレイヤーコットンバッグ × 2個"],
-    period: "12月23日 11:00まで（数量限定）",
+    period: "12月23日 11:00で終了",
     delivery: "記載なし",
     deadline: "2026-12-23",
-    status: "販売中",
+    ended: true, // 公式の福袋一覧で、販売期間の終了と商品0件を確認（2026-12-23）
+    status: "販売終了",
     price: 13200,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -184,10 +186,11 @@ const BAGS = [
     where: "コールマン公式オンラインショップのみ",
     open: true,
     contents: ["ファイアーストーム（シングルバーナー）", "パックアウェイソロクッカーセット"],
-    period: "12月23日 11:00まで（数量限定）",
+    period: "12月23日 11:00で終了",
     delivery: "記載なし",
     deadline: "2026-12-23",
-    status: "販売中",
+    ended: true, // 公式の福袋一覧で、販売期間の終了と商品0件を確認（2026-12-23）
+    status: "販売終了",
     price: 12980,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -213,10 +216,11 @@ const BAGS = [
     where: "コールマン公式オンラインショップのみ",
     open: true,
     contents: ["クールスパイダープロ（レッド）", "3ウェイ バーベキューテーブルセット"],
-    period: "12月23日 11:00まで（数量限定）",
+    period: "12月23日 11:00で終了",
     delivery: "記載なし",
     deadline: "2026-12-23",
-    status: "販売中",
+    ended: true, // 公式の福袋一覧で、販売期間の終了と商品0件を確認（2026-12-23）
+    status: "販売終了",
     price: 22220,
     priceType: "bag",
     priceDate: "2026-12-17",
@@ -242,10 +246,11 @@ const BAGS = [
     where: "コールマン公式オンラインショップのみ",
     open: true,
     contents: ["タフドーム Ⅵ/3025（グレージュ）", "テントシートセット/3025"],
-    period: "12月23日 11:00まで（数量限定）",
+    period: "12月23日 11:00で終了",
     delivery: "記載なし",
     deadline: "2026-12-23",
-    status: "販売中",
+    ended: true, // 公式の福袋一覧で、販売期間の終了と商品0件を確認（2026-12-23）
+    status: "販売終了",
     price: 46200,
     priceType: "bag",
     priceDate: "2026-12-17",
