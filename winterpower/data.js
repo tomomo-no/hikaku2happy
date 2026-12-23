@@ -202,8 +202,8 @@ const BLANKETS = [
       { label: "BE-PAL（2024/1/24）", url: "https://www.bepal.net/archives/385304" },
       { label: "BE-PAL", url: "https://www.bepal.net/archives/272119" }
     ],
-    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：15,400円（税込、送料無料）（2026/12/23時点）
-    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f462e.e2cb1188.5b5f462f.9013dd76/?me_id=1306574&item_id=10096124&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fkashima-tokeiten%2Fcabinet%2Fthumnail%2Fsale%2Fimgrc0120058778.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    // 楽天の「商品リンク」から取り出したリンク。リンク先ショップの価格：15,400円（税込、送料無料）（2026/12/23時点）
+    // 商品画像に「No.1」「30%OFF」の文字があるため、画像は入れていません。
     links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f462e.e2cb1188.5b5f462f.9013dd76/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkashima-tokeiten%2Fpa-eb101855w8%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
