@@ -35,30 +35,33 @@ const POWERS = [
   },
   {
     id: "jackery-1000new",
+    // 2026-12-23：楽天の公式ショップの商品が V2 に変わっていたため、1000 New（1070Wh）から 1000 New V2 に書きかえ。
     brand: "Jackery",
-    name: "ポータブル電源 1000 New",
-    search: "Jackery ポータブル電源 1000 New",
-    wh: 1070,
+    name: "ポータブル電源 1000 New V2",
+    search: "Jackery ポータブル電源 1000 New V2",
+    wh: 1024,
     output: 1500,
     surge: "3000W",
-    weight: 10.8,
-    size: "32.7×22.4×24.7 cm",
+    weight: 10.6,
+    size: "31.4×20.1×23.35 cm",
     battery: "リン酸鉄リチウム",
-    cycles: "約4,000回",
-    charge: "最短約60分（AC）",
-    warranty: null,
+    cycles: "4,000回（工場出荷時の約70%を維持）",
+    charge: "約73分（AC）／最短約47分（緊急充電モード）",
+    warranty: "3年（製品登録で最長5年）",
     ports: "AC×3／USB-C×2（100W・30W）／USB-A×1／シガー×1",
-    price: 119800,
-    priceType: "official",
+    price: 129800, // 公式ストア（jackery.jp）にはV2の販売ページがない（2026-12-23確認）
+    priceType: "ref",
     priceDate: "2026-12-23",
-    priceSrc: "https://www.jackery.jp/products/explorer-1000-new",
-    point: "1000Whクラスでは軽めの10.8kg。2026年7月に後継の「1000 New V3」が出ているので、買う前に型番を確認してください。",
+    priceSrc: "https://item.rakuten.co.jp/jackery-japan/n-p-10001000-bkor-jk2/",
+    point: "1000Whクラスでは軽めの10.6kg。名前が似た「1000 New」「1000 New V3」もあるので、買う前に型番（JE-1000F）を確認してください。",
     tags: ["1000Whクラス", "軽め"],
     src: [
-      { label: "トラベルWatch（2024/6/25 発表記事）", url: "https://travel.watch.impress.co.jp/docs/news/1602921.html" },
-      { label: "BE-PAL", url: "https://www.bepal.net/archives/669767" }
+      { label: "Jackery公式ヘルプセンター（2026/12/23確認）", url: "https://helpcenter.jackery.com/hc/ja/articles/59748914917275-%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%E9%9B%BB%E6%BA%90-1000-New-V2%E5%95%86%E5%93%81%E6%83%85%E5%A0%B1" },
+      { label: "Jackery公式（V3の発表、2026/7/24）", url: "https://www.jackery.jp/blogs/news/jackery-news20260724" }
     ],
-    links: { amazon: "", rakuten: "https://item.rakuten.co.jp/jackery-japan/n-p-10001000-bkor-jk2/" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：129,800円（税込、送料無料）（2026/12/23時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5b5f808c.3171afaf.5b5f808d.a4c7f07d/?me_id=1374756&item_id=10000025&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fjackery-japan%2Fcabinet%2F09901844%2F09902090%2Fimgrc0101134139.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5b5f808c.3171afaf.5b5f808d.a4c7f07d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjackery-japan%2Fn-p-10001000-bkor-jk2%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "anker-c1000gen2",
