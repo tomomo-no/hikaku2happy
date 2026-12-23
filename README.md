@@ -26,6 +26,8 @@
   - `data.js` … 商品データ（出典URL・丈・重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `socks/` … 冬用ソックス（登山・雪遊び・冬キャンプ）比較（https://hikaku2happy.com/socks/）
   - `data.js` … 商品データ（出典URL・高さ・ウールの混率・価格の確認日つき）とインナーソックス　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
+- `snowshoe/` … スノーシュー比較（https://hikaku2happy.com/snowshoe/）
+  - `data.js` … 商品データ（出典URL・大きさ・適合荷重・ヒールリフト・ペアの重さ・価格の確認日つき）　`app.js` … 比較表・しぼりこみ・並び替え・各商品の説明
 - `winterpower/` … 冬キャンプのポータブル電源・電気毛布比較（https://hikaku2happy.com/winterpower/）
   - `data.js` … 電源・電気毛布のデータ（出典URLつき）　`app.js` … 比較表・早見表・各商品の購入ボタン
 - `stove/` … キャンプ用の小型石油ストーブ比較（https://hikaku2happy.com/stove/）
