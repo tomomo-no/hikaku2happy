@@ -1,5 +1,5 @@
 // ヘッドランプのデータ
-// ・価格は2026年11月時点の国内ショップの参考価格（税込・目安）です。
+// ・価格は税込。priceType（公式価格／参考価格）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・アフィリエイトリンクを取得したら、links の "" の中にURLを貼ってください。
 //   空のままなら、楽天は検索ページへのリンクが自動で表示されます。Amazonは空ならボタンを出しません。
 const HEADLAMPS = [
@@ -17,7 +17,10 @@ const HEADLAMPS = [
     water: "IPX4",
     red: "あり",
     waterLevel: 1,
-    price: 12000,
+    price: 13530,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://www.petzl.co.jp/headlamp/actik-core/",
     point: "充電池と乾電池の両方が使える定番モデル。山小屋泊から日帰りまで幅広く使えます。",
     tags: ["定番", "乾電池OK"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：12,177円（税込、送料別)（2026/11/28時点）
@@ -37,7 +40,10 @@ const HEADLAMPS = [
     water: "IPX4",
     red: "あり",
     waterLevel: 1,
-    price: 18500,
+    price: 21120,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://www.petzl.co.jp/headlamp/swift-rl/",
     point: "周りの明るさに合わせて自動で明るさを変える「リアクティブライティング」搭載。夜間行動が多い人に。",
     tags: ["高出力", "自動調光"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：19,008円（税込、送料別)（2026/11/28時点）
@@ -60,6 +66,9 @@ const HEADLAMPS = [
     red: "あり",
     waterLevel: 3,
     price: 6380,
+    priceType: "official",
+    priceDate: "2026-11-20",
+    priceSrc: "https://www.bluesheep.co.jp/store/r/r3010",
     point: "手ごろな価格で水没にも強いIPX7。はじめての1台や予備用に。",
     tags: ["コスパ", "乾電池OK", "2026新型"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,940円（税込、送料別)（2026/11/28時点）
@@ -80,6 +89,9 @@ const HEADLAMPS = [
     red: "あり（赤・緑・青）",
     waterLevel: 3,
     price: 8800,
+    priceType: "official",
+    priceDate: "2026-11-20",
+    priceSrc: "https://www.bluesheep.co.jp/store/r/r3010",
     point: "登山者に長く愛される定番がリニューアル。乾電池が手に入る安心感と防水性が魅力。",
     tags: ["定番", "乾電池OK", "2026新型"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,800円（税込、送料無料）（2026/11/29時点）
@@ -100,6 +112,9 @@ const HEADLAMPS = [
     red: "あり（赤・緑・青）",
     waterLevel: 3,
     price: 10450,
+    priceType: "official",
+    priceDate: "2026-11-20",
+    priceSrc: "https://www.bluesheep.co.jp/store/r/r3010",
     point: "防水・防塵のIP67。雨の多い日本の山でも安心して使える充電式モデル。",
     tags: ["防水", "2026新型"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：10,450円（税込、送料無料）（2026/11/29時点）
@@ -120,6 +135,9 @@ const HEADLAMPS = [
     red: "あり（赤・緑・青）",
     waterLevel: 3,
     price: 13640,
+    priceType: "official",
+    priceDate: "2026-11-20",
+    priceSrc: "https://www.bluesheep.co.jp/store/r/r3010",
     point: "ブラックダイヤモンドの普段使いモデルで最も明るい1台。バッテリー交換もできます。",
     tags: ["高出力", "防水", "2026新型"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：13,640円（税込、送料無料)（2026/11/28時点）
@@ -141,7 +159,10 @@ const HEADLAMPS = [
     water: "IP54",
     red: "あり",
     waterLevel: 1,
-    price: 7500,
+    price: 8800,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://ledlenser.co.jp/products/229",
     point: "単3電池1本でも動くハイブリッド式。ライト部分を外してハンドライトにもなります。",
     tags: ["コスパ", "乾電池OK"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,800円（税込、送料無料)（2026/11/28時点）
@@ -161,7 +182,10 @@ const HEADLAMPS = [
     water: "IP68",
     red: "あり",
     waterLevel: 4,
-    price: null,
+    price: 6600,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://ledlenser.co.jp/products/hf4r-core",
     point: "72gの軽さで完全防水IP68。軽さと防水性を両立したい人に。",
     tags: ["軽量", "防水"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：5,594円（税込、送料無料)（2026/11/28時点）
@@ -181,7 +205,11 @@ const HEADLAMPS = [
     water: "IP68",
     red: "あり",
     waterLevel: 4,
-    price: 10000,
+    price: 9900,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://ledlenser.co.jp/products/hf6r-core",
+    priceNote: "通常価格。一部の色はセール中",
     point: "800ルーメンの明るさと完全防水IP68。悪天候でも頼れるパワフルな1台。",
     tags: ["高出力", "防水"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：10,890円（税込、送料無料)（2026/11/28時点）
@@ -204,6 +232,9 @@ const HEADLAMPS = [
     red: "あり",
     waterLevel: 2,
     price: 6050,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://highmount-store.jp/view/item/000000002731",
     point: "わずか38g。荷物を1gでも軽くしたいUL（ウルトラライト）派の予備ライトにも。",
     tags: ["軽量", "コスパ"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：4,999円～（税込、送料別)（2026/11/28時点）
@@ -224,6 +255,9 @@ const HEADLAMPS = [
     red: "あり",
     waterLevel: 2,
     price: 8580,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://highmount-store.jp/view/item/000000002729",
     point: "47gで400ルーメン。光の色（暖色〜白色）を切り替えられ、霧の中でも見やすい。",
     tags: ["軽量", "人気"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,580円（税込、送料別)（2026/11/28時点）
@@ -244,6 +278,9 @@ const HEADLAMPS = [
     red: "あり",
     waterLevel: 2,
     price: 13200,
+    priceType: "official",
+    priceDate: "2026-12-23",
+    priceSrc: "https://highmount-store.jp/view/item/000000002800",
     point: "電球色・昼白色・昼光色の3色を切り替えられる、トレイルランニング向けのモデル。霧や雨の日は電球色が見やすいです。",
     tags: ["乾電池OK", "3色切替", "実機レビューあり"],
     review: "/headlamp/review-ut27.html",
@@ -263,7 +300,11 @@ const HEADLAMPS = [
     water: "IP66",
     red: "あり",
     waterLevel: 2,
-    price: 8800,
+    price: 8000,
+    priceType: "ref",
+    priceDate: "2026-11-28",
+    priceSrc: "https://item.rakuten.co.jp/auc-hercules-gear/nc-nu33/",
+    priceNote: "公式ストアに掲載なし",
     point: "80gで700ルーメン、長時間モードも優秀。明るさ・軽さ・価格のバランスが良い。",
     tags: ["コスパ", "高出力"],
     // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：8,000円（税込、送料別)（2026/11/28時点）
