@@ -8,7 +8,7 @@
 // ・価格は税込。priceType（価格の種類）と priceDate（確認日）、priceSrc（出典）をつける。くわしくは /price.js
 // ・level は当サイトでまとめた目安：flat＝平らな雪原・林道　hike＝雪のハイク・ゆるい登り　mountain＝急な斜面のある雪山
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
-//   12月21日時点、6モデルとも楽天の検索で出品があることを確認しています。商品リンクと画像は12月23日に、モンベルをのぞく5モデルに入れました。
+//   12月21日時点、6モデルとも楽天の検索で出品があることを確認しています。商品リンクと画像は12月23日に、モンベルをのぞく5モデルに入れました。モンベルは12月30日に追加（楽天は1店のみ・公式より高い）。
 const CHECKED = "2026年12月21日";
 
 const MB = "モンベル公式オンラインショップ";
@@ -36,13 +36,15 @@ const SNOWSHOES = [
     point: "アルミのフレームに布のデッキを張った、昔ながらの形のスノーシューです。6モデルの中でいちばん手ごろで、ヒールリフトもついています。",
     tags: ["いちばん安い", "ヒールリフト"],
     pros: ["19,800円と、6モデルの中でいちばん手ごろ", "登りで楽になるヒールリフトつき", "T型のフレームで、斜面を横切るときもすべりにくい（メーカーの説明）", "ハーネスが水を吸いにくく、平らにたためるので重ねて持ち運びやすい"],
-    cons: ["1.80kg（ペア）と、6モデルの中でいちばん重い", "適合荷重は〜68kg。体重と荷物を合わせて重い人は「66」を検討", "楽天のショップ価格は公式より高いことがある（12月21日時点）"],
+    cons: ["1.80kg（ペア）と、6モデルの中でいちばん重い", "適合荷重は〜68kg。体重と荷物を合わせて重い人は「66」を検討", "楽天では、公式より高いショップしか見つからない（12月30日時点）"],
     forWho: "はじめてのスノーシューを、2万円以内で選びたい人。雪の林の散策や、ゆるい登りのある雪のハイクに行く人。",
     src: [
       { label: MB + "（アルパイン スノーシュー 56 #1134317）", url: "https://webshop.montbell.jp/goods/disp.php?product_id=1134317" },
       { label: MB + "（スノーシュー一覧・66の価格と重さ）", url: "https://webshop.montbell.jp/goods/list.php?category=1059000" }
     ],
-    links: { amazon: "", rakuten: "" }
+    // 楽天のリンク先ショップの価格：24,090円（2026/12/30時点）。公式価格（19,800円）より高いことを cons に書いています。
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5bb363f9.62843428.5bb363fa.ae4a91c1/?me_id=1298974&item_id=10005524&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fairwel%2Fcabinet%2Fshohin13%2F13814964%2F1134317.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5bb363f9.62843428.5bb363fa.ae4a91c1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fairwel%2F1134317%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "atlas-helium-trail",
