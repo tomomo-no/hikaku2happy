@@ -8,7 +8,7 @@
 //   見つからなかったものは noRakuten: true にして、公式サイトのボタンを出します。
 //   モンベルは楽天に公式の店がなく、楽天の店の価格は公式より高いものが多いです（各商品のメモ）。
 // ・links.rakuten に楽天の商品ページURLを入れると、アフィリエイトリンクに自動変換されます（空なら楽天の検索ページ）。
-// ・画像はまだありません（楽天の「商品リンク」で作ったら image に入れてください）。
+// ・画像：楽天の「商品リンク」で作った画像とリンクを image・links.rakuten に入れています（2027年1月1日）。モンベルの3商品は楽天の店が公式より高いため、まだ入れていません。
 const CHECKED = "2026年12月30日";
 
 const ITEMS = [
@@ -114,8 +114,9 @@ const ITEMS = [
     src: [
       { label: "パタゴニア日本公式（22385）", url: "https://www.patagonia.jp/product/r1-daily-neck-gaiter/22385.html" }
     ],
-    // 楽天の店の価格：7,390円（送料無料・ACTIVE BOARD SELECT）（2026/12/30時点）
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：7,390円（税込、送料無料）・ACTIVE BOARD SELECT（2027/1/1時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5bca6175.7411fd4c.5bca6176.c8b3dd3a/?me_id=1398221&item_id=10005239&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Factiveboardselect%2Fcabinet%2F08259549%2F12998987%2Fimgrc0206680750.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5bca6175.7411fd4c.5bca6176.c8b3dd3a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Factiveboardselect%2Fbfp22385mygr%2F%3FvariantId%3Dbfp22385mygr&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "montbell-climaair-earwarmer-cap",
@@ -166,8 +167,9 @@ const ITEMS = [
     src: [
       { label: "ファイントラック公式ストア（FHU0227）", url: "https://www.finetrack.com/c/accessory/acce-head/acce-head-beanie/FHU0227" }
     ],
-    // 楽天の店の価格：3,500円（送料無料・信州トレイルマウンテン）、3,520円＋送料350円（YOSHIKI P2）など（2026/12/30時点）
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：3,500円（税込、送料無料）・信州トレイルマウンテン（2027/1/1時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a1af88c.a501e30f.5a1af88d.3caec780/?me_id=1235177&item_id=10004319&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftrail%2Fcabinet%2Ffinetrack%2Fdroutclobene221.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a1af88c.a501e30f.5a1af88d.3caec780/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrail%2Fdrotclobeanie22%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "finetrack-snow-beanie",
@@ -192,8 +194,9 @@ const ITEMS = [
     src: [
       { label: "ファイントラック公式ストア（FHU0222）", url: "https://www.finetrack.com/c/accessory/acce-head/acce-head-beanie/FHU0222" }
     ],
-    // 楽天の店の価格：6,600円（送料無料・P2 Chiba Peak Pulse など）（2026/12/30時点）
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：6,600円（税込、送料無料）・P2 Chiba Peak Pulse（2027/1/1時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5a133c5b.377caaf9.5a133c5c.fb02a978/?me_id=1439125&item_id=10005571&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fp2chiba%2Fcabinet%2Fir20240710%2Ffhu0222_24fw_1.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5a133c5b.377caaf9.5a133c5c.fb02a978/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fp2chiba%2Ffhu0222%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   },
   {
     id: "patagonia-brodeo-beanie",
@@ -218,7 +221,8 @@ const ITEMS = [
     src: [
       { label: "パタゴニア日本公式（29206）", url: "https://www.patagonia.jp/product/brodeo-beanie/29206.html" }
     ],
-    // 楽天の店の価格：7,680円（送料無料・雑貨倉庫TOKIA）、7,700円（送料無料・セイルブランドショップ）など（2026/12/30時点）
-    links: { amazon: "", rakuten: "" }
+    // 楽天の「商品リンク」から取り出したリンクと画像。リンク先ショップの価格：7,680円（税込、送料無料）・雑貨倉庫TOKIA（2027/1/1時点）
+    image: "https://hbb.afl.rakuten.co.jp/hgb/5bca604e.f0b4135a.5bca604f.61a7eb8e/?me_id=1282826&item_id=10013680&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhypermarket%2Fcabinet%2Fwear%2Fpatagonia%2F29206-bk--01.jpg%3F_ex%3D300x300&s=300x300&t=picttext",
+    links: { amazon: "", rakuten: "https://hb.afl.rakuten.co.jp/ichiba/5bca604e.f0b4135a.5bca604f.61a7eb8e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhypermarket%2F29206%2F%3FvariantId%3D29206&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIzMDB4MzAwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" }
   }
 ];
